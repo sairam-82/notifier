@@ -41,7 +41,7 @@
   },
   "history_days": 310,
   "as_of_date": "2026-11-29",
-  "last_updated": "2026-11-29T01:58:51.131199+05:30",
+  "last_updated": "2026-11-29T18:25:12.093243+05:30",
   "city": "Hyderabad",
   "karat": "22K",
   "source": "goodreturns",
@@ -53,7 +53,7 @@
     "bias": "SLIGHTLY_UP",
     "bias_label": "Slightly upward bias",
     "confidence": "MEDIUM",
-    "score": 45.3,
+    "score": 55.3,
     "band_low": 11546.0,
     "band_high": 11894.0,
     "usd_inr_rate": 93.0,
@@ -64,47 +64,47 @@
       "7-day gold trend up (+1.03%)",
       "USD/INR 93.00 (+0.59% today)",
       "Rupee weaker ₹ vs USD over 7D (+0.34%)",
-      "Global headlines mixed/neutral · 4 from recognised sources"
+      "Global headlines lean bullish (2/5) · 3 from recognised sources"
     ],
     "news": [
       {
         "title": "Gold pares gains as Fed hike risks linger, eyes first weekly rise in three weeks - Reuters",
         "source": "Reuters",
         "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOYW55b1BZTkM4emFaZmljMEIzZlBhd2duLWJnRlpMaVA1UnBMaXpEQTdYU0JQUF93QWRkMEV0ZHlaUFhJM3JwTkVLSFNQcDhJSW43VEJ3ME9uQmVvaXpaVkV6eG1CWnBISXFncTVTQjI0NElBcUZDTXlNZEw0S0RCSGxFa25EX29sYzJVZHJmREFnckNW?oc=5",
-        "published": "Fri, 27 Nov 2026 03:28:00 GMT",
+        "published": "Fri, 27 Nov 2026 11:10:42 GMT",
         "tone": "bullish",
         "reliable": true
       },
       {
-        "title": "Gold price forecast: Analyst spots a major bottom after 104-day cycle, sees prices hitting $10,000 by 2030 - Livemint",
+        "title": "Gold rallies above $3,600, silver surges as dollar weakness supports metals - Kitco AM Report - Kitco",
+        "source": "Kitco",
+        "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNTm5LT3RrXzNSa0JkTlNiRXNyT2h6c2M4SURSR05SUEo4cm03X2NUU0RTRnlQRTVWODM3MU1zV29qRENuYjhIMDZyc1VaR3Myb1ZxXzBHNUw3dHZfWWM4dkxWaXlld21FVVZsd0lLNkNpNkFORnhTM3R3SmxMclRBdWN2OW9NT09qU1VLeDBJVUl4Rm1lWEpveTBlaTNmT1hBUVljWFBIbndXdGJ3YlptOW0zaDVDN01vZzlqRlpB?oc=5",
+        "published": "Fri, 27 Nov 2026 13:43:00 GMT",
+        "tone": "neutral",
+        "reliable": true
+      },
+      {
+        "title": "Is gain in gold prices short-term? Here's what experts feel about move towards $4,500 levels - Livemint",
         "source": "Livemint",
-        "link": "https://news.google.com/rss/articles/CBMigAJBVV95cUxPQjVlZUphaTlZOWZEUnlkNkI2S0ZKQVB4LVE5NzViZTY1TEpMVjRvRjBkVGxVSVF3TnBLNjF2aG44YXZYTnBzWkp4NzlWOV9jdWxVUklOcWxEQnM0QktPUjdmcWtYdjZMZGVSSW1oeG9pYUpnbi1IVl8wM3JoR3Q0bTlsZ3pzc0pRbUdaR3VVQVBWc0tqOVdyemNnRk9aTFlod0xCTUZIUm83YUtHWUtWcy00TjRVMU05eEMtZ1JyOEowSlZycUVXZG4zYU1laUp0ZFNQNkFwTVV0LVVraFZreXpXWHdudllwQk1JeFdUUVRJcnZNel9UV3J6YTY5aTlM0gGGAkFVX3lxTE1ZMkxmTmNjOE04X0ZWeE0xZGJOeU1qWXh0a1VlYUt3YS1FWHZSc2FWNk5TdWtfOTAzMHZEZndCeGRtQTVVR0M5WXM1bzJsSy0tTWpEdUZnejg2a3l2bUNLaEljVGtTZWZ6SU1tRGU1b1RWNFVSME1vNTg0cXBRLUwxbjBHWml3bGR1NWF1SXdhdUpOX3UwSWstWlNFZFV6MWp3eFloRmt5bkdjQTJMSjVnLUNjX21IZW9YM3phRVZzYjRHd3lBekZoOGtyc2NXZUtuOWpocFAyM2QtT1VONVlhckdMQlB0ZUxsVmV4U0xBeWJjQU1wQmYxT1NIS2Q3cEZULWloVEE?oc=5",
-        "published": "Sat, 28 Nov 2026 13:50:13 GMT",
-        "tone": "neutral",
+        "link": "https://news.google.com/rss/articles/CBMigAJBVV95cUxPM0ZZLWNPN3l4d2ZzYzJwcThUTk1CN0JwNG1lLVF3UDdob0FjVm1ITmNNYS0yem5RWUJTdWFibG5xZWJ3RWtlM29JSEg4RzRmSUM3LVpyV0h6cllCS25LbDhyQWIzbzg1Tk52X2NESnloZW5GcktxZWFuZVdwekNJS1BmNzA2d3BVa3hnV21lQldlM01qSjRnbWtfOTQ5bG5xVTNtV3JCWG5nMDc5NnZuemxZWWNmeWtfM3dSYTZUQzY1bTdpYkI4NUdvWDZxTWotb1AyaXZ5Q1E3RGF2VzdWZVp4UEtESGRvRG1lN1Vyd1hPZTJ6RW5uRGRjMC1OaU5j0gGGAkFVX3lxTE1DVkN6WDc2SzJYUllIZDQxd2w5Y0w3X0RiOWRHTXlGS2RxQVNhSU8xcy1KbmJWY1NPdjNjLWZDTmc2Z243dkxlLVpkd0FwTkxGS0ZrM0U2RkR1SU1zNVU0UGRzV3dIUF9FMjl4aFZ3Zk5oMGdoWmVHUDE3THZmVWVxSjFXcXJ6b3hSbWZ5Q3o3Vk1lN0lBXzBhNFZOSzhVejE2cDRick83V0pFa1RqcHN2M1RRS2p0TU1IN3RFN0xxVWJJTVRFS0hVbFMzWENWbXNCNlBmcU52TmVhZTdEdWtxRnM4Y3ozY29jVDN3bVNMN3NwVXM0bk1haER0UjdCM0ZXR2hITXc?oc=5",
+        "published": "Sun, 29 Nov 2026 07:47:49 GMT",
+        "tone": "bullish",
         "reliable": true
       },
       {
-        "title": "Gold ticks up after hitting 15-month low; Fed outlook in focus - CNBC",
-        "source": "CNBC",
-        "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxQa09uY3NZWGJVa0FOd00ya182THRYVmFWS2ppaTliYmpTNmdaMWFUN3hXcldXUF9xVU5JTXRRV2lXejRvTk9yOW1lMURsekM2TVdzS3FjRzFwaEVmWnRfMjlRNF9CS3FzYm96RFB4NVM2bk5WOWJsaHlEbWthTmlsZzJlYlB1QdIBiwFBVV95cUxOZUdkWjFqVjd4S1R0MmExS19oYzljeGFPRk5QS2gzaUNiWndHRl9tNEdqemxNNGphajZXdVB0RGltb0dUN2tibjNObUwwMTgwT000Mk1LbWpETFhjRkw1TVp0ZTdLMmk2VDJNd3lMcUpwaWcwd2hyeVJmRVVPTW1qekdKVEhFVkdyZ1Rj?oc=5",
-        "published": "Fri, 27 Nov 2026 03:50:00 GMT",
+        "title": "'Everything Crash' Sees Gold Price Extend Longest Slump Since 1970 - BullionVault",
+        "source": "BullionVault",
+        "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQY0Qwdm5RRlNVeVhxUnY5aHFwQWxTT1A2MzhzanZidl9Ed29NeU1YLVpIYl9oLWhXUGxGRFFZekFucEhZVC1qVzFpM3JWYjNsck5BaEZ5MFBLdmJXSnZjN1J6LWw0S1E2QjQzYk1pbDRXelJhVnNTU3NtSVZadHN3a1Y1cGE1VzQ3RW5hRzRHaTU?oc=5",
+        "published": "Fri, 20 Nov 2026 08:00:00 GMT",
         "tone": "neutral",
-        "reliable": true
+        "reliable": false
       },
       {
-        "title": "RBI Steps Up Gold Loan Scrutiny as Bullion Rout Signals Strain - Bloomberg.com",
-        "source": "Bloomberg.com",
-        "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNYjhmSUs2VlExTUlfWUZQWW9iaW1RZGxBbWgzOTE0NjhYc0k2ZUZjdm1US2d0Z1BZNmR6cDVpUnZqQU5kTVFPbk1LdzQ2SEhxZE5PMWhJUGZxS1Q1TVVZMS1ybndvOExyTlZNdVJ0aHhnOGFSb1NmX1luaG93dy1SVXdEUl9CZmRHQnVPR3FRZlRCSjM1dFptNER4dTVtb1ZTLWtQd0VlY2ZoX2xWaFFGUmIzTQ?oc=5",
-        "published": "Sat, 28 Nov 2026 06:39:00 GMT",
+        "title": "Gold Price Crash: Could the 2026 Sell-Off Trigger a Prolonged Recovery? - Coinpedia",
+        "source": "Coinpedia",
+        "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxORzNOZHRpTThqME9Eek5IbUlFanZBQmhBVGRvcGU1N0tSNHhHemg5NWZ5SEhsZ0NyektJbHNMVTdIanJ3NnBya25uQWVIRGJfRWNfYTI4OUEtOFZvZkFGWnJvazJKWVliYjBxQTRTcF9nYlhLLWg1NTYzcWRHRjZ3SUFRSGpCMlhfVlVNaEY3dzZja3B1b24xb2xSSnZjOUdTLWhEMFdRZWM2S1HSAbABQVVfeXFMTm9PV09LLXNrZ0stQXJYcUVJRGk4WHBnZkNqOGczRHhTMFZPSWo5UUdWcjI5UEhpbm9GVWFXR2lYSWhPczhWWklZbzI5a1RvLXdKYk9MRnI2NlAtOUE4dUtxOVd2cUVnVHVtY0ZlZ2Q5MVNYMXZfRVJDNWU1dElKNUlWMXotV3RZbUNlY1VQMGRjWmlZUGdDYU9fdGpOa0kybnlJMUpSSFRQU09IODBidE0?oc=5",
+        "published": "Fri, 27 Nov 2026 06:20:48 GMT",
         "tone": "neutral",
-        "reliable": true
-      },
-      {
-        "title": "Gold Price Forecast: Fed Rate Hike Bets Threaten the Latest Rebound - FXEmpire",
-        "source": "FXEmpire",
-        "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQMGwwTHhCdV9lNnpVQmhQem10ajFMallFR1lUTTJtNV9ibUZoaG5pZmhHZHZjN3BOOHpJQzItMl8wLUVEREh3YTh3SGE4WWpVYjJ4TWMxUmE2Mi11N0ZMcEQ2LUdFOU5XNU5mckVoNTMtZXJYSHloUlJwME9CR1dfRWRwbDk5eUxLeV82MWx1dldTemlTNUMwSEZ5ZllzVzA1NFMwSU5UamdUYlIyWUt0QnVxSEZXaEo0?oc=5",
-        "published": "Fri, 27 Nov 2026 14:47:34 GMT",
-        "tone": "bearish",
         "reliable": false
       }
     ],
