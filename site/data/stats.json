@@ -10,15 +10,15 @@
   "period_7d": {
     "low": 11300.0,
     "high": 11770.0,
-    "average": 11606.43,
-    "change": 120.0,
-    "change_percent": 1.03,
+    "average": 11623.57,
+    "change": 5.0,
+    "change_percent": 0.04,
     "count": 7
   },
   "period_30d": {
     "low": 11300.0,
     "high": 13385.0,
-    "average": 12398.67,
+    "average": 12365.0,
     "change": -1010.0,
     "change_percent": -7.93,
     "count": 30
@@ -26,7 +26,7 @@
   "period_90d": {
     "low": 11300.0,
     "high": 14360.0,
-    "average": 13327.61,
+    "average": 13300.89,
     "change": null,
     "change_percent": null,
     "count": 90
@@ -34,14 +34,14 @@
   "period_365d": {
     "low": 11300.0,
     "high": 16061.1,
-    "average": 13509.65,
+    "average": 13503.12,
     "change": null,
     "change_percent": null,
-    "count": 273
+    "count": 274
   },
-  "history_days": 310,
-  "as_of_date": "2026-11-29",
-  "last_updated": "2026-11-29T18:25:12.093243+05:30",
+  "history_days": 311,
+  "as_of_date": "2026-11-30",
+  "last_updated": "2026-11-30T02:18:14.490829+05:30",
   "city": "Hyderabad",
   "karat": "22K",
   "source": "goodreturns",
@@ -53,34 +53,34 @@
     "bias": "SLIGHTLY_UP",
     "bias_label": "Slightly upward bias",
     "confidence": "MEDIUM",
-    "score": 55.3,
-    "band_low": 11546.0,
-    "band_high": 11894.0,
+    "score": 40.4,
+    "band_low": 11552.0,
+    "band_high": 11888.0,
     "usd_inr_rate": 93.0,
     "usd_inr_as_of": "2026-11-27",
     "usd_inr_daily_pct": 0.595,
     "usd_inr_7d_pct": 0.345,
     "factors": [
-      "7-day gold trend up (+1.03%)",
+      "7-day gold trend flat (+0.04%)",
       "USD/INR 93.00 (+0.59% today)",
       "Rupee weaker ₹ vs USD over 7D (+0.34%)",
       "Global headlines lean bullish (2/5) · 3 from recognised sources"
     ],
     "news": [
       {
+        "title": "Gold and silver bounce from 15-month lows, but Fed risks loom large - Kitco",
+        "source": "Kitco",
+        "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOUHRKOGNNMzNLb2dYbFhxMi12UEpPOGRqSHI0XzRmVVZBZThlVjdOWGh0WHo1Sjh6U1NYdmI4eU9GVkNZeHZNQ3luTmkwRWxIQUJQbGZNa1hsTXpiSHJoVGtvNGFiNmNxZ0hNNmVOT1NBTUVrSXQ5clI4YUFkQjJpclhfWFg0eS1GSVFNMC12ZWtpQVUzM1NwelhzWDJqVnh4clJvcllB?oc=5",
+        "published": "Fri, 27 Nov 2026 22:05:46 GMT",
+        "tone": "neutral",
+        "reliable": true
+      },
+      {
         "title": "Gold pares gains as Fed hike risks linger, eyes first weekly rise in three weeks - Reuters",
         "source": "Reuters",
         "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOYW55b1BZTkM4emFaZmljMEIzZlBhd2duLWJnRlpMaVA1UnBMaXpEQTdYU0JQUF93QWRkMEV0ZHlaUFhJM3JwTkVLSFNQcDhJSW43VEJ3ME9uQmVvaXpaVkV6eG1CWnBISXFncTVTQjI0NElBcUZDTXlNZEw0S0RCSGxFa25EX29sYzJVZHJmREFnckNW?oc=5",
         "published": "Fri, 27 Nov 2026 11:10:42 GMT",
         "tone": "bullish",
-        "reliable": true
-      },
-      {
-        "title": "Gold rallies above $3,600, silver surges as dollar weakness supports metals - Kitco AM Report - Kitco",
-        "source": "Kitco",
-        "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNTm5LT3RrXzNSa0JkTlNiRXNyT2h6c2M4SURSR05SUEo4cm03X2NUU0RTRnlQRTVWODM3MU1zV29qRENuYjhIMDZyc1VaR3Myb1ZxXzBHNUw3dHZfWWM4dkxWaXlld21FVVZsd0lLNkNpNkFORnhTM3R3SmxMclRBdWN2OW9NT09qU1VLeDBJVUl4Rm1lWEpveTBlaTNmT1hBUVljWFBIbndXdGJ3YlptOW0zaDVDN01vZzlqRlpB?oc=5",
-        "published": "Fri, 27 Nov 2026 13:43:00 GMT",
-        "tone": "neutral",
         "reliable": true
       },
       {
@@ -100,11 +100,11 @@
         "reliable": false
       },
       {
-        "title": "Gold Price Crash: Could the 2026 Sell-Off Trigger a Prolonged Recovery? - Coinpedia",
-        "source": "Coinpedia",
-        "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxORzNOZHRpTThqME9Eek5IbUlFanZBQmhBVGRvcGU1N0tSNHhHemg5NWZ5SEhsZ0NyektJbHNMVTdIanJ3NnBya25uQWVIRGJfRWNfYTI4OUEtOFZvZkFGWnJvazJKWVliYjBxQTRTcF9nYlhLLWg1NTYzcWRHRjZ3SUFRSGpCMlhfVlVNaEY3dzZja3B1b24xb2xSSnZjOUdTLWhEMFdRZWM2S1HSAbABQVVfeXFMTm9PV09LLXNrZ0stQXJYcUVJRGk4WHBnZkNqOGczRHhTMFZPSWo5UUdWcjI5UEhpbm9GVWFXR2lYSWhPczhWWklZbzI5a1RvLXdKYk9MRnI2NlAtOUE4dUtxOVd2cUVnVHVtY0ZlZ2Q5MVNYMXZfRVJDNWU1dElKNUlWMXotV3RZbUNlY1VQMGRjWmlZUGdDYU9fdGpOa0kybnlJMUpSSFRQU09IODBidE0?oc=5",
-        "published": "Fri, 27 Nov 2026 06:20:48 GMT",
-        "tone": "neutral",
+        "title": "Gold Price Forecast: Fed Rate Hike Bets Threaten the Latest Rebound - FXEmpire",
+        "source": "FXEmpire",
+        "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQMGwwTHhCdV9lNnpVQmhQem10ajFMallFR1lUTTJtNV9ibUZoaG5pZmhHZHZjN3BOOHpJQzItMl8wLUVEREh3YTh3SGE4WWpVYjJ4TWMxUmE2Mi11N0ZMcEQ2LUdFOU5XNU5mckVoNTMtZXJYSHloUlJwME9CR1dfRWRwbDk5eUxLeV82MWx1dldTemlTNUMwSEZ5ZllzVzA1NFMwSU5UamdUYlIyWUt0QnVxSEZXaEo0?oc=5",
+        "published": "Fri, 27 Nov 2026 14:47:34 GMT",
+        "tone": "bearish",
         "reliable": false
       }
     ],
