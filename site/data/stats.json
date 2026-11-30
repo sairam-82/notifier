@@ -1,32 +1,32 @@
 {
-  "today_price": 11720.0,
+  "today_price": 11645.0,
   "yesterday_price": 11720.0,
-  "daily_change": 0.0,
-  "daily_change_percent": 0.0,
-  "daily_direction": "flat",
-  "position_30d": 20.14,
+  "daily_change": -75.0,
+  "daily_change_percent": -0.64,
+  "daily_direction": "down",
+  "position_30d": 16.55,
   "classification": "LOW_RANGE",
   "classification_label": "LOW RANGE",
   "period_7d": {
     "low": 11300.0,
     "high": 11770.0,
-    "average": 11623.57,
-    "change": 5.0,
-    "change_percent": 0.04,
+    "average": 11612.86,
+    "change": -70.0,
+    "change_percent": -0.6,
     "count": 7
   },
   "period_30d": {
     "low": 11300.0,
     "high": 13385.0,
-    "average": 12365.0,
-    "change": -1010.0,
-    "change_percent": -7.93,
+    "average": 12362.5,
+    "change": -1085.0,
+    "change_percent": -8.52,
     "count": 30
   },
   "period_90d": {
     "low": 11300.0,
     "high": 14360.0,
-    "average": 13300.89,
+    "average": 13300.06,
     "change": null,
     "change_percent": null,
     "count": 90
@@ -34,14 +34,14 @@
   "period_365d": {
     "low": 11300.0,
     "high": 16061.1,
-    "average": 13503.12,
+    "average": 13502.84,
     "change": null,
     "change_percent": null,
     "count": 274
   },
   "history_days": 311,
   "as_of_date": "2026-11-30",
-  "last_updated": "2026-11-30T02:18:14.490829+05:30",
+  "last_updated": "2026-11-30T20:22:06.572489+05:30",
   "city": "Hyderabad",
   "karat": "22K",
   "source": "goodreturns",
@@ -53,58 +53,58 @@
     "bias": "SLIGHTLY_UP",
     "bias_label": "Slightly upward bias",
     "confidence": "MEDIUM",
-    "score": 40.4,
-    "band_low": 11552.0,
-    "band_high": 11888.0,
+    "score": 29.0,
+    "band_low": 11471.0,
+    "band_high": 11819.0,
     "usd_inr_rate": 93.0,
     "usd_inr_as_of": "2026-11-27",
     "usd_inr_daily_pct": 0.595,
     "usd_inr_7d_pct": 0.345,
     "factors": [
-      "7-day gold trend flat (+0.04%)",
+      "7-day gold trend down (-0.60%)",
       "USD/INR 93.00 (+0.59% today)",
       "Rupee weaker ₹ vs USD over 7D (+0.34%)",
-      "Global headlines lean bullish (2/5) · 3 from recognised sources"
+      "Global headlines mixed/neutral · 4 from recognised sources"
     ],
     "news": [
       {
-        "title": "Gold and silver bounce from 15-month lows, but Fed risks loom large - Kitco",
-        "source": "Kitco",
-        "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOUHRKOGNNMzNLb2dYbFhxMi12UEpPOGRqSHI0XzRmVVZBZThlVjdOWGh0WHo1Sjh6U1NYdmI4eU9GVkNZeHZNQ3luTmkwRWxIQUJQbGZNa1hsTXpiSHJoVGtvNGFiNmNxZ0hNNmVOT1NBTUVrSXQ5clI4YUFkQjJpclhfWFg0eS1GSVFNMC12ZWtpQVUzM1NwelhzWDJqVnh4clJvcllB?oc=5",
-        "published": "Fri, 27 Nov 2026 22:05:46 GMT",
+        "title": "Gold industry calls for crackdown on $90bn illicit trade - Financial Times",
+        "source": "Financial Times",
+        "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNY2FqemVwV3ZLMF8wNmJvaklSRkdqeUFySUt3ZFE1Z0Z4dml5d2VQNXA3UDBJdE14QW1RTDhtLWE1d3dCckJYRzlabEJoRi1YUXBfLVFvN1IyYWVkS1JMSUU4NXhhOVIxUkJ0QTlZalJIWW85UHV5dWdqX05VanNiRy1oSGw?oc=5",
+        "published": "Mon, 30 Nov 2026 05:01:02 GMT",
         "tone": "neutral",
         "reliable": true
       },
       {
-        "title": "Gold pares gains as Fed hike risks linger, eyes first weekly rise in three weeks - Reuters",
+        "title": "Gold loses lustre but bullish outlook remains untarnished - Reuters",
         "source": "Reuters",
-        "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOYW55b1BZTkM4emFaZmljMEIzZlBhd2duLWJnRlpMaVA1UnBMaXpEQTdYU0JQUF93QWRkMEV0ZHlaUFhJM3JwTkVLSFNQcDhJSW43VEJ3ME9uQmVvaXpaVkV6eG1CWnBISXFncTVTQjI0NElBcUZDTXlNZEw0S0RCSGxFa25EX29sYzJVZHJmREFnckNW?oc=5",
-        "published": "Fri, 27 Nov 2026 11:10:42 GMT",
-        "tone": "bullish",
-        "reliable": true
-      },
-      {
-        "title": "Is gain in gold prices short-term? Here's what experts feel about move towards $4,500 levels - Livemint",
-        "source": "Livemint",
-        "link": "https://news.google.com/rss/articles/CBMigAJBVV95cUxPM0ZZLWNPN3l4d2ZzYzJwcThUTk1CN0JwNG1lLVF3UDdob0FjVm1ITmNNYS0yem5RWUJTdWFibG5xZWJ3RWtlM29JSEg4RzRmSUM3LVpyV0h6cllCS25LbDhyQWIzbzg1Tk52X2NESnloZW5GcktxZWFuZVdwekNJS1BmNzA2d3BVa3hnV21lQldlM01qSjRnbWtfOTQ5bG5xVTNtV3JCWG5nMDc5NnZuemxZWWNmeWtfM3dSYTZUQzY1bTdpYkI4NUdvWDZxTWotb1AyaXZ5Q1E3RGF2VzdWZVp4UEtESGRvRG1lN1Vyd1hPZTJ6RW5uRGRjMC1OaU5j0gGGAkFVX3lxTE1DVkN6WDc2SzJYUllIZDQxd2w5Y0w3X0RiOWRHTXlGS2RxQVNhSU8xcy1KbmJWY1NPdjNjLWZDTmc2Z243dkxlLVpkd0FwTkxGS0ZrM0U2RkR1SU1zNVU0UGRzV3dIUF9FMjl4aFZ3Zk5oMGdoWmVHUDE3THZmVWVxSjFXcXJ6b3hSbWZ5Q3o3Vk1lN0lBXzBhNFZOSzhVejE2cDRick83V0pFa1RqcHN2M1RRS2p0TU1IN3RFN0xxVWJJTVRFS0hVbFMzWENWbXNCNlBmcU52TmVhZTdEdWtxRnM4Y3ozY29jVDN3bVNMN3NwVXM0bk1haER0UjdCM0ZXR2hITXc?oc=5",
-        "published": "Sun, 29 Nov 2026 07:47:49 GMT",
-        "tone": "bullish",
-        "reliable": true
-      },
-      {
-        "title": "'Everything Crash' Sees Gold Price Extend Longest Slump Since 1970 - BullionVault",
-        "source": "BullionVault",
-        "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQY0Qwdm5RRlNVeVhxUnY5aHFwQWxTT1A2MzhzanZidl9Ed29NeU1YLVpIYl9oLWhXUGxGRFFZekFucEhZVC1qVzFpM3JWYjNsck5BaEZ5MFBLdmJXSnZjN1J6LWw0S1E2QjQzYk1pbDRXelJhVnNTU3NtSVZadHN3a1Y1cGE1VzQ3RW5hRzRHaTU?oc=5",
-        "published": "Fri, 20 Nov 2026 08:00:00 GMT",
+        "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOaFFLeHY1WEREa1J0cXN1YjRIWnNBLUEzWHZ1QUlSWHlSRFhwTC1DeWR3bmJzQjFxdHpsYkpmWnNnM0hMVUxwWVhXWW5ZcmItZXVXTVhaajdSSmRvcjRHeG1SbmthbDkzWmgyQTVobmVTQnBITTdYbGRKQ0pPZW13SllGVVFuY2NCYjVwQ0FZZXo5NHIwYkxTbXFVLXdKcmgwbG1UTFB5Y3lxWU0?oc=5",
+        "published": "Mon, 30 Nov 2026 03:39:00 GMT",
         "tone": "neutral",
-        "reliable": false
+        "reliable": true
       },
       {
-        "title": "Gold Price Forecast: Fed Rate Hike Bets Threaten the Latest Rebound - FXEmpire",
-        "source": "FXEmpire",
-        "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQMGwwTHhCdV9lNnpVQmhQem10ajFMallFR1lUTTJtNV9ibUZoaG5pZmhHZHZjN3BOOHpJQzItMl8wLUVEREh3YTh3SGE4WWpVYjJ4TWMxUmE2Mi11N0ZMcEQ2LUdFOU5XNU5mckVoNTMtZXJYSHloUlJwME9CR1dfRWRwbDk5eUxLeV82MWx1dldTemlTNUMwSEZ5ZllzVzA1NFMwSU5UamdUYlIyWUt0QnVxSEZXaEo0?oc=5",
-        "published": "Fri, 27 Nov 2026 14:47:34 GMT",
+        "title": "Gold poised for third monthly decline as focus shifts to U.S. jobs data - CNBC",
+        "source": "CNBC",
+        "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxQTEViTGd2QzJWR3Z5UnE2d1dxY3lNaWtiR1dnZ01ZazdUdll3WlZ2ZW1TaGtvaG5DemNCZUZtazZtb0JqYkNLblh3WjN3cEowZGZjQmk3Ty1OdTJZNWFVc285dWExR1JfZmhUUGx6bmFGaXREODFRQnpSUnFEQ0F0RW1YMS1mZ9IBiwFBVV95cUxOaTBUZURSNDh5LVZTb1BFeHpwQnhSa0NKdk90bU1veU9ydkNVS1I1N2NzZkFqVDFERWhuZHp1MExaNVA5am1sQndwYS12VmN0ZEJrNmZCTHhSWndSQXl0WjVvT0MtdkxQdDFlVkZTUkFGNmFaS1dQNWxmMW40ejI5Q1JjTHZRZ09BSkRR?oc=5",
+        "published": "Mon, 30 Nov 2026 04:42:00 GMT",
         "tone": "bearish",
+        "reliable": true
+      },
+      {
+        "title": "Gold prices to recover 30% YoY to around ₹425,891 per 28 grams by Q4 2027, says JPMorgan strategist — Here's why - Livemint",
+        "source": "Livemint",
+        "link": "https://news.google.com/rss/articles/CBMi_wFBVV95cUxONWxjVEFPcHZ1LUJ0TGJHUGtNSDdqTUx6eWJ4d2RlMldvTTlVSmQ4OFRNanRWNC1RN0gxM2MyOGl2ZHZ0Sy1VYVdrMzNPV2lub201RHY2TE1HSXFsN3JxOUF4bVU1RVRZbmtqa3RGWUZ3V3R2bFpXUTJCZ2Rjd1owcHhKck5XTFQ4cVk5a0xlWVcwdXZSWnBKQVY3ZGNYWmFUVlJEdkphZUdDN3ZiRWx5WkNTcmhJM0pGdUJTWHE0Vkl1V1VBaS1aQzF5UnF6dDdPTHhTUGZnYi0wSy1Xa1hKSExrMHhsZVNqdTR1TzdSNl9yaGxvZE9TbHhoQ083MG_SAYQCQVVfeXFMUHhuY2RXVHQ1cXZ0SUZVbGF6d1RDakJBUERLNEVBYnN2b3YweDdkOXVHQ244clFtRmVkUE9GVGhTVnU1Z3FRX2FIbExybTRQN0FqSWUtM0kxaE1xZmxvbTFVNmZDamJQTzFlaEJGcDRia09HcFJkaDVuYVJvdXUwcnZ2T3BNa0VDdWtyekNMNTR6MFZxUVpWTU9uWG0yN05tLXdCNjlQbG9BTDZSejM5UXpMRUZqNUd5NHBKNm5abTFZSXRneGtjcEFDeXhxUXpUeW9TcFZnWWt1cmZqSzdqTXd2RjNRN2F6WWlIM2tabmtCOG9meVhHbTc0WFZJUmNmckFwLTM?oc=5",
+        "published": "Mon, 30 Nov 2026 06:54:09 GMT",
+        "tone": "neutral",
+        "reliable": true
+      },
+      {
+        "title": "Gold Price Forecast: Why I Remain Bearish as Fed Hike Bets Rise - FXEmpire",
+        "source": "FXEmpire",
+        "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNRzRXaEw1Rk85NmNkdUdVYTV0MENpMTV5NE85d29DNk5QN0UxcFdJelp6VHpyZnFIbWdjSURGNllJSS1YVWFnY0lSRG9tYm1FMGpPS25IbjRON3NRQk1wWUUwZk9oNkVld2ZNdHRMcExxV0E0aUlwNUVaNTkwLVFsQlNMVy1ndFRmcE01WUgzZ1R6Ui1fOWhBNk5aenk0SDJfY3ZCckc4M05LaVNUT2M0QnNzYw?oc=5",
+        "published": "Mon, 30 Nov 2026 14:44:42 GMT",
+        "tone": "bullish",
         "reliable": false
       }
     ],
