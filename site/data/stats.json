@@ -1,32 +1,32 @@
 {
-  "today_price": 11644.0,
-  "yesterday_price": 11645.0,
-  "daily_change": -1.0,
-  "daily_change_percent": -0.01,
+  "today_price": 11550.0,
+  "yesterday_price": 11644.0,
+  "daily_change": -94.0,
+  "daily_change_percent": -0.81,
   "daily_direction": "down",
-  "position_30d": 16.5,
+  "position_30d": 11.99,
   "classification": "LOW_RANGE",
   "classification_label": "LOW RANGE",
   "period_7d": {
     "low": 11300.0,
     "high": 11770.0,
-    "average": 11602.71,
-    "change": 224.0,
-    "change_percent": 1.96,
+    "average": 11621.29,
+    "change": 250.0,
+    "change_percent": 2.21,
     "count": 7
   },
   "period_30d": {
     "low": 11300.0,
     "high": 13385.0,
-    "average": 12326.3,
-    "change": -1131.0,
-    "change_percent": -8.85,
+    "average": 12285.47,
+    "change": -1250.0,
+    "change_percent": -9.77,
     "count": 30
   },
   "period_90d": {
     "low": 11300.0,
     "high": 14360.0,
-    "average": 13274.6,
+    "average": 13244.71,
     "change": null,
     "change_percent": null,
     "count": 90
@@ -34,14 +34,14 @@
   "period_365d": {
     "low": 11300.0,
     "high": 16061.1,
-    "average": 13503.02,
+    "average": 13502.11,
     "change": null,
     "change_percent": null,
     "count": 274
   },
-  "history_days": 312,
-  "as_of_date": "2026-12-01",
-  "last_updated": "2026-12-01T08:27:59.522368+05:30",
+  "history_days": 313,
+  "as_of_date": "2026-12-02",
+  "last_updated": "2026-12-02T03:41:58.982826+05:30",
   "city": "Hyderabad",
   "karat": "22K",
   "source": "goodreturns",
@@ -50,23 +50,40 @@
   "currency": "INR",
   "unit": "gram",
   "outlook": {
-    "bias": "NEUTRAL",
-    "bias_label": "Neutral / sideways",
+    "bias": "SLIGHTLY_UP",
+    "bias_label": "Slightly upward bias",
     "confidence": "MEDIUM",
-    "score": -10.4,
-    "band_low": 11489.0,
-    "band_high": 11799.0,
-    "usd_inr_rate": 92.31,
-    "usd_inr_as_of": "2026-11-30",
-    "usd_inr_daily_pct": -0.742,
-    "usd_inr_7d_pct": -0.656,
+    "score": 29.1,
+    "band_low": 11406.0,
+    "band_high": 11694.0,
+    "usd_inr_rate": 92.5,
+    "usd_inr_as_of": "2026-12-01",
+    "usd_inr_daily_pct": 0.206,
+    "usd_inr_7d_pct": -0.452,
     "factors": [
-      "7-day gold trend up (+1.96%)",
-      "USD/INR 92.31 (-0.74% today)",
-      "Rupee stronger ₹ vs USD over 7D (-0.66%)",
-      "Global headlines lean bullish (1/5) · 1 from recognised sources"
+      "7-day gold trend up (+2.21%)",
+      "Near 30D low (12%) — possible stabilisation/bounce",
+      "USD/INR 92.50 (+0.21% today)",
+      "Rupee stronger ₹ vs USD over 7D (-0.45%)",
+      "Global headlines mixed/neutral · 4 from recognised sources"
     ],
     "news": [
+      {
+        "title": "Gold Price Today | Price of Gold Per Ounce | 24 Hour Spot Chart - Kitco",
+        "source": "Kitco",
+        "link": "https://news.google.com/rss/articles/CBMiSEFVX3lxTFBnU2dTNUduLWh4WmxVQy1ndS1jN01abVlCeTNTMnFMbFdmS1d6TnFCekxTZVlXNGtKdnNRN3plT00yZm5LQmh6Rg?oc=5",
+        "published": "Tue, 01 Dec 2026 10:58:57 GMT",
+        "tone": "neutral",
+        "reliable": true
+      },
+      {
+        "title": "Gold declines as firm dollar weighs on sentiment; U.S. jobs data in focus - CNBC",
+        "source": "CNBC",
+        "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQSlZkUWJTNkhRa1ZILUZSQkZzQjI1azRJMlViWlNWUnQ2QmlLRU5ZUnY5LUJmcUswVFJyak9tWTJmTzJYWFBNMTIyZF9GbkpYX3JWck9nRUctcGdMR3JJXzI1b2tobnBwbTRQc2RZOVJqWEJ1S0J6WGt0cEpWeHBXeDFnMNIBiAFBVV95cUxOS0pVLVBaeHd1b05FTDFoOXB6aWxJMVk5S3RQLUVIVFBKSi1EOUpKNUt6Yk8wWGpCS0lXYUYwbjh6SVc4N1MxeDhRLWpwOHpnOGc3aDU0Q0lRWjRzcFFUMVpzU3lsNl8yWGU3VVlvOC1wNVhYS3R3ZVk2S3VNY19BblA5LXhRSk9F?oc=5",
+        "published": "Tue, 01 Dec 2026 04:55:00 GMT",
+        "tone": "neutral",
+        "reliable": true
+      },
       {
         "title": "Gold loses lustre but bullish outlook remains untarnished - Reuters",
         "source": "Reuters",
@@ -76,34 +93,18 @@
         "reliable": true
       },
       {
-        "title": "2 gold coins found in Salvation Army kettles in Kankakee, Geneva - CBS News",
-        "source": "CBS News",
-        "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOd19LNkpHQ19FbTU5UFVFaDkzaXFTOWVoalByTDN3X0s0c1h5TnBKaW1MVTFmMzZaWmU4ZEc1TnlZSzhRM2ljLVU1OWxjY3Z6RWlKUk5hWkNnZWN3YXFUa19LU2t6cEtUMUg5dS1FWFhvdVd0cXRYTjRUQTVoR051Z3Nma095MnluZzFFZjBUWDFMR216MTl6QXB2Yw?oc=5",
-        "published": "Tue, 01 Dec 2026 02:02:25 GMT",
-        "tone": "neutral",
-        "reliable": false
+        "title": "Gold price forecast: Why this strategist sold gold above $5,000 and expects prices to fall to $3,150 after a rebound - Livemint",
+        "source": "Livemint",
+        "link": "https://news.google.com/rss/articles/CBMijgJBVV95cUxNVXBrYmR0ZFJLbzhwd2UtR3BoMXFmRHQ0cklvSjV1SUhwY1RsZ3VkaE1fT3RkYXB4NG1GS3JpM3dwRGROVmY4ZDNDTEI0cUFaMUFDblQ4dXFWQVVfb2wzaC1takJlOTBmbUhKUGp1Z281Q3VFejNGaGhuakhfUWdrQmxYOHVqTlJJNkhxYkZ2OW1neDMwUlhTYnNXMDlHZWtXSHpZWmFWNGc2Y2k3MFVpc21mWTg4Nlp3eUdKRWxrYThwMzJZalhOLWZmVU1wMTl2Y3JWNFJtVzNVRkFZOFIwQ3BwWmVqNUpUS3NDVjRPd0tmNV9VdlF3RWhQYm5pTnpZQm16OVRwYzNnVmRNQkHSAZMCQVVfeXFMT1QxZktyVm1NTl85M1lHTWpXMDZhRFBVU01wTTBEUmVkLWJZaldyX0hGSTZQdnM1dHFKSDdCbnZPOHFmYXFHRDNTS29iU0EySWJiWWd4SlYyeklSY3dCRzBuYnZZT2M2UTVFWHhDbmtiNF9sRUEwbXljMmpZa09Ba1dlM1VqMXBQUmlmeURmb2ZXUGxfdzM1ZDl3aElYbVN1VjVkZEJ4UFJXajVOSlZ0aDBmelNqcXMzNHZMWm0yQjJWbW9pYVJMU2VveUE5Zl9LX2xkQVZGdHpPeGdPQXJmWXdTYmhmSEJPS2Z2Z3dEWVhLdEhWenJ1XzUyb29IYThJZjNYRDlEM1Z1elV6WjJMZUhTeFk?oc=5",
+        "published": "Tue, 01 Dec 2026 11:41:34 GMT",
+        "tone": "bearish",
+        "reliable": true
       },
       {
-        "title": "Current price of gold as of November 30, 2026 - Fortune",
-        "source": "Fortune",
-        "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTFB1RkxjZnVQdWpLT1hXSUR2X3RNZWhaZW5laVE2UFduVkZmSDZlUnY4WW0yamhQWGROWTVuOWdRUmE0azFxcEpVSGYxTXVtOG1VcVlHbm4yZzVMVzlZVENid2N5STJnVlBwTE5tVFRB?oc=5",
-        "published": "Mon, 30 Nov 2026 14:01:00 GMT",
-        "tone": "neutral",
-        "reliable": false
-      },
-      {
-        "title": "Gold Coin Sales: What They Really Tell Us About Demand - GoldSilver",
-        "source": "GoldSilver",
-        "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNN1Y0UUxpMXc1ZHhwVlhNYnduN0ZNQ2VNWTVRcWp1ZG5sWjRkZmw0empHVHpCWE9LcTB5TXh3OG9XVnVtcHZwY182blVSZGduXzNGSTVYclQzZ3dzaThwY2dpTGJjMEhPcm5Pa09TX0FFVUxiNVN0bDQzQUN1aHlGWm1GaXZ1dGJTQm1qNzlWWmc?oc=5",
-        "published": "Mon, 30 Nov 2026 17:30:04 GMT",
-        "tone": "neutral",
-        "reliable": false
-      },
-      {
-        "title": "Gold Price Forecast: Why I Remain Bearish as Fed Hike Bets Rise - FXEmpire",
-        "source": "FXEmpire",
-        "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNRzRXaEw1Rk85NmNkdUdVYTV0MENpMTV5NE85d29DNk5QN0UxcFdJelp6VHpyZnFIbWdjSURGNllJSS1YVWFnY0lSRG9tYm1FMGpPS25IbjRON3NRQk1wWUUwZk9oNkVld2ZNdHRMcExxV0E0aUlwNUVaNTkwLVFsQlNMVy1ndFRmcE01WUgzZ1R6Ui1fOWhBNk5aenk0SDJfY3ZCckc4M05LaVNUT2M0QnNzYw?oc=5",
-        "published": "Mon, 30 Nov 2026 14:44:42 GMT",
+        "title": "Gold Price Tests Correlation with Tech Stocks as AI Rally Extends - BullionVault",
+        "source": "BullionVault",
+        "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPbk1KYy1nbHVKOEpjSEctWktmelBpV0dhLWpfSlNQZjVPQ29nZm9FajJJNWthRnI3WGpIR01tRURRNkJKVGNqSTRTVmEyd0x4c1JZTHl6M2ItVnkyWTltLVM1XzR4cEwxMmhyM0Uxd1F3OUlabHlpekIwSVVxeGh1bk1CMVRQQ1dk?oc=5",
+        "published": "Mon, 30 Nov 2026 14:16:56 GMT",
         "tone": "bullish",
         "reliable": false
       }
