@@ -1,32 +1,32 @@
 {
-  "today_price": 11490.0,
-  "yesterday_price": 11644.0,
-  "daily_change": -154.0,
-  "daily_change_percent": -1.32,
-  "daily_direction": "down",
-  "position_30d": 9.11,
-  "classification": "NEAR_30D_LOW",
-  "classification_label": "NEAR 30D LOW",
+  "today_price": 11614.0,
+  "yesterday_price": 11490.0,
+  "daily_change": 124.0,
+  "daily_change_percent": 1.08,
+  "daily_direction": "up",
+  "position_30d": 15.06,
+  "classification": "LOW_RANGE",
+  "classification_label": "LOW RANGE",
   "period_7d": {
-    "low": 11300.0,
+    "low": 11490.0,
     "high": 11770.0,
-    "average": 11612.71,
-    "change": 190.0,
-    "change_percent": 1.68,
+    "average": 11657.57,
+    "change": -156.0,
+    "change_percent": -1.33,
     "count": 7
   },
   "period_30d": {
     "low": 11300.0,
     "high": 13385.0,
-    "average": 12283.47,
-    "change": -1310.0,
-    "change_percent": -10.23,
+    "average": 12243.93,
+    "change": -1476.0,
+    "change_percent": -11.28,
     "count": 30
   },
   "period_90d": {
     "low": 11300.0,
-    "high": 14360.0,
-    "average": 13244.04,
+    "high": 14285.0,
+    "average": 13213.53,
     "change": null,
     "change_percent": null,
     "count": 90
@@ -34,14 +34,14 @@
   "period_365d": {
     "low": 11300.0,
     "high": 16061.1,
-    "average": 13501.89,
+    "average": 13501.63,
     "change": null,
     "change_percent": null,
     "count": 274
   },
-  "history_days": 313,
-  "as_of_date": "2026-12-02",
-  "last_updated": "2026-12-02T16:38:31.641488+05:30",
+  "history_days": 314,
+  "as_of_date": "2026-12-03",
+  "last_updated": "2026-12-03T08:54:15.697784+05:30",
   "city": "Hyderabad",
   "karat": "22K",
   "source": "goodreturns",
@@ -53,39 +53,22 @@
     "bias": "SLIGHTLY_UP",
     "bias_label": "Slightly upward bias",
     "confidence": "MEDIUM",
-    "score": 18.8,
-    "band_low": 11342.0,
-    "band_high": 11638.0,
-    "usd_inr_rate": 92.5,
-    "usd_inr_as_of": "2026-12-01",
-    "usd_inr_daily_pct": 0.206,
-    "usd_inr_7d_pct": -0.452,
+    "score": 31.7,
+    "band_low": 11492.0,
+    "band_high": 11736.0,
+    "usd_inr_rate": 92.99,
+    "usd_inr_as_of": "2026-12-02",
+    "usd_inr_daily_pct": 0.53,
+    "usd_inr_7d_pct": 0.813,
     "factors": [
-      "7-day gold trend up (+1.68%)",
-      "Near 30D low (9%) — possible stabilisation/bounce",
-      "USD/INR 92.50 (+0.21% today)",
-      "Rupee stronger ₹ vs USD over 7D (-0.45%)",
-      "Global headlines lean bearish (3/5) · 5 from recognised sources"
+      "7-day gold trend down (-1.33%)",
+      "USD/INR 92.99 (+0.53% today)",
+      "Rupee weaker ₹ vs USD over 7D (+0.81%)",
+      "Global headlines lean bullish (2/5) · 2 from recognised sources"
     ],
     "news": [
       {
-        "title": "Gold Holds Drop as Strong US Jobs Data Bolster Rate-Hike Bets - Bloomberg.com",
-        "source": "Bloomberg.com",
-        "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNeE9KbVRoOThXYkJuMW13bDdfOWJ0TFAtNDNld2Y2bnFLSzJya3lWaVVmSHNaTWdDUVhkUG9HMzZDT243a25sN1ExU1dMT2ZmVUh6Q0RuaWZWV3ZtWlMtOUI5T2pnXzltLWs1MlhQVE1sS2RPMk51bl9YajVKS2hZUGQ5TThEOHZIcnlGOVJiM2JiVy16RXliUE1FcEVWdTVHMmRnX0RRYV9WM1BYemFrendXdFBqZw?oc=5",
-        "published": "Wed, 02 Dec 2026 08:03:13 GMT",
-        "tone": "bearish",
-        "reliable": true
-      },
-      {
-        "title": "Gold drops as dollar firms; U.S. jobs data in focus - CNBC",
-        "source": "CNBC",
-        "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTE9WRDJVWkp1YWRfdk1FSVh0TFJRRzM3ZE1KblRsY0xiQk9LbUVCdEpHUTI2dnZfV3VOdjU5S3JlY2hqUENCWW9PVGdNUnlzT0ZRTC12azNSQnFKcnlqdlBtSDFmMUpNUXhLWU5rVnNZajJuWXdYMDNnS0wtZzPSAYIBQVVfeXFMT0ZmanJnNlczZnZOcWpGVmJiTWN1b0hrb0gyenNZRGo0Y1dpS0I0dVIyYlFKbjdMSmdaNlMtd2NJLXRLRTRHYXhFNkdJb1JkUVFqRS1IVWpMMHQ4cFE0V0ltSDJVVHR3NjZ6cE10ak15MmMwall0UFgyMlBTdXBObEpJdw?oc=5",
-        "published": "Wed, 02 Dec 2026 04:39:00 GMT",
-        "tone": "bearish",
-        "reliable": true
-      },
-      {
-        "title": "Gold firms with US payrolls in focus; strong dollar limits gains - Reuters",
+        "title": "Gold gains as soft US jobs data eases higher-for-longer rates outlook - Reuters",
         "source": "Reuters",
         "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPR1NLQnZqSmVvbDNiZWlqVG9SaEdka0U4U2JneW14dGNMNU5DNXczZFhWam9QR0o2cVkybXVCYUpzU1pIbTJwb05aYTllXzRmN296Z0VyWTQ4dlVaNVk5Y2xIQUhqZF9xV3Nra0JKT0NvUk1tQUxxM0tiUWZqOGVfZzFLLUI4TExnOGVXYTVhSk1fa2lh?oc=5",
         "published": "Wed, 02 Dec 2026 03:14:00 GMT",
@@ -93,20 +76,36 @@
         "reliable": true
       },
       {
-        "title": "Gold price forecast: Will prices fall further or rebound after recent losses? These factors can influence rates - Livemint",
-        "source": "Livemint",
-        "link": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxPQXB0a1pyN21zUXMtZWUwOVYxbGh1bEVWS3pXcXI1dUkxd3hLV0VHZlA1XzF1dFRhRGlSWDJDM3BVNDNBLWRQeERHUVpTUTNqV2Y3SG5PNlZhVUNKNWlaaGdyVUpNOWE1SmgwaUljZldReGgwcXBfc09UM3FPU3VtaFRCc2lHSTI4NUo2eEtTa3FnOEZuMjU0TVoyby16T1Z4cmY5Z0JHSlBXUnlkRTEtYjVxb2hnU0phOUZmNTVaMHZub1dDNnhMMXVzYlJOVWhNb1FKZnM3UVVQRDduVzdzZXcxNE5iM0x5Yi1jMEtGVEQ4d9IB9wFBVV95cUxOdlhFX3pFQUh0aWdTSktmMmRzaXp5RjkwRGxVdFlfdDR4UU1mdHIydy1fME1qZFNVU3ZfN2ROTHFfWUJvemhRSmQtVXM0VUVYQ2RTVnZld3Q3V2FrbWE3Rnl6QTZqRTEzRkowNExJUGFSaWNtMlg5djM3RHF4RlhRYkZ5WG9qeDhmaXZrMS15bjRZdDUybUVzZm1ZODFLeHVzUnhpZUEzWjBLenp1VXh3UlI5RWRibGZJTWtlMHNLSGY2ZDJCb2p1YXl2T3ktbndqSVdaVVY4T3oxNGxwZkdPeTg5MG5SN1RTNnRwcXlSOGtpczhmWU13?oc=5",
-        "published": "Wed, 02 Dec 2026 08:34:53 GMT",
-        "tone": "bearish",
+        "title": "Gold slides as market liquidity evaporates, but U.S. and China currency debasement will supercharge it – Sprott’s Paul Wong - Kitco",
+        "source": "Kitco",
+        "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNaFRkMWZrTTNEUzlQTjNNUTVYcE5Mbjh4YkwtUk9CclczaFRTeWhELU1YdlhKMC01aFpBalhnQVQ3RTcyYkkzWVdNd3lJWnN5X01wcC1VRFdZbWp2LWJTVWNJMGtKcGtjWkQ4bjQ4a3Nqb1RuTGluZG5NNDI4MHJnNEF3YXVMWEpubUlJdWtaNnNwVHNSbzBLWVdTTTVwM1ljV0I5M0I2MU9OQnFFS0FTME5HMFJValV5Q0E?oc=5",
+        "published": "Wed, 02 Dec 2026 20:52:19 GMT",
+        "tone": "neutral",
         "reliable": true
       },
       {
-        "title": "Gold price hit with more selling pressure as rise in job openings support rate hikes - Kitco",
-        "source": "Kitco",
-        "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQNTVqMmsyeXFkRGVJSldtSGNPR0FiM3FPOXR6UHNEdFlCc21TYlI4R0lqR19XYjJxY3cybm4wV1hHZktYY3F4X3JJUnM4Z1cyRTFrM0luRGVhN21nUGtYYWNBTFRxekVEUl8yMVNKNTZQMXlfTGxPSVhfQ2lmUThmODU1VFptcXl4VFFmYnZtQmRQUjdnNDVlZzBhbUdsZDJfMUhoS1k4cW0zcjR3Z3ZUeDVCb0dIbktHTUxj?oc=5",
-        "published": "Tue, 01 Dec 2026 15:07:09 GMT",
+        "title": "Gold Defies a Hawkish Fed as December’s Strongest Window Nears - StoneX",
+        "source": "StoneX",
+        "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQajg0OERUUy1HZTFRSFVqNVdIeTVFMnhUUkVsVS1HYm5DWEh6d0c1cFhTbnd4WWdJaDQyUE9keXhRaHdVS0JwSFlYUmJ3RGRzaFgtSUI2VlpCZ3VsbDJrYzQwblZmbGRHc2x0RWlpU0Z6VWJNSmkyeDNtaFVDUHRCM09MMzhPRmhKdEE0WG4yWjdhRDF2cHF2c051Qk9mN19xTzR3bzhGd2ZVU0tuRTAyTmJqR0NFU25Pd0VuT0d3?oc=5",
+        "published": "Wed, 02 Dec 2026 23:31:07 GMT",
+        "tone": "neutral",
+        "reliable": false
+      },
+      {
+        "title": "Gold Price Tests Correlation with Tech Stocks as AI Rally Extends - BullionVault",
+        "source": "BullionVault",
+        "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPbk1KYy1nbHVKOEpjSEctWktmelBpV0dhLWpfSlNQZjVPQ29nZm9FajJJNWthRnI3WGpIR01tRURRNkJKVGNqSTRTVmEyd0x4c1JZTHl6M2ItVnkyWTltLVM1XzR4cEwxMmhyM0Uxd1F3OUlabHlpekIwSVVxeGh1bk1CMVRQQ1dk?oc=5",
+        "published": "Mon, 30 Nov 2026 14:16:56 GMT",
         "tone": "bullish",
-        "reliable": true
+        "reliable": false
+      },
+      {
+        "title": "Gold Rate Today in India, 03 Dec 2026 - Live 18K, 22K & 24K Gold Prices - Kotak Neo",
+        "source": "Kotak Neo",
+        "link": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE9oS1doakpSUWg2blRCZGtNeWp5UXFadUo5cVZtTzd5bzBsdHNnUHlsTG9KVEN5UGVMaENmNVNDSGxrVmVLaHgtYWRPeEE?oc=5",
+        "published": "Wed, 02 Dec 2026 23:47:38 GMT",
+        "tone": "neutral",
+        "reliable": false
       }
     ],
     "disclaimer": "Indicative outlook only — not financial advice. Gold prices depend on many factors; this can be wrong."
