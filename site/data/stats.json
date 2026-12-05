@@ -1,32 +1,32 @@
 {
   "today_price": 12100.0,
-  "yesterday_price": 11800.0,
-  "daily_change": 300.0,
-  "daily_change_percent": 2.54,
-  "daily_direction": "up",
+  "yesterday_price": 12100.0,
+  "daily_change": 0.0,
+  "daily_change_percent": 0.0,
+  "daily_direction": "flat",
   "position_30d": 40.92,
   "classification": "NORMAL_RANGE",
   "classification_label": "NORMAL RANGE",
   "period_7d": {
     "low": 11490.0,
     "high": 12100.0,
-    "average": 11758.43,
-    "change": 380.0,
-    "change_percent": 3.24,
+    "average": 11812.71,
+    "change": 455.0,
+    "change_percent": 3.91,
     "count": 7
   },
   "period_30d": {
     "low": 11300.0,
     "high": 13255.0,
-    "average": 12167.97,
-    "change": -1050.0,
-    "change_percent": -7.98,
+    "average": 12132.97,
+    "change": -1060.0,
+    "change_percent": -8.05,
     "count": 30
   },
   "period_90d": {
     "low": 11300.0,
     "high": 14285.0,
-    "average": 13167.04,
+    "average": 13144.49,
     "change": null,
     "change_percent": null,
     "count": 90
@@ -34,14 +34,14 @@
   "period_365d": {
     "low": 11300.0,
     "high": 16061.1,
-    "average": 13504.33,
+    "average": 13499.22,
     "change": null,
     "change_percent": null,
-    "count": 274
+    "count": 275
   },
-  "history_days": 316,
-  "as_of_date": "2026-12-05",
-  "last_updated": "2026-12-05T18:24:11.969603+05:30",
+  "history_days": 317,
+  "as_of_date": "2026-12-06",
+  "last_updated": "2026-12-06T02:18:37.899734+05:30",
   "city": "Hyderabad",
   "karat": "22K",
   "source": "goodreturns",
@@ -53,15 +53,15 @@
     "bias": "SLIGHTLY_UP",
     "bias_label": "Slightly upward bias",
     "confidence": "MEDIUM",
-    "score": 32.0,
-    "band_low": 11927.0,
-    "band_high": 12273.0,
+    "score": 34.6,
+    "band_low": 11938.0,
+    "band_high": 12262.0,
     "usd_inr_rate": 92.98,
     "usd_inr_as_of": "2026-12-04",
     "usd_inr_daily_pct": 0.011,
     "usd_inr_7d_pct": -0.022,
     "factors": [
-      "7-day gold trend up (+3.24%)",
+      "7-day gold trend up (+3.91%)",
       "USD/INR 92.98 (+0.01% today)",
       "Global headlines mixed/neutral · 4 from recognised sources"
     ],
@@ -99,10 +99,10 @@
         "reliable": true
       },
       {
-        "title": "Current price of gold as of December 4, 2026 - Fortune",
-        "source": "Fortune",
-        "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE5RcllpMFBHZ3VjTUhRRHFjV3Z3aHA5cDlva3cxV1pKdGVmODdwYXZDY0VDV2ltZEZMQ2xWQnNsWDJNZGtmODk1R2stdmhTZ0p4ZEtYaFFFbTZMTVgzOWpkUnc1bTFhaERtVjNpSG9R?oc=5",
-        "published": "Fri, 04 Dec 2026 14:13:00 GMT",
+        "title": "'Everything Crash' Sees Gold Price Extend Longest Slump Since 1970 - BullionVault",
+        "source": "BullionVault",
+        "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQY0Qwdm5RRlNVeVhxUnY5aHFwQWxTT1A2MzhzanZidl9Ed29NeU1YLVpIYl9oLWhXUGxGRFFZekFucEhZVC1qVzFpM3JWYjNsck5BaEZ5MFBLdmJXSnZjN1J6LWw0S1E2QjQzYk1pbDRXelJhVnNTU3NtSVZadHN3a1Y1cGE1VzQ3RW5hRzRHaTU?oc=5",
+        "published": "Fri, 20 Nov 2026 08:00:00 GMT",
         "tone": "neutral",
         "reliable": false
       }
