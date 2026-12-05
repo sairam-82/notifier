@@ -1,32 +1,32 @@
 {
-  "today_price": 11655.0,
+  "today_price": 12100.0,
   "yesterday_price": 11800.0,
-  "daily_change": -145.0,
-  "daily_change_percent": -1.23,
-  "daily_direction": "down",
-  "position_30d": 18.16,
-  "classification": "LOW_RANGE",
-  "classification_label": "LOW RANGE",
+  "daily_change": 300.0,
+  "daily_change_percent": 2.54,
+  "daily_direction": "up",
+  "position_30d": 40.92,
+  "classification": "NORMAL_RANGE",
+  "classification_label": "NORMAL RANGE",
   "period_7d": {
     "low": 11490.0,
-    "high": 11910.0,
-    "average": 11694.86,
-    "change": -65.0,
-    "change_percent": -0.55,
+    "high": 12100.0,
+    "average": 11758.43,
+    "change": 380.0,
+    "change_percent": 3.24,
     "count": 7
   },
   "period_30d": {
     "low": 11300.0,
     "high": 13255.0,
-    "average": 12153.13,
-    "change": -1495.0,
-    "change_percent": -11.37,
+    "average": 12167.97,
+    "change": -1050.0,
+    "change_percent": -7.98,
     "count": 30
   },
   "period_90d": {
     "low": 11300.0,
     "high": 14285.0,
-    "average": 13162.1,
+    "average": 13167.04,
     "change": null,
     "change_percent": null,
     "count": 90
@@ -34,14 +34,14 @@
   "period_365d": {
     "low": 11300.0,
     "high": 16061.1,
-    "average": 13502.71,
+    "average": 13504.33,
     "change": null,
     "change_percent": null,
     "count": 274
   },
   "history_days": 316,
   "as_of_date": "2026-12-05",
-  "last_updated": "2026-12-05T02:36:47.739572+05:30",
+  "last_updated": "2026-12-05T18:24:11.969603+05:30",
   "city": "Hyderabad",
   "karat": "22K",
   "source": "goodreturns",
@@ -50,38 +50,22 @@
   "currency": "INR",
   "unit": "gram",
   "outlook": {
-    "bias": "NEUTRAL",
-    "bias_label": "Neutral / sideways",
+    "bias": "SLIGHTLY_UP",
+    "bias_label": "Slightly upward bias",
     "confidence": "MEDIUM",
-    "score": -0.9,
-    "band_low": 11494.0,
-    "band_high": 11816.0,
+    "score": 32.0,
+    "band_low": 11927.0,
+    "band_high": 12273.0,
     "usd_inr_rate": 92.98,
     "usd_inr_as_of": "2026-12-04",
     "usd_inr_daily_pct": 0.011,
     "usd_inr_7d_pct": -0.022,
     "factors": [
-      "7-day gold trend down (-0.55%)",
+      "7-day gold trend up (+3.24%)",
       "USD/INR 92.98 (+0.01% today)",
-      "Global headlines lean bullish (1/5) · 3 from recognised sources"
+      "Global headlines mixed/neutral · 4 from recognised sources"
     ],
     "news": [
-      {
-        "title": "Forget digital gold: AI encryption risks may make bullion the only true safe haven - CNBC",
-        "source": "CNBC",
-        "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE9HVFVOZmF2dmZGbEhXMnJRbVRib0VpNlVjem1ESWZ5LTV3VVJkZVo2WFNoQTE4X1FxR0FJMDBaYlBrWXhCMHdTX2xTenZjWlQyTnZuRDA5RTlERXc2YlRLbThZRU5KZXFxODNGQTZUbHRzcFFXUndz?oc=5",
-        "published": "Fri, 04 Dec 2026 16:31:43 GMT",
-        "tone": "bullish",
-        "reliable": true
-      },
-      {
-        "title": "Gold heads for second weekly gain as weak US jobs data eases higher-rate worries - Reuters",
-        "source": "Reuters",
-        "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPZk9fOU9MUW5IZkt5OFhKb01WTkZ0M192aXFUOEc5aWZSQkNpNG9DTm5ENjFOTWhkWEpVeVd0UTBmT0p0a1NfQlVDTE1Wa0p3Mm1qYkxtLXBRTkJ0VnZxQnlULUVZMmxOY3JNUUpyLTBTWWxwaTlIdi1ObGNEbmxZZW0zN2VjY2xKaWhjU3hYWkRidlRRMm95cVpn?oc=5",
-        "published": "Fri, 04 Dec 2026 19:24:13 GMT",
-        "tone": "neutral",
-        "reliable": true
-      },
       {
         "title": "Gold price bounce from near session lows after U.S. economy lost 6k jobs in November - Kitco",
         "source": "Kitco",
@@ -91,12 +75,28 @@
         "reliable": true
       },
       {
-        "title": "Bulls vs. Bears: Which Will Control the Gold Market? - LinkedIn",
-        "source": "LinkedIn",
-        "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPNVlpcVpFOURXMm90VU5DcndhWHl5eXVzQkEtOEEzZFlGTEhTbXh0Ul9GUjNiTEJIVEZ1ZHd5UkJweU1WRzFUSlRjMnhMRW5OYXB2VW9Dd3BsNllJdENZUzAzYjhkdHNFaDJ3TkhzQ09GcktMWUVKRGxzUG1FNUZaLUZVel8zYjlaRkZaVzVyZGhza0tG?oc=5",
-        "published": "Fri, 04 Dec 2026 17:08:12 GMT",
+        "title": "Gold prices are high, but are sellers getting a fair deal? - BBC",
+        "source": "BBC",
+        "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1xTWRDNWpXUWF6b1ltM0pjS2pYQzdhcUhYVUVmNk8wTVViNnpfdUFmSkVvcURnVEpKc01TNkNJX1pzalNRYUNuLURSNDRPbm9JR3ctWFE4eWF2Rlk?oc=5",
+        "published": "Thu, 03 Dec 2026 06:24:57 GMT",
         "tone": "neutral",
-        "reliable": false
+        "reliable": true
+      },
+      {
+        "title": "Gold rallies to over 2-week high on softer Fed rate outlook, crypto sell-off - Reuters",
+        "source": "Reuters",
+        "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNMDdGWjRzOHBDb3g4U3JFRVpaSUNsZUxTWVNhTTUyMHBmOEQzNjRnZ2I1WGpQZEVoR3hJdVcyd252bTFiYVlmbVNzRTQ4WGpkWlNKei1MWWxiUFZwcHFacW5hN0lOUTMyRG5yZC1jUWE1eEphNmowT1pGRHlIbktmLW5PNWNGUDZ0QkkyOWxoSkVOYVA2WmJiNTNHbE5YRzZxX2owSg?oc=5",
+        "published": "Thu, 03 Dec 2026 17:29:30 GMT",
+        "tone": "neutral",
+        "reliable": true
+      },
+      {
+        "title": "Gold, silver prices today, 5 December: Check retail rates of 24K, 22K, 18K gold, 999 fine silver—Chennai, Mumbai, Delhi - Livemint",
+        "source": "Livemint",
+        "link": "https://news.google.com/rss/articles/CBMi9AFBVV95cUxNbnRqa0FybkZhWDJxYUd5RXRxVVZ6LW14S29YVURZU0oya3B3SEJsYWxPcm1UX1N0cjcxdm1MdzNRb0pMSDRUUmxsa0lSTU4tOW56X2ptLU9YNGJYRll4cm1mNGM5WndkeUNYLXJsQUlab2dDNk0yUnJlLXNXS09RQnlCWDR3dHFORkdSUW85bmhSQTgwRTRrUm43eWpPbGF3X29RdEo3dnNxTTBySk5WZnhQLTZLakpaRE8yT2J4RXlvbUhMbHdGMm0waDV0ZDNVZHh0OHhKVllkTjJvOXJsaWpWbkh0dEl0Q3RTamFfUlg4eEpw0gH6AUFVX3lxTE1XTmlwU2E1WDdncm5nMkUxSDVqTjNfelNDM2JfcVljZWZWeUl0eWZ5WkNEeEU2ckFvRFVzWGJlSVQyVnZmaDNfZVpfWjRtMFhVM3ZVWHFZd1h0VVlqdlZxVGtfTDZWVExtMTJWOWtKRTNGZUE3dDJZUXpfdzBVMDNqbDloZENvS3hSR0VfSEtkQ19yNmR1bkNuUWpCbnhXdGIwYXJVX1FtalhfZXZKZ1o2a29QSjhLa2xSY2psT0kwRVZXU0NWSXQwUG5EZ2ltMnBoWGJXV3dBYzdIUi1yNnh1YlV1MW1SaFVCVXlxT3FpVGVvZngwb3U4YWc?oc=5",
+        "published": "Sat, 05 Dec 2026 04:41:02 GMT",
+        "tone": "neutral",
+        "reliable": true
       },
       {
         "title": "Current price of gold as of December 4, 2026 - Fortune",
