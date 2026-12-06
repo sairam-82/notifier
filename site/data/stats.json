@@ -10,15 +10,15 @@
   "period_7d": {
     "low": 11490.0,
     "high": 12100.0,
-    "average": 11812.71,
-    "change": 455.0,
-    "change_percent": 3.91,
+    "average": 11877.71,
+    "change": 456.0,
+    "change_percent": 3.92,
     "count": 7
   },
   "period_30d": {
     "low": 11300.0,
     "high": 13255.0,
-    "average": 12132.97,
+    "average": 12097.63,
     "change": -1060.0,
     "change_percent": -8.05,
     "count": 30
@@ -26,7 +26,7 @@
   "period_90d": {
     "low": 11300.0,
     "high": 14285.0,
-    "average": 13144.49,
+    "average": 13120.71,
     "change": null,
     "change_percent": null,
     "count": 90
@@ -34,14 +34,14 @@
   "period_365d": {
     "low": 11300.0,
     "high": 16061.1,
-    "average": 13499.22,
+    "average": 13494.15,
     "change": null,
     "change_percent": null,
-    "count": 275
+    "count": 276
   },
-  "history_days": 317,
-  "as_of_date": "2026-12-06",
-  "last_updated": "2026-12-06T18:21:25.352912+05:30",
+  "history_days": 318,
+  "as_of_date": "2026-12-07",
+  "last_updated": "2026-12-07T02:20:26.258989+05:30",
   "city": "Hyderabad",
   "karat": "22K",
   "source": "goodreturns",
@@ -54,14 +54,14 @@
     "bias_label": "Slightly upward bias",
     "confidence": "MEDIUM",
     "score": 34.6,
-    "band_low": 11938.0,
-    "band_high": 12262.0,
+    "band_low": 11947.0,
+    "band_high": 12253.0,
     "usd_inr_rate": 92.98,
     "usd_inr_as_of": "2026-12-04",
     "usd_inr_daily_pct": 0.011,
     "usd_inr_7d_pct": -0.022,
     "factors": [
-      "7-day gold trend up (+3.91%)",
+      "7-day gold trend up (+3.92%)",
       "USD/INR 92.98 (+0.01% today)",
       "Global headlines mixed/neutral · 3 from recognised sources"
     ],
@@ -75,18 +75,18 @@
         "reliable": true
       },
       {
-        "title": "Gold prices are high, but are sellers getting a fair deal? - BBC",
-        "source": "BBC",
-        "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1xTWRDNWpXUWF6b1ltM0pjS2pYQzdhcUhYVUVmNk8wTVViNnpfdUFmSkVvcURnVEpKc01TNkNJX1pzalNRYUNuLURSNDRPbm9JR3ctWFE4eWF2Rlk?oc=5",
-        "published": "Thu, 03 Dec 2026 06:24:57 GMT",
+        "title": "Gold price crosses ₹1.30 lakh again despite RBI rate hike: Why bullion prices are rising and what investors should know - Livemint",
+        "source": "Livemint",
+        "link": "https://news.google.com/rss/articles/CBMikwJBVV95cUxNUTFiOXh1S3F0MnNFVHBzM3Rtby1rbUxNRVRxMElXRjB3aVJUbHMwNkZVVnBGbVhZWVZla1p5TGswekVRWldKSDI0ODVBSmR6YUJVbGVxWjFEV0tVTDlqN2lkazNjNDVfMGFJZTliOEM4alV4WUM3b1FCOFh2QnEza1NVdFd2eEl3U19DVmpEZDRMa05ZTXh2YTdCTy14U2l2N3lJRm83dXlTQ1pGMjAtck5DbTloUlQ3YU1hY0xEb05BcW5pTkNNVVQ2c29rMlJLdmp4ZHdiZkRGdmNfNDBuSktBRmE1Q0RReFp6b3VyS1VadF94dTNVTW1DVmlRanE2S044OG5UQ1BPT3V6MnNKU3pHRdIBmAJBVV95cUxPbF81S2xpOFdTMjRUU25jTG5lMmxmNUVNcG5YZ1JTT1AtUllEeFJiLU81LVM2Tk9sLS10c1hhUFRXUVp3RXBHaTN2M0xUbmlVY2RKbWpLbGNkbjBWX2VkSDBEU0FOTjBNcWtkWExDYzVpbzJhMXF4Z0h4VGExZ1VwaXlfZGk0U3BRYVBFWkFaUW1PRjdLSnVCMjlyZHRDWkRHRUFnWndSTENaaWNqRUMzeGdtMDcxZ1gzamRWMzd2TW9Hc1B1bGpJNVhnZ3dLMGluSVg0STFtTFdhQ0NCRmpaVmNvbmZ3am5mbUpjMlJGTVRSXzZ1bWhCMnpyb2hmN242OWNqRGVlSE1Ob1Q4ZGNJUUpUbmtIcnht?oc=5",
+        "published": "Sun, 06 Dec 2026 14:01:10 GMT",
         "tone": "neutral",
         "reliable": true
       },
       {
-        "title": "Gold, silver prices today, 6 December: Check retail rates of 24K, 22K, 18K gold, 999 fine silver—Chennai, Mumbai, Delhi - Livemint",
-        "source": "Livemint",
-        "link": "https://news.google.com/rss/articles/CBMi9AFBVV95cUxQTFBDWm9sdVYwVk41UV9HZWI0WE5NeVJLd3RBWTVSYThleWdzZmtOc1doay0xY3VGRG1QbDdrQ01XeGZvaEtyeXNhWDJzWGxQc2hLMm1xRm5rZ2NHSUNrMEpHc1N0dzJhVTJDTDRHSU9lWVBpcnplVzI3bldFNW0xSXY1YU9mYllhdGd4U3UzdHBPcGx5OW01S2tZWjc1ZWdiOG5lRFF1ZDdESS01YVVqMS0wUmpiSmsyZXIzQjFZZjhGWFBLN3JSOXNzNUQ2bFpMM3ItNTJOSlJTV3I2QmJLSjR6NUE2RFBCLWYydUFpZjJNanJI0gH6AUFVX3lxTE1BVjVmcWFQRzdSbWc3N1E3M3hEdUdIV1UxejdBQjhEb3gxcG5zV2YzV05kSUFRTWJiQ2RSQ25CY05ZNjc2MVhWZExDS2s2TU11Qlp0UGxvcHE1OWNTR2dkOVZJXzhYYy1abVJGZGQwbU16Y0QyTlktekVReEVISXY5RzgxVy0tVFU2c3M2ZklnQ2FzeWEyS29NMUd3WHVsNEplWjdGWUVJdHpyT3R5ZEtzdG9VUENRbUZSczEwbWZ3WmRUbU12RGdLdkFHYnh4VmFEenc1aUctaE9aTmYwd0E1NHJ5UW5nRUJFOWVDZDRoUmtuckJJeVBCcFE?oc=5",
-        "published": "Sun, 06 Dec 2026 03:11:08 GMT",
+        "title": "Gold prices are high, but are sellers getting a fair deal? - BBC",
+        "source": "BBC",
+        "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1xTWRDNWpXUWF6b1ltM0pjS2pYQzdhcUhYVUVmNk8wTVViNnpfdUFmSkVvcURnVEpKc01TNkNJX1pzalNRYUNuLURSNDRPbm9JR3ctWFE4eWF2Rlk?oc=5",
+        "published": "Thu, 03 Dec 2026 06:24:57 GMT",
         "tone": "neutral",
         "reliable": true
       },
