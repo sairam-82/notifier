@@ -1,32 +1,32 @@
 {
-  "today_price": 12100.0,
+  "today_price": 11995.0,
   "yesterday_price": 12100.0,
-  "daily_change": 0.0,
-  "daily_change_percent": 0.0,
-  "daily_direction": "flat",
-  "position_30d": 40.92,
+  "daily_change": -105.0,
+  "daily_change_percent": -0.87,
+  "daily_direction": "down",
+  "position_30d": 35.55,
   "classification": "NORMAL_RANGE",
   "classification_label": "NORMAL RANGE",
   "period_7d": {
     "low": 11490.0,
     "high": 12100.0,
-    "average": 11877.71,
-    "change": 456.0,
-    "change_percent": 3.92,
+    "average": 11862.71,
+    "change": 351.0,
+    "change_percent": 3.01,
     "count": 7
   },
   "period_30d": {
     "low": 11300.0,
     "high": 13255.0,
-    "average": 12097.63,
-    "change": -1060.0,
-    "change_percent": -8.05,
+    "average": 12094.13,
+    "change": -1165.0,
+    "change_percent": -8.85,
     "count": 30
   },
   "period_90d": {
     "low": 11300.0,
     "high": 14285.0,
-    "average": 13120.71,
+    "average": 13119.54,
     "change": null,
     "change_percent": null,
     "count": 90
@@ -34,14 +34,14 @@
   "period_365d": {
     "low": 11300.0,
     "high": 16061.1,
-    "average": 13494.15,
+    "average": 13493.77,
     "change": null,
     "change_percent": null,
     "count": 276
   },
   "history_days": 318,
   "as_of_date": "2026-12-07",
-  "last_updated": "2026-12-07T02:20:26.258989+05:30",
+  "last_updated": "2026-12-07T20:08:07.257964+05:30",
   "city": "Hyderabad",
   "karat": "22K",
   "source": "goodreturns",
@@ -53,57 +53,57 @@
     "bias": "SLIGHTLY_UP",
     "bias_label": "Slightly upward bias",
     "confidence": "MEDIUM",
-    "score": 34.6,
-    "band_low": 11947.0,
-    "band_high": 12253.0,
+    "score": 24.7,
+    "band_low": 11833.0,
+    "band_high": 12157.0,
     "usd_inr_rate": 92.98,
     "usd_inr_as_of": "2026-12-04",
     "usd_inr_daily_pct": 0.011,
     "usd_inr_7d_pct": -0.022,
     "factors": [
-      "7-day gold trend up (+3.92%)",
+      "7-day gold trend up (+3.01%)",
       "USD/INR 92.98 (+0.01% today)",
-      "Global headlines mixed/neutral · 3 from recognised sources"
+      "Global headlines lean bearish (1/5) · 1 from recognised sources"
     ],
     "news": [
       {
-        "title": "Gold price bounce from near session lows after U.S. economy lost 6k jobs in November - Kitco",
-        "source": "Kitco",
-        "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQaWtWT3hQeXBId2RWWjA5ZndQMWNvZUNwQ3VrQ01kcHZEbktFQ1NHalBIRTI2Q2hYSWhvLVh5VXhCcm1HMmR1bU1yRHdSYTBoTkUzZjU0Smk1VTVvaC1iendQMXY3aEptY3p5amdBbm1YQzN4RVRPbVpYblhvSE1RRi1xNURfcGJVbGVadzNQdW1qa3pvSDR2STJlMkRlLUt5Tnpjak5zY2p4Z0xva2pzSm1qNVVQNnZCRjAzeA?oc=5",
-        "published": "Fri, 04 Dec 2026 13:35:58 GMT",
+        "title": "Gold retreats from two-week high; Fed rate decision in focus - Reuters",
+        "source": "Reuters",
+        "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNU1g3SFRnd1hrTlpLT2NSb3dPdFVnTlRyc2FVdGx5dUc5Y1N2MTRLWk5iZDVnYlJQeXAzZm83UlhMbzdPX3k4ZUpfWmRGTmhrTVh1aWhrbDdwamtRelUtS29mSlBmU1Q2dFc4eG9yZ0RUVWtfalhUREY0cDVUM2Qyd3NkQklkNERmb1VXNk45TVZJdUtRZDFDWlhzTDJoSXRJ?oc=5",
+        "published": "Mon, 07 Dec 2026 14:22:57 GMT",
         "tone": "neutral",
         "reliable": true
       },
       {
-        "title": "Gold price crosses ₹1.30 lakh again despite RBI rate hike: Why bullion prices are rising and what investors should know - Livemint",
-        "source": "Livemint",
-        "link": "https://news.google.com/rss/articles/CBMikwJBVV95cUxNUTFiOXh1S3F0MnNFVHBzM3Rtby1rbUxNRVRxMElXRjB3aVJUbHMwNkZVVnBGbVhZWVZla1p5TGswekVRWldKSDI0ODVBSmR6YUJVbGVxWjFEV0tVTDlqN2lkazNjNDVfMGFJZTliOEM4alV4WUM3b1FCOFh2QnEza1NVdFd2eEl3U19DVmpEZDRMa05ZTXh2YTdCTy14U2l2N3lJRm83dXlTQ1pGMjAtck5DbTloUlQ3YU1hY0xEb05BcW5pTkNNVVQ2c29rMlJLdmp4ZHdiZkRGdmNfNDBuSktBRmE1Q0RReFp6b3VyS1VadF94dTNVTW1DVmlRanE2S044OG5UQ1BPT3V6MnNKU3pHRdIBmAJBVV95cUxPbF81S2xpOFdTMjRUU25jTG5lMmxmNUVNcG5YZ1JTT1AtUllEeFJiLU81LVM2Tk9sLS10c1hhUFRXUVp3RXBHaTN2M0xUbmlVY2RKbWpLbGNkbjBWX2VkSDBEU0FOTjBNcWtkWExDYzVpbzJhMXF4Z0h4VGExZ1VwaXlfZGk0U3BRYVBFWkFaUW1PRjdLSnVCMjlyZHRDWkRHRUFnWndSTENaaWNqRUMzeGdtMDcxZ1gzamRWMzd2TW9Hc1B1bGpJNVhnZ3dLMGluSVg0STFtTFdhQ0NCRmpaVmNvbmZ3am5mbUpjMlJGTVRSXzZ1bWhCMnpyb2hmN242OWNqRGVlSE1Ob1Q4ZGNJUUpUbmtIcnht?oc=5",
-        "published": "Sun, 06 Dec 2026 14:01:10 GMT",
-        "tone": "neutral",
-        "reliable": true
-      },
-      {
-        "title": "Gold prices are high, but are sellers getting a fair deal? - BBC",
-        "source": "BBC",
-        "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1xTWRDNWpXUWF6b1ltM0pjS2pYQzdhcUhYVUVmNk8wTVViNnpfdUFmSkVvcURnVEpKc01TNkNJX1pzalNRYUNuLURSNDRPbm9JR3ctWFE4eWF2Rlk?oc=5",
-        "published": "Thu, 03 Dec 2026 06:24:57 GMT",
-        "tone": "neutral",
-        "reliable": true
-      },
-      {
-        "title": "'Everything Crash' Sees Gold Price Extend Longest Slump Since 1970 - BullionVault",
+        "title": "China's Central Bank Buys the Dips in Gold to Overtake France and Italy - BullionVault",
         "source": "BullionVault",
-        "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQY0Qwdm5RRlNVeVhxUnY5aHFwQWxTT1A2MzhzanZidl9Ed29NeU1YLVpIYl9oLWhXUGxGRFFZekFucEhZVC1qVzFpM3JWYjNsck5BaEZ5MFBLdmJXSnZjN1J6LWw0S1E2QjQzYk1pbDRXelJhVnNTU3NtSVZadHN3a1Y1cGE1VzQ3RW5hRzRHaTU?oc=5",
-        "published": "Fri, 20 Nov 2026 08:00:00 GMT",
+        "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQRWxlMnBkYTJrODlnR0ZBOFZXd3BCMEJjUmdwakkxRGZlVzZkcmFGRlV3WmNmRFliZmp6bEYySDdRcjQ0bG5tNFFXci1kNDhZTlBjUzNQbWJGLTlWbXg1dWt5aVZhVGRHZ3BOQjRRd2xqelpxRF9TcS1qTTRNMTJXSDZhcThJZjVJWEdHUWg3N2g4QQ?oc=5",
+        "published": "Mon, 07 Dec 2026 14:23:30 GMT",
         "tone": "neutral",
         "reliable": false
       },
       {
-        "title": "Current price of gold as of December 4, 2026 - Fortune",
-        "source": "Fortune",
-        "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE5RcllpMFBHZ3VjTUhRRHFjV3Z3aHA5cDlva3cxV1pKdGVmODdwYXZDY0VDV2ltZEZMQ2xWQnNsWDJNZGtmODk1R2stdmhTZ0p4ZEtYaFFFbTZMTVgzOWpkUnc1bTFhaERtVjNpSG9R?oc=5",
-        "published": "Fri, 04 Dec 2026 14:13:00 GMT",
+        "title": "Gold Price Forecast: Gold Faces Downside Risk Ahead of Fed Decision - FXEmpire",
+        "source": "FXEmpire",
+        "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPR2l3NkZZV09Qd2lkdE5KaVVRUC1FTzJCeGJJN0RxWmMxb281QzdtbUhiUk5QY3p5Wi1Ca3J5R1BVaTBzS0IzNmxIV2s5TDVTcmRWSmczRmp0WHhKV2EwN09TRkRvT3JFRDFuV2ZEVlpIZWxnOTN3alpNRkRkTXVka21QQXU5S0NKcVQtbG5kaGliWS1EbDdsdjVsNHpKXzJQX2ZQcUZCaElXWnVjZWVlakktOC1RaGp4?oc=5",
+        "published": "Mon, 07 Dec 2026 13:57:54 GMT",
         "tone": "neutral",
+        "reliable": false
+      },
+      {
+        "title": "Gold Price Today In The UK: 4 December, 2026 - Forbes",
+        "source": "Forbes",
+        "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE4wMW1PejZjZzZlR2QwWlFWQ3JzNHpoUjg2X1NhX2t0LUhIdEJjUHktanJZVHVYekttd1ZjRlFBTlFsbWZvalMxbjR5TnhpRGZTSTZ1SjRLcEJuTVNXbURSTkNwMTMzUQ?oc=5",
+        "published": "Fri, 04 Dec 2026 14:11:00 GMT",
+        "tone": "neutral",
+        "reliable": false
+      },
+      {
+        "title": "Gold Prices Retreat After 3 Days Of Gains On Fed Rate Hike Fears: Peter Schiff Says ‘Buy’ Before Prices Climb Higher - TradingView",
+        "source": "TradingView",
+        "link": "https://news.google.com/rss/articles/CBMihAJBVV95cUxOSmdtU3VNbTNKNkJ3c0JYRUQ1WmhIUXhPQTJzZ2Fra2FUR0otQU14TmRsN3l3ckoybXFDcnQ2aENhWF8tZkZaejAtZEExaWdCeUJWTlVSLWZITFg2NzhmeWVlSDZiOVBsdWRWU0lKMDJJZjZCY3BIbENEYXdrSzdGUk05eDJjYndkaC1IdTVmZmVkY24tWWRTVGVmdmlaLW9KRDlQbUdoMWpJVmZndzZnNGNFT2N5aVlHamNnRFg3QVdpekRjLTY0cFB6ZkR1UXhscDdtYVZzNTJVOTFrZ19pYVFxZnN3LUVUdENkcGZjemF5RWxvUk84bFZRb1hYcDllR0kwaw?oc=5",
+        "published": "Mon, 07 Dec 2026 06:49:00 GMT",
+        "tone": "bearish",
         "reliable": false
       }
     ],
