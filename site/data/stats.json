@@ -1,32 +1,32 @@
 {
-  "today_price": 12011.0,
+  "today_price": 12010.0,
   "yesterday_price": 12010.0,
-  "daily_change": 1.0,
-  "daily_change_percent": 0.01,
-  "daily_direction": "up",
-  "position_30d": 39.94,
+  "daily_change": 0.0,
+  "daily_change_percent": 0.0,
+  "daily_direction": "flat",
+  "position_30d": 39.89,
   "classification": "NORMAL_RANGE",
   "classification_label": "NORMAL RANGE",
   "period_7d": {
     "low": 11800.0,
     "high": 12100.0,
-    "average": 11989.43,
-    "change": 101.0,
-    "change_percent": 0.85,
+    "average": 11989.29,
+    "change": 100.0,
+    "change_percent": 0.84,
     "count": 7
   },
   "period_30d": {
     "low": 11300.0,
     "high": 13080.0,
-    "average": 12014.33,
-    "change": -1069.0,
-    "change_percent": -8.17,
+    "average": 12014.3,
+    "change": -1070.0,
+    "change_percent": -8.18,
     "count": 30
   },
   "period_90d": {
     "low": 11300.0,
     "high": 14285.0,
-    "average": 13070.89,
+    "average": 13070.88,
     "change": null,
     "change_percent": null,
     "count": 90
@@ -41,7 +41,7 @@
   },
   "history_days": 320,
   "as_of_date": "2026-12-09",
-  "last_updated": "2026-12-09T05:13:23.603673+05:30",
+  "last_updated": "2026-12-09T23:05:57.607659+05:30",
   "city": "Hyderabad",
   "karat": "22K",
   "source": "goodreturns",
@@ -53,17 +53,18 @@
     "bias": "NEUTRAL",
     "bias_label": "Neutral / sideways",
     "confidence": "MEDIUM",
-    "score": -8.9,
-    "band_low": 11880.0,
-    "band_high": 12142.0,
-    "usd_inr_rate": 92.54,
-    "usd_inr_as_of": "2026-12-08",
-    "usd_inr_daily_pct": -0.205,
-    "usd_inr_7d_pct": 0.043,
+    "score": -15.0,
+    "band_low": 11879.0,
+    "band_high": 12141.0,
+    "usd_inr_rate": 92.5,
+    "usd_inr_as_of": "2026-12-09",
+    "usd_inr_daily_pct": -0.043,
+    "usd_inr_7d_pct": -0.527,
     "factors": [
-      "7-day gold trend up (+0.85%)",
-      "USD/INR 92.54 (-0.20% today)",
-      "Global headlines lean bearish (1/5) · 2 from recognised sources"
+      "7-day gold trend up (+0.84%)",
+      "USD/INR 92.50 (-0.04% today)",
+      "Rupee stronger ₹ vs USD over 7D (-0.53%)",
+      "Global headlines mixed/neutral · 3 from recognised sources"
     ],
     "news": [
       {
@@ -75,35 +76,35 @@
         "reliable": true
       },
       {
-        "title": "Gold retreats from over two-week high, Fed rate decision in focus - Reuters",
-        "source": "Reuters",
-        "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNU1g3SFRnd1hrTlpLT2NSb3dPdFVnTlRyc2FVdGx5dUc5Y1N2MTRLWk5iZDVnYlJQeXAzZm83UlhMbzdPX3k4ZUpfWmRGTmhrTVh1aWhrbDdwamtRelUtS29mSlBmU1Q2dFc4eG9yZ0RUVWtfalhUREY0cDVUM2Qyd3NkQklkNERmb1VXNk45TVZJdUtRZDFDWlhzTDJoSXRJ?oc=5",
-        "published": "Mon, 07 Dec 2026 19:12:22 GMT",
+        "title": "Gold price outlook: Why the Fed's 2027 rate projections could decide bullion's next move - Livemint",
+        "source": "Livemint",
+        "link": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxQdjRBejI2UDhrZHRFNDFKQWh2Z2lCQjhqa0JNX1dMVDNjbFlKMF9rdi13ek9UeFZwSVRzN2FLSGt4Wk9DOU1yaW84aFh1WEJNcFJZSnRuSGZzNEk1aWJ5UUNHZXJScFBJSGdYWTdXUTZpYklQTk9oMXpuTEpTSW0ySXNmekFPbWZlRWtlSFJkbWJBUUU1MnktTmxlU3BvZzhIN294SV8tN3lGSXVvMzhpeThtNmZEdXYwRGphcFU5cl9MR0Joc003dDNiRU16MHViTEFwY0xzZzFaVmctOFlwREVxb9IB6AFBVV95cUxQckZvNGFQOUtPYXcwckR0dWc4TGs1WlhxNWxkVU13WGZWTVF4SWZFNkFlb1pHblVLSXBOMS1aRmQ2RGxBQWNtaDc5dmRCQ3F1UGItVjBVbTh0bFhhYS01UmdpMjVPbEJUT1FaMTlpbGs0b3h1OG5ZRVRoaUFRb1pSc3pJRVhPcUV5X1BobDlHRkE2Y1BWaFRpQ0Y4eld4ZGlUZFJjYUZNVkpPeVlGNjVaSHJGNXdzXzJkbWxPd3NtSlB2Zm02elhScWhsOHRWb19ieFkwV09vWG9lMko4TXcwQUdpSHhSVjd2?oc=5",
+        "published": "Wed, 09 Dec 2026 06:43:36 GMT",
         "tone": "neutral",
         "reliable": true
       },
       {
-        "title": "China's Trade Surplus Hits Fresh Record Despite Massive Gold Imports - BullionVault",
-        "source": "BullionVault",
-        "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxOTXV1Y2ZHclh5ZDZndl91OGkxbUVsU1d6TWZLYXNMZ3ZxTEZVdWlrOGw0U2hOSzdGeHZHU0plZHJ0a3BCRElHZVV6VEg5MVVDOGd6TzI2NnFKZXRna1h6SmdWOTlDNjVXNkpKemk2cldVT0Rpa2JYdTRjbmRJeG1yaVRQYnV4SXFDbVdLTW4wSUswajlfMjM2aXEzT0Zrdw?oc=5",
-        "published": "Tue, 08 Dec 2026 14:29:18 GMT",
+        "title": "Gold rises as dollar pauses ahead of Fed rate decision - Reuters",
+        "source": "Reuters",
+        "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPdDZnZV9vOHJ6R3l6NXlzZXIwU0dXd2xxRlJWb3MtUDcxWXp6Z1RXck9mUS1kZmJFbXlxcTQ1WDBCR2g4MWVLTEhLajd6aTlOLWd2dk5kZnd6dVdtZ0pDNkhpNk1IcE9pN1NHZ3JzdXJIZFotTnU2Sjk4c0NweTBRa1RkQzFiLXZrbkRoWkowSGs?oc=5",
+        "published": "Wed, 09 Dec 2026 13:32:19 GMT",
+        "tone": "neutral",
+        "reliable": true
+      },
+      {
+        "title": "Gold Price Forecast 2027: Could Gold Reach $5,000? - GoldSilver",
+        "source": "GoldSilver",
+        "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTE4wTVlqSHUwakhpWlNFa2dCZ1d4azN2bm9VRUtVLXhSTzRUbDduMDJhN3A2U1YydFZXeUtEM0czc3g5NWdoYkpQRTdkTURCVGk5VWY5RkUyN0pqajZIWkszeDVDc2tUaU1LcnFBX1pfRF9ETzRkRXpyRVBR?oc=5",
+        "published": "Mon, 07 Dec 2026 17:33:20 GMT",
         "tone": "neutral",
         "reliable": false
       },
       {
-        "title": "Gold Price Jumps $398 in 12 Days. Could AI Encryption Fears Push It to $5,000 Next Quarter? - FXEmpire",
+        "title": "Gold Price Forecast: Real Yields Hold the Key as the Fed Meets - FXEmpire",
         "source": "FXEmpire",
-        "link": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxNZ084WGFnYzcweHZGYkNHY3N0MUJERFR1M2FYeWhPeU1KY0cxRWE2dXJEUDBaNWxNOU1LbEE0M1FJREMwWUczdUZxR09BN1FxSHF3NThDUXZKdXVqRUozRm90c3EzMEN6OWM3NGRFQ1A3REN6Q1hnNTdyOWtOdjE5RHlVaGVWUmtnQ3RITUk4OUxldnUzY3VnNXlEX3pSM21nNmMxMEE3bTVzczIwZUxYNmFiS1B3d2JCRmVOdUJubTZMTFVfWHpPbjB0ekoyQVg4R1k4?oc=5",
-        "published": "Tue, 08 Dec 2026 05:57:00 GMT",
+        "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNOTNySEtqeVl1MWM2RGZXYlRVSTM5OWprU1BWV3ZvN1J3XzgzajRvV18zcF9IOTBsTE14UzVsYU5tTGJWVTFGY0tkSU9oQ0Z6cW9mMmppTlZ4WUVFTlBMajVHR0liY3p5Nl9GWmlKTHdkc2M2Y3ZYb2Z3SWpoZzFKbWZwbkhuc1hndVJsdG1tQVdGaGExQXlwb1ZDZXV3YVBZX2VFX1RYLWRMQjVkbDJOemhR?oc=5",
+        "published": "Wed, 09 Dec 2026 14:35:51 GMT",
         "tone": "neutral",
-        "reliable": false
-      },
-      {
-        "title": "Gold Price Prediction: Could Another Fed Rate Hike Send Gold Below $3,600? - Coinpaper",
-        "source": "Coinpaper",
-        "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPVDNRZEtPWGFKbGR3SFY4d3FaMkJNcmtJTGxTTzBfMm5VNWlIcjZWY21rb3d1SmVjQlRXZFUzYnlHWThhYWJ0cHJzRWV5aTRzdkEtMTRXMWJaVTItWG9EN0YxckQwdjhDV2F0UGtSYUR1OU5GYkEzNlVDQ01tZERHeDEyYl8yYTFCRDd4ejBZckhJay12MmM1ZVBfMFFweTZQ?oc=5",
-        "published": "Tue, 08 Dec 2026 21:08:04 GMT",
-        "tone": "bearish",
         "reliable": false
       }
     ],
