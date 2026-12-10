@@ -1,32 +1,32 @@
 {
-  "today_price": 12010.0,
+  "today_price": 12009.0,
   "yesterday_price": 12010.0,
-  "daily_change": 0.0,
-  "daily_change_percent": 0.0,
-  "daily_direction": "flat",
-  "position_30d": 39.89,
+  "daily_change": -1.0,
+  "daily_change_percent": -0.01,
+  "daily_direction": "down",
+  "position_30d": 41.34,
   "classification": "NORMAL_RANGE",
   "classification_label": "NORMAL RANGE",
   "period_7d": {
     "low": 11800.0,
     "high": 12100.0,
-    "average": 11989.29,
-    "change": 100.0,
-    "change_percent": 0.84,
+    "average": 12003.43,
+    "change": 209.0,
+    "change_percent": 1.77,
     "count": 7
   },
   "period_30d": {
     "low": 11300.0,
-    "high": 13080.0,
-    "average": 12014.3,
-    "change": -1070.0,
-    "change_percent": -8.18,
+    "high": 13015.0,
+    "average": 11978.6,
+    "change": -1006.0,
+    "change_percent": -7.73,
     "count": 30
   },
   "period_90d": {
     "low": 11300.0,
     "high": 14285.0,
-    "average": 13070.88,
+    "average": 13047.03,
     "change": null,
     "change_percent": null,
     "count": 90
@@ -34,14 +34,14 @@
   "period_365d": {
     "low": 11300.0,
     "high": 16061.1,
-    "average": 13495.56,
+    "average": 13496.6,
     "change": null,
     "change_percent": null,
     "count": 276
   },
-  "history_days": 320,
-  "as_of_date": "2026-12-09",
-  "last_updated": "2026-12-09T23:05:57.607659+05:30",
+  "history_days": 321,
+  "as_of_date": "2026-12-10",
+  "last_updated": "2026-12-10T08:59:21.966248+05:30",
   "city": "Hyderabad",
   "karat": "22K",
   "source": "goodreturns",
@@ -53,43 +53,43 @@
     "bias": "NEUTRAL",
     "bias_label": "Neutral / sideways",
     "confidence": "MEDIUM",
-    "score": -15.0,
-    "band_low": 11879.0,
-    "band_high": 12141.0,
+    "score": -10.7,
+    "band_low": 11914.0,
+    "band_high": 12104.0,
     "usd_inr_rate": 92.5,
     "usd_inr_as_of": "2026-12-09",
     "usd_inr_daily_pct": -0.043,
     "usd_inr_7d_pct": -0.527,
     "factors": [
-      "7-day gold trend up (+0.84%)",
+      "7-day gold trend up (+1.77%)",
       "USD/INR 92.50 (-0.04% today)",
       "Rupee stronger ₹ vs USD over 7D (-0.53%)",
-      "Global headlines mixed/neutral · 3 from recognised sources"
+      "Global headlines lean bearish (1/5) · 2 from recognised sources"
     ],
     "news": [
       {
-        "title": "Gold price could struggle for another 3-6 months as Fed tightening weighs on demand – Metals Focus - Kitco",
-        "source": "Kitco",
-        "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxORXdnNk5XVk9UNVNkNDlpb281dTZZQTZkMDRMUldXazlVWEQxZC1FdGdFMzYwNWt2U29hVHpYMWp4Mm5ZVDZTTklVd0hVU1NPRFJLUmF3cEJ6Q2RSeWJvY0FfZG5MNEFRNld2S0V4alU4U2hjTHZMMXk4bGRSaEwwbVQ3cEFoamg0ZE94N3BpNHNKY1VkUnRoRU9DSkYtMkQ2Z2hud2U3dDRheWxyUTdSZGc5UzRCNm1UcHln?oc=5",
-        "published": "Tue, 08 Dec 2026 21:03:53 GMT",
-        "tone": "neutral",
-        "reliable": true
-      },
-      {
-        "title": "Gold price outlook: Why the Fed's 2027 rate projections could decide bullion's next move - Livemint",
-        "source": "Livemint",
-        "link": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxQdjRBejI2UDhrZHRFNDFKQWh2Z2lCQjhqa0JNX1dMVDNjbFlKMF9rdi13ek9UeFZwSVRzN2FLSGt4Wk9DOU1yaW84aFh1WEJNcFJZSnRuSGZzNEk1aWJ5UUNHZXJScFBJSGdYWTdXUTZpYklQTk9oMXpuTEpTSW0ySXNmekFPbWZlRWtlSFJkbWJBUUU1MnktTmxlU3BvZzhIN294SV8tN3lGSXVvMzhpeThtNmZEdXYwRGphcFU5cl9MR0Joc003dDNiRU16MHViTEFwY0xzZzFaVmctOFlwREVxb9IB6AFBVV95cUxQckZvNGFQOUtPYXcwckR0dWc4TGs1WlhxNWxkVU13WGZWTVF4SWZFNkFlb1pHblVLSXBOMS1aRmQ2RGxBQWNtaDc5dmRCQ3F1UGItVjBVbTh0bFhhYS01UmdpMjVPbEJUT1FaMTlpbGs0b3h1OG5ZRVRoaUFRb1pSc3pJRVhPcUV5X1BobDlHRkE2Y1BWaFRpQ0Y4eld4ZGlUZFJjYUZNVkpPeVlGNjVaSHJGNXdzXzJkbWxPd3NtSlB2Zm02elhScWhsOHRWb19ieFkwV09vWG9lMko4TXcwQUdpSHhSVjd2?oc=5",
-        "published": "Wed, 09 Dec 2026 06:43:36 GMT",
-        "tone": "neutral",
-        "reliable": true
-      },
-      {
-        "title": "Gold rises as dollar pauses ahead of Fed rate decision - Reuters",
+        "title": "Gold hits three-week high as Fed Chairman Warsh's dovish remarks weigh on yields - Reuters",
         "source": "Reuters",
         "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPdDZnZV9vOHJ6R3l6NXlzZXIwU0dXd2xxRlJWb3MtUDcxWXp6Z1RXck9mUS1kZmJFbXlxcTQ1WDBCR2g4MWVLTEhLajd6aTlOLWd2dk5kZnd6dVdtZ0pDNkhpNk1IcE9pN1NHZ3JzdXJIZFotTnU2Sjk4c0NweTBRa1RkQzFiLXZrbkRoWkowSGs?oc=5",
-        "published": "Wed, 09 Dec 2026 13:32:19 GMT",
+        "published": "Wed, 09 Dec 2026 21:29:47 GMT",
         "tone": "neutral",
         "reliable": true
+      },
+      {
+        "title": "Gold jumps nearly 2%, silver surges over 4% after Fed rate hike - Kitco PM Report - Kitco",
+        "source": "Kitco",
+        "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQZnQzRGlwM1dndjBpb2lzWXJzMVRaWVNkVl80dlBtQmtIelNxYWh2N1lRRS1jVHVqUDVfSVV6RnpkNTBnMjUxMWNXaHowMVBHbnMyT3RoWHJ4ZEJXTUttOUhuZk9ISjRCYTZoMjJwRFgzcE5mUGNnOTZnUEdxRXFDV0w2ZldjQUhwVEFUQWh1ZHJUdkVVY0lWX3JIRkdMekhtdUpKbDU4MmZ3alFnOTB2WDdMM0Vfdw?oc=5",
+        "published": "Wed, 09 Dec 2026 22:11:57 GMT",
+        "tone": "bearish",
+        "reliable": true
+      },
+      {
+        "title": "'Everything Crash' Sees Gold Price Extend Longest Slump Since 1970 - BullionVault",
+        "source": "BullionVault",
+        "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQY0Qwdm5RRlNVeVhxUnY5aHFwQWxTT1A2MzhzanZidl9Ed29NeU1YLVpIYl9oLWhXUGxGRFFZekFucEhZVC1qVzFpM3JWYjNsck5BaEZ5MFBLdmJXSnZjN1J6LWw0S1E2QjQzYk1pbDRXelJhVnNTU3NtSVZadHN3a1Y1cGE1VzQ3RW5hRzRHaTU?oc=5",
+        "published": "Fri, 20 Nov 2026 08:00:00 GMT",
+        "tone": "neutral",
+        "reliable": false
       },
       {
         "title": "Gold Price Forecast 2027: Could Gold Reach $5,000? - GoldSilver",
