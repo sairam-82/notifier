@@ -1924,5 +1924,11 @@
     "price": 12009.0,
     "source": "goodreturns",
     "fetched_at": "2026-12-10T08:59:21.966248+05:30"
+  },
+  {
+    "date": "2026-12-11",
+    "price": 12025.0,
+    "source": "goodreturns",
+    "fetched_at": "2026-12-11T00:41:45.689459+05:30"
   }
 ]
