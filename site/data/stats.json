@@ -1,32 +1,32 @@
 {
-  "today_price": 11660.0,
-  "yesterday_price": 12009.0,
-  "daily_change": -349.0,
-  "daily_change_percent": -2.91,
-  "daily_direction": "down",
-  "position_30d": 23.76,
-  "classification": "LOW_RANGE",
-  "classification_label": "LOW RANGE",
+  "today_price": 11780.0,
+  "yesterday_price": 11660.0,
+  "daily_change": 120.0,
+  "daily_change_percent": 1.03,
+  "daily_direction": "up",
+  "position_30d": 34.41,
+  "classification": "NORMAL_RANGE",
+  "classification_label": "NORMAL RANGE",
   "period_7d": {
     "low": 11660.0,
     "high": 12100.0,
-    "average": 11983.43,
-    "change": -440.0,
-    "change_percent": -3.64,
+    "average": 11937.71,
+    "change": -320.0,
+    "change_percent": -2.64,
     "count": 7
   },
   "period_30d": {
     "low": 11300.0,
-    "high": 12815.0,
-    "average": 11933.43,
-    "change": -1155.0,
-    "change_percent": -9.01,
+    "high": 12695.0,
+    "average": 11898.93,
+    "change": -915.0,
+    "change_percent": -7.21,
     "count": 30
   },
   "period_90d": {
     "low": 11300.0,
     "high": 14285.0,
-    "average": 13019.14,
+    "average": 12992.59,
     "change": null,
     "change_percent": null,
     "count": 90
@@ -39,9 +39,9 @@
     "change_percent": null,
     "count": 276
   },
-  "history_days": 322,
-  "as_of_date": "2026-12-11",
-  "last_updated": "2026-12-11T11:34:04.166462+05:30",
+  "history_days": 323,
+  "as_of_date": "2026-12-12",
+  "last_updated": "2026-12-12T01:55:35.205792+05:30",
   "city": "Hyderabad",
   "karat": "22K",
   "source": "goodreturns",
@@ -53,18 +53,18 @@
     "bias": "SLIGHTLY_DOWN",
     "bias_label": "Slightly downward bias",
     "confidence": "MEDIUM",
-    "score": -32.2,
-    "band_low": 11542.0,
-    "band_high": 11778.0,
-    "usd_inr_rate": 92.78,
-    "usd_inr_as_of": "2026-12-10",
-    "usd_inr_daily_pct": 0.303,
-    "usd_inr_7d_pct": -0.204,
+    "score": -66.4,
+    "band_low": 11653.0,
+    "band_high": 11907.0,
+    "usd_inr_rate": 92.42,
+    "usd_inr_as_of": "2026-12-11",
+    "usd_inr_daily_pct": -0.388,
+    "usd_inr_7d_pct": -0.602,
     "factors": [
-      "7-day gold trend down (-3.64%)",
-      "USD/INR 92.78 (+0.30% today)",
-      "Rupee stronger ₹ vs USD over 7D (-0.20%)",
-      "Global headlines mixed/neutral · 3 from recognised sources"
+      "7-day gold trend down (-2.64%)",
+      "USD/INR 92.42 (-0.39% today)",
+      "Rupee stronger ₹ vs USD over 7D (-0.60%)",
+      "Global headlines lean bearish (1/5) · 3 from recognised sources"
     ],
     "news": [
       {
@@ -76,34 +76,34 @@
         "reliable": true
       },
       {
-        "title": "Gold price sees further selling pressure as U.S. inflation remains stubbornly elevated - Kitco",
-        "source": "Kitco",
-        "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxORFZaUnJLZkpVSnZiSGptb1ZPVXp0ME1jQUNsc0o0anp2dl9mS2pPQkhtYThlQVNuNkxmWElHM2puNDlEUUJlOGo0cWhfMEJGRlpQM1BvTXc0T2J6WEY3dU03QU5WZFItWHJWWUtvM0ZyeTl4Qzl6aFdTVV91M3RvYnE4Q1dsWG1hdzRGazdDUDExQWRCOEUyc2JrWVBNYlBRQnVwYmp0TnBTRWxXRlZBNXpraUo4VERyWHc?oc=5",
-        "published": "Thu, 10 Dec 2026 13:31:54 GMT",
-        "tone": "bullish",
+        "title": "Gold rebounds as dollar, Treasury yields retreat, on track for weekly loss - Reuters",
+        "source": "Reuters",
+        "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOT3J5LWhXT01JekxvZlpHNC02VkpuS1pTTXBJbXR4Q0JnbDJyaVhiMk00X3Q3UGt4R3BpVmVaY3h6a2JrWUNnTG1MeFNkdzJSV0hucFVhM3Fhd1dHaEUydHRTajlRRVBfX0lGcTJUNWdCUkUxSkRiMUQzc0M3U0pqZU03QVV0ZUo2WHZzNEt3MnBFZnlGc1dNT2dNbnRsSXJoT3ZjaWdZQnI?oc=5",
+        "published": "Fri, 11 Dec 2026 16:48:07 GMT",
+        "tone": "bearish",
         "reliable": true
       },
       {
-        "title": "Gold set for biggest intraday drop in over one month as Fed outlook weighs - Reuters",
-        "source": "Reuters",
-        "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxORldfMC1ycDBqODdPN3NQRTZYLVJnenY5YmxJcm1sUTN2aU50blFYUWxpSWRQUldWT0ZEWEJpMEI2eDBRSGxuc3k5NEx4TTFVTVZyNjhURHlaNmxZUjZxdnBUc3ppQ2tGTkpWWVVqNjFia2I4S0dmLWFBS3ZTM0V6QWtpcG92V29QV2lLTFhFZUtYWlJObWRJdXlNN3JCQTBuRmNR?oc=5",
-        "published": "Thu, 10 Dec 2026 19:26:31 GMT",
-        "tone": "bearish",
+        "title": "Texas buys $500 million in gold bullion; comptroller says U.S. fiat currency can’t be trusted - Kitco",
+        "source": "Kitco",
+        "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQZUpuZUUzeDI2YWRiT1p2SlZ5Y1RZNXdQQ1J4WkR6YXJBR3Y2OE5IM2FEWUptM0JSdjJzWlRjd2k2d2M5dWIyRGhRV0tMdnllZGZVTlM2SzJ0VmRMdFBNVXNnSFczR0N1LTl0RVZSSmhGa0JLcGpqNFhqVnA5ZHhPNnJTMGtMSVJUakZ3dG9WUkQ3X2EwMEoxcTZPd1ZtdzZYWXhTdDUzS1RoYmpmdm9SQXdvQjdBdTVzd18xdA?oc=5",
+        "published": "Fri, 11 Dec 2026 14:18:26 GMT",
+        "tone": "neutral",
         "reliable": true
+      },
+      {
+        "title": "Current price of gold as of December 11, 2026 - Fortune",
+        "source": "Fortune",
+        "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE1ZbXZrOUxBVmluWnJVdm40X0lManhRdFVZTS0zWk9SNHQ3ZXBmOV9TZ3RkRTlYXzk3dkpRZDlBclVOUnhXMkp1bGhraHVsb1c3RVVVQ2hzeGtJNlVWYUlXNzE3d3B4LTkyd2JOX0Nn?oc=5",
+        "published": "Fri, 11 Dec 2026 13:59:00 GMT",
+        "tone": "neutral",
+        "reliable": false
       },
       {
         "title": "Gold Futures - CME Group",
         "source": "CME Group",
         "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTFBQZE1xS1lpN29RNGg5aTVpZDg3aUNRY2JneWhWb092Ympzbk11X1hKX25XcmFzY0tKb3M5RlJPc05GbWpjSkMtMUM0TDBxWmdHMnJGOTNGOXVqc2M3b0pPZUVuOA?oc=5",
-        "published": "Tue, 08 Dec 2026 05:05:15 GMT",
-        "tone": "neutral",
-        "reliable": false
-      },
-      {
-        "title": "Gold Outlook 2027: Navigating the bends - World Gold Council",
-        "source": "World Gold Council",
-        "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE5Pay1CTDItcVd3djlUWVFVclVYNUVRSkhNeko1QXdvVW8wYkdWd3BGUG1lVjFLcXFQQ0tEdVJGTDluMWpCQlRYRThpamlqdFBYazZUaXhuX2xLSS02MWtiN0h5eElsUQ?oc=5",
-        "published": "Thu, 10 Dec 2026 12:00:00 GMT",
+        "published": "Wed, 09 Dec 2026 21:44:46 GMT",
         "tone": "neutral",
         "reliable": false
       }
