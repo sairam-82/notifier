@@ -10,15 +10,15 @@
   "period_7d": {
     "low": 11660.0,
     "high": 12010.0,
-    "average": 11914.86,
-    "change": -135.0,
-    "change_percent": -1.13,
+    "average": 11895.57,
+    "change": -150.0,
+    "change_percent": -1.25,
     "count": 7
   },
   "period_30d": {
     "low": 11300.0,
     "high": 12615.0,
-    "average": 11873.77,
+    "average": 11848.6,
     "change": -755.0,
     "change_percent": -5.98,
     "count": 30
@@ -26,7 +26,7 @@
   "period_90d": {
     "low": 11300.0,
     "high": 14285.0,
-    "average": 12968.31,
+    "average": 12944.09,
     "change": null,
     "change_percent": null,
     "count": 90
@@ -34,14 +34,14 @@
   "period_365d": {
     "low": 11300.0,
     "high": 16061.1,
-    "average": 13490.82,
+    "average": 13484.95,
     "change": null,
     "change_percent": null,
-    "count": 277
+    "count": 278
   },
-  "history_days": 324,
-  "as_of_date": "2026-12-13",
-  "last_updated": "2026-12-13T10:18:47.436565+05:30",
+  "history_days": 325,
+  "as_of_date": "2026-12-14",
+  "last_updated": "2026-12-14T00:17:58.897789+05:30",
   "city": "Hyderabad",
   "karat": "22K",
   "source": "goodreturns",
@@ -53,7 +53,7 @@
     "bias": "SLIGHTLY_DOWN",
     "bias_label": "Slightly downward bias",
     "confidence": "MEDIUM",
-    "score": -51.3,
+    "score": -52.5,
     "band_low": 11733.0,
     "band_high": 11987.0,
     "usd_inr_rate": 92.42,
@@ -61,25 +61,25 @@
     "usd_inr_daily_pct": -0.388,
     "usd_inr_7d_pct": -0.602,
     "factors": [
-      "7-day gold trend down (-1.13%)",
+      "7-day gold trend down (-1.25%)",
       "USD/INR 92.42 (-0.39% today)",
       "Rupee stronger ₹ vs USD over 7D (-0.60%)",
       "Global headlines lean bearish (1/5) · 3 from recognised sources"
     ],
     "news": [
       {
-        "title": "Gold is heading for its worst year since 2013 with market looking for a bottom - CNBC",
-        "source": "CNBC",
-        "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBjQ3hNd0E5cEFGckUtNzQyOGNiaWFtRjZIa3VYMDJicnZuZ3V4eWxPV29JZmtteHBUcVJpblg3cENaWDBqXzhfQWstLVVEOEh2OTE2Z183RlRFVVo5RjlqLTBXNWFtNnZkUmgwYtIBckFVX3lxTE9Fa0FmakdWVGg2THB1YlBHN0ZkeUpJeXlCVlN1Wk9Ra0QtYmNhNDk3UjZMTFhMa0tRaVMwNHJVQklOQ0RqOUE1R2ZfLThfdzZLQXdING40Q3g1T1BVQTRha2JqcjlXVzBnN2VJamExdVlKUQ?oc=5",
-        "published": "Thu, 10 Dec 2026 05:27:47 GMT",
+        "title": "Gold price forecast: Is $3,400 the bottom? Key signal investors must watch before buying the precious metal in 2027 - Livemint",
+        "source": "Livemint",
+        "link": "https://news.google.com/rss/articles/CBMijAJBVV95cUxPTERiOGtiMmpPWnJvMnQxczVYaXAtdGVjVWlydnVoTzExSGRQUU85b0VlOHREX09Pal9IRDZLdlBZdDZSeUhuY1NLQThkb0I5SXJwMzZUTk5ibTE5R3FrZFVfdmkzMEJTM0dEa1Bsa0JsQmxVT3BEcXl4TmtaQ3NSOXo4bGw1MTBuRGdKUjY1bENuUE5ZZE9XZjgtbDJjb0xoSk5GWkJPMUlPTm8wUnFHdW1WQldnZnVOQWFfdTI5QUtWaWpjSC1TV3VlZUw3dWdTOUtKdkhBS1lSTmM4M0dLVTYxUzJxNlc5X19LWFdyRTRSTk5qNXRrQlFjTGtEendRVGNJcVl5V2RaNUNk0gGSAkFVX3lxTFBQX1hYS09JYWx3NTRqUThrZkpySS1heXAtV1B1SVcyd3drVXRoSEN3VzVuVnRlTUtCdUFubHhDdVZVT0FtTkNCWEw0bmxjTEptNE1UVGRuM1pWOWludnYwWXFBcTFpNHppTEVXOE1BMXhLdTJMb1dfYkF0Y2tPVEV5b2lOZHk0ZXVlTnRqbkEydUtpUUlrVThCdXZvOVBFVjRsNGplUmZNeWZ6YlBYdWV2My1sdnhqbWttenBiM3lFLXBUSTFkU1NSbnpJQzdHVnR3bXJveGdBNEJuRElDYkdMZkFmVnhyTEtFbUtBa00xWkhCcUFpc3g3dEthYmNiamkzNHR1OFZ2RkMwTUpyS3QxeUE?oc=5",
+        "published": "Sun, 13 Dec 2026 12:47:38 GMT",
         "tone": "neutral",
         "reliable": true
       },
       {
-        "title": "Gold set for biggest intraday drop in over one month as Fed outlook weighs - Reuters",
-        "source": "Reuters",
-        "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxORldfMC1ycDBqODdPN3NQRTZYLVJnenY5YmxJcm1sUTN2aU50blFYUWxpSWRQUldWT0ZEWEJpMEI2eDBRSGxuc3k5NEx4TTFVTVZyNjhURHlaNmxZUjZxdnBUc3ppQ2tGTkpWWVVqNjFia2I4S0dmLWFBS3ZTM0V6QWtpcG92V29QV2lLTFhFZUtYWlJObWRJdXlNN3JCQTBuRmNR?oc=5",
-        "published": "Thu, 10 Dec 2026 14:12:35 GMT",
+        "title": "Gold rebounds as dollar, Treasury yields retreat, on track for weekly loss - CNBC",
+        "source": "CNBC",
+        "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNRVZwdkNfYlBWb1JGdjhNU0VXaVdYaUF1TE42U2tDWEo2bm5VSVkyaFg4TjZ4ODlDcGZtbjNlclF2cW12cWgxMzQtbmJhMHRJTWxrakJRX0NtdGM5MGE3NWpWYXU1akxSM29EeWt3YWE5OUxZY19jMFBWRTBENXFzT1NLY0JnZEZEOXM1TFZxQmFldTFVTFZxZ2J3QlcxNFlSejk40gGoAUFVX3lxTE5hc1pQV2hXYVBvaWpCNnlwLWs4VGpzZnZGU05ubUxyWm00VC13c0ExVWVSR1FiSFJDaHZBNDM2Q2g4T0tCWVVmM0dGLWlPOEI1X1FDS3l6VllHMThnVjgyMi1MVFpTa3d5VGFwRDY5NFlJalFFTVM5c1NiTkRSNlF0NjBCVWlrUVRoNGtJb2JRd1RjbDlOQU9USVZicWlVVEpOdzgyMkhnOA?oc=5",
+        "published": "Fri, 11 Dec 2026 06:56:14 GMT",
         "tone": "bearish",
         "reliable": true
       },
@@ -92,10 +92,10 @@
         "reliable": true
       },
       {
-        "title": "'The Worst May Be Over': Should You Buy Gold Now? What 2027 Price Forecasts Show - NDTV Profit",
-        "source": "NDTV Profit",
-        "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNNG0tQllYcDB2RnRBYlRsbW16X05IeG9TWTVIeVg4cXd5eEUxY0piaWRjZkxTWTU4VlpZRnU1VkFvQjhrejlJQi1TSERNR1VVUk5fSHdPeGo1NjVPRXlTRDZNemxNRnc4R1ZQRTZfUjlndzBFTDZBZTJUZWZ4OXN5VWpLTnZualRfOUtRUzVZQnh4N0I2ZDU1ZmxGOGhXOTJPX1FOaUE2aS1LYVVVVmRqRXl0MmV6SG1f0gHAAUFVX3lxTFA5WTc5WkZWRHVaa1lYbjdCNmxmQ190VTVwVzhNQXB2WHJPMHJmRmRsMExjTWlBMEczLVlUNy1sdkZBeGtMclRxWF9ldGo2UkJiOHlCNVVEeGYyNjlnZ3lNbUlqaXZabC1yMkphWlVCeXRFdzMtWU03aUZzS2IyeERrMGhaVG02QzJyT1A2Vk9kMWNadmRjNjZ3OTVKRG94bmtpSC1TekpsTHhyS1RKRnlrVENGTUdGWEdiWUo1WGM2OQ?oc=5",
-        "published": "Sat, 12 Dec 2026 11:20:18 GMT",
+        "title": "Black Is Gold holiday market in northeast Oklahoma City brings smiles and support - KOCO",
+        "source": "KOCO",
+        "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPZ2V4ZGZVck1PTXYxX2VTNUZ5cEY1UG53YWNxd2RvX1ZuYjZ5S3BEcDI2WXdCclJBVUNCVVcySVMwWDQwbTZaRU94VWd0YmJuWmtDNVJtNm8yLVJoLWxWVjJWazhQcXFmWTBNaW5zOEx6eWpNQ3B1QVhjd2hqSEt5N1hnRXMyalBsMHVFX0ZZdjJpb0ZW?oc=5",
+        "published": "Sun, 13 Dec 2026 17:30:00 GMT",
         "tone": "neutral",
         "reliable": false
       },
