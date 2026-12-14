@@ -1,32 +1,32 @@
 {
-  "today_price": 11860.0,
+  "today_price": 11859.0,
   "yesterday_price": 11860.0,
-  "daily_change": 0.0,
-  "daily_change_percent": 0.0,
-  "daily_direction": "flat",
-  "position_30d": 42.59,
+  "daily_change": -1.0,
+  "daily_change_percent": -0.01,
+  "daily_direction": "down",
+  "position_30d": 42.51,
   "classification": "NORMAL_RANGE",
   "classification_label": "NORMAL RANGE",
   "period_7d": {
     "low": 11660.0,
     "high": 12010.0,
-    "average": 11895.57,
-    "change": -150.0,
-    "change_percent": -1.25,
+    "average": 11895.43,
+    "change": -151.0,
+    "change_percent": -1.26,
     "count": 7
   },
   "period_30d": {
     "low": 11300.0,
     "high": 12615.0,
-    "average": 11848.6,
-    "change": -755.0,
-    "change_percent": -5.98,
+    "average": 11848.57,
+    "change": -756.0,
+    "change_percent": -5.99,
     "count": 30
   },
   "period_90d": {
     "low": 11300.0,
     "high": 14285.0,
-    "average": 12944.09,
+    "average": 12944.08,
     "change": null,
     "change_percent": null,
     "count": 90
@@ -41,7 +41,7 @@
   },
   "history_days": 325,
   "as_of_date": "2026-12-14",
-  "last_updated": "2026-12-14T00:17:58.897789+05:30",
+  "last_updated": "2026-12-14T09:26:30.803646+05:30",
   "city": "Hyderabad",
   "karat": "22K",
   "source": "goodreturns",
@@ -53,15 +53,15 @@
     "bias": "SLIGHTLY_DOWN",
     "bias_label": "Slightly downward bias",
     "confidence": "MEDIUM",
-    "score": -52.5,
-    "band_low": 11733.0,
-    "band_high": 11987.0,
+    "score": -52.6,
+    "band_low": 11732.0,
+    "band_high": 11986.0,
     "usd_inr_rate": 92.42,
     "usd_inr_as_of": "2026-12-11",
     "usd_inr_daily_pct": -0.388,
     "usd_inr_7d_pct": -0.602,
     "factors": [
-      "7-day gold trend down (-1.25%)",
+      "7-day gold trend down (-1.26%)",
       "USD/INR 92.42 (-0.39% today)",
       "Rupee stronger ₹ vs USD over 7D (-0.60%)",
       "Global headlines lean bearish (1/5) · 3 from recognised sources"
@@ -100,10 +100,10 @@
         "reliable": false
       },
       {
-        "title": "Current price of gold as of December 11, 2026 - Fortune",
-        "source": "Fortune",
-        "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE1ZbXZrOUxBVmluWnJVdm40X0lManhRdFVZTS0zWk9SNHQ3ZXBmOV9TZ3RkRTlYXzk3dkpRZDlBclVOUnhXMkp1bGhraHVsb1c3RVVVQ2hzeGtJNlVWYUlXNzE3d3B4LTkyd2JOX0Nn?oc=5",
-        "published": "Fri, 11 Dec 2026 13:59:00 GMT",
+        "title": "Gold Outlook 2027: Navigating the bends - World Gold Council",
+        "source": "World Gold Council",
+        "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE5Pay1CTDItcVd3djlUWVFVclVYNUVRSkhNeko1QXdvVW8wYkdWd3BGUG1lVjFLcXFQQ0tEdVJGTDluMWpCQlRYRThpamlqdFBYazZUaXhuX2xLSS02MWtiN0h5eElsUQ?oc=5",
+        "published": "Thu, 10 Dec 2026 12:00:00 GMT",
         "tone": "neutral",
         "reliable": false
       }
