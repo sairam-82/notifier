@@ -1,32 +1,32 @@
 {
-  "today_price": 11775.0,
+  "today_price": 11725.0,
   "yesterday_price": 11859.0,
-  "daily_change": -84.0,
-  "daily_change_percent": -0.71,
+  "daily_change": -134.0,
+  "daily_change_percent": -1.13,
   "daily_direction": "down",
-  "position_30d": 38.31,
+  "position_30d": 34.27,
   "classification": "NORMAL_RANGE",
   "classification_label": "NORMAL RANGE",
   "period_7d": {
     "low": 11660.0,
     "high": 12010.0,
-    "average": 11861.86,
-    "change": -235.0,
-    "change_percent": -1.96,
+    "average": 11854.71,
+    "change": -285.0,
+    "change_percent": -2.37,
     "count": 7
   },
   "period_30d": {
     "low": 11300.0,
     "high": 12540.0,
-    "average": 11820.57,
-    "change": -765.0,
-    "change_percent": -6.1,
+    "average": 11818.9,
+    "change": -815.0,
+    "change_percent": -6.5,
     "count": 30
   },
   "period_90d": {
     "low": 11300.0,
     "high": 14285.0,
-    "average": 12918.63,
+    "average": 12918.08,
     "change": null,
     "change_percent": null,
     "count": 90
@@ -34,14 +34,14 @@
   "period_365d": {
     "low": 11300.0,
     "high": 16061.1,
-    "average": 13483.57,
+    "average": 13483.39,
     "change": null,
     "change_percent": null,
     "count": 278
   },
   "history_days": 326,
   "as_of_date": "2026-12-15",
-  "last_updated": "2026-12-15T01:52:31.999164+05:30",
+  "last_updated": "2026-12-15T15:45:46.288789+05:30",
   "city": "Hyderabad",
   "karat": "22K",
   "source": "goodreturns",
@@ -53,38 +53,30 @@
     "bias": "SLIGHTLY_DOWN",
     "bias_label": "Slightly downward bias",
     "confidence": "MEDIUM",
-    "score": -54.6,
-    "band_low": 11653.0,
-    "band_high": 11897.0,
+    "score": -53.7,
+    "band_low": 11599.0,
+    "band_high": 11851.0,
     "usd_inr_rate": 92.19,
     "usd_inr_as_of": "2026-12-14",
     "usd_inr_daily_pct": -0.249,
     "usd_inr_7d_pct": -0.582,
     "factors": [
-      "7-day gold trend down (-1.96%)",
+      "7-day gold trend down (-2.37%)",
       "USD/INR 92.19 (-0.25% today)",
       "Rupee stronger ₹ vs USD over 7D (-0.58%)",
-      "Global headlines mixed/neutral · 3 from recognised sources"
+      "Global headlines lean bullish (1/5) · 3 from recognised sources"
     ],
     "news": [
       {
-        "title": "Gold price outlook: will another pullback come before the recovery? - Kitco",
-        "source": "Kitco",
-        "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPX3B3Wm9RSXZxU0dWMXRpWkFkUHd1VTd3NHpBMWE4MDNEWkhrRm9ReUZHX0hDa19KRzdMRWNuMDFhNTh6OFN3U3pQM2ItUmJfRWhuUkJQWTFnLU12c3h5aDJnWHJlejNWaW1DclJwdXdjeXF0dkMwX1lKT3pMa1hIQ2pXbGpKTVNsbEN2TW9YUU9ZUjZCWVNZTWlNMA?oc=5",
-        "published": "Mon, 14 Dec 2026 15:12:45 GMT",
-        "tone": "neutral",
+        "title": "Gold gains 1% as US yields ease ahead of inflation data - Reuters",
+        "source": "Reuters",
+        "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQdjlDZGVwQXNYcTZPSVZkSldjRnhHclgtQ3FJOWJTTjdkUndZU1NDdUZ3SUxkUXNmUnREM0VlWjU5M1ctV3lRWDRtcldLMm5PSmVCVnhETTItZlFBTGx0b3ByYzU1WHRzZldCRlhva2tlMUZyRFh0QktjaWwtY0dSS1Jmdm9VclFnWE13Nm1uRDNaUnFh?oc=5",
+        "published": "Tue, 15 Dec 2026 09:15:28 GMT",
+        "tone": "bullish",
         "reliable": true
       },
       {
-        "title": "Gold price, silver rate today down. Check latest bullion projections for precious metal - The Economic Times",
-        "source": "The Economic Times",
-        "link": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxNaUdmbDBsSUhCTE1vTkhOLVJxd1RJRl9GZUIyUWkzMDNsTzJjOTZwNzZuZVJlUUU5d2RvZHdhYm8zX3VOQmVMM09aSi1WSEtkTGVXdUtNVmRlYVpSb21pVkI2R19qNHd0TnNjV2Q5NzJCa1hQZVJrRjNFSUszWjQ1Y29pWjNncEFuTnl4Y3U1WTZJMHJUR0prVzJuV2ZLTkVtZWN0aVBNeGZMS2tObUtWZC04YlVMeDJyUlpJbnI3RFhOS3dxWlQzOG9fOEZ1RldwUkllOGFlTEhIby1aZXdOZ0daUlpEelBxcXfSAe8BQVVfeXFMTVNOT3lkNFl0dm9XTDRwM3ltVXFqRDZ4bWpIVGowWTJhTjRWMnFQMi1DRHBaeXc2TjFGZjNNbnB4Y1lrR1VjSjRLaE9WaDhNbkhLTmRWamYxNGlvTFhEbi1DWjlpRmJXelZkbWtnWW1kVGpKWWZPd24yQzQ5ZERVaHBnNG1JTWFPaVQyeDRhVk9nWHFEcFhpQjBrdXFVT2tEeV9fZW5yaHNwUm9tMm0tWnowMmpUV1FCM295U2dodmMxTUYtT3ZQVlVycXlvaW9GVTdkc25lOGQtejJ2aFpCcTFnX281TWRzalJVbW1jYnM?oc=5",
-        "published": "Mon, 14 Dec 2026 13:50:28 GMT",
-        "tone": "neutral",
-        "reliable": true
-      },
-      {
-        "title": "Invest in gold?: The pricing outlook for 2027 as the market, U.S. dollar and rates weigh on metals - CNBC",
+        "title": "Invest in gold?: The price outlook for 2027 as the market, U.S. dollar and rates weigh on metals - CNBC",
         "source": "CNBC",
         "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTE4zZm4xV3B6N3RpallhbGVQQmVtUGZpU1dDckp5LVBaSHgwTDRWUTVSZXhDX3Nvc2ZNQmE2WjlJVk16Qnd4NmxsREVrdjk0ek5lcGthZ3RobzI1YnVXQzVLakU5MFhTWjk1bVNWeUdZdUUtUGtEaVpybm5n0gF_QVVfeXFMTXdXZ19iLXhKMVN1VmU4c3ZjYWdYWDhURVdHeTdYaHZCR2Nycm9BTHRXRElyTXV4bDhaWjRKdS1PeUNpOWk0MEZ5VEdsWHFVeHp4T2tkYUpoMjhaekNPWHNGM194NlExOFdKaF94TC1DNFZOMFlUTGJRMFZWcmVBWQ?oc=5",
         "published": "Mon, 14 Dec 2026 13:59:04 GMT",
@@ -92,18 +84,26 @@
         "reliable": true
       },
       {
-        "title": "China gold market update: Strong wholesale demand in November | Post by Ray Jia,Hanyang Ye | Insights - World Gold Council",
-        "source": "World Gold Council",
-        "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNdmhDdnZaczcyQ0VsOHV2ZGdoOWlxTXdCelBmQ0h5UEFFaUlsMnhWWU9CdG14bFYybVMwd2J5RWxyRW85R1RuVHFvaUVxSmV1SU5lS1NOcDM2ZEc3czEzY0ZLLUhxQlpuTS1iUUttbWtvZEw1eEU2SDZGQ2pMZ1pWZUwzeUpKd3YtVGY3eWtBdVV0WjBRTjM0dkZyZVJxV0FUbUdJOTEzY1U?oc=5",
-        "published": "Mon, 14 Dec 2026 14:01:06 GMT",
+        "title": "Texas buys $500 million in gold bullion; comptroller says U.S. fiat currency can’t be trusted - Kitco",
+        "source": "Kitco",
+        "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQZUpuZUUzeDI2YWRiT1p2SlZ5Y1RZNXdQQ1J4WkR6YXJBR3Y2OE5IM2FEWUptM0JSdjJzWlRjd2k2d2M5dWIyRGhRV0tMdnllZGZVTlM2SzJ0VmRMdFBNVXNnSFczR0N1LTl0RVZSSmhGa0JLcGpqNFhqVnA5ZHhPNnJTMGtMSVJUakZ3dG9WUkQ3X2EwMEoxcTZPd1ZtdzZYWXhTdDUzS1RoYmpmdm9SQXdvQjdBdTVzd18xdA?oc=5",
+        "published": "Fri, 11 Dec 2026 14:18:26 GMT",
+        "tone": "neutral",
+        "reliable": true
+      },
+      {
+        "title": "Australia’s central bank sells nearly half its gold reserves in first sale since 1997 - South China Morning Post",
+        "source": "South China Morning Post",
+        "link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxOOElBNFhTQVRIQnR4XzBTTTUzd0V2dG9mNjl1OVctMWlGUFpCVnRVRVREb3E4RTQzbDhhd29SaDNFVjR4eUxNNTBGRFh1VGxTVHVMTlR4cVVUdXpBOF8xdkxRaTBSNGliOE1Md09TYXdhV3MzczUzbUZtbDhfbjFqS2VJcmdZeXpxT2F0em8yOS1WMVpyZTlsR1NFc0NCUVg3aGN1ek1qX0tOcXBPLUlGMUNXaFlKUFVNQnZGNGVKVkN0anhoMEJFNmxDZlo0UFXSAc8BQVVfeXFMUG9IbG1ZWTA0SXhYZHJYbU5HV3VmREtsWnFHOGgyaFZYZjUwQXltQnBaMmZaX3lHeWhEQ0dEYUV4V29objBVNXJwZlVKcTZHVXNZZ0pyZzJvclVPcmZiaWRWbVFnQjVWeWJwcEVsdDZFcGtYZTlpWXJ1RkpqXzdfeHBQaS1WMWtZWWFjUGsyeTd2bXZ0dkNjQTY0d1pSeDlkUF9TSlJ1aC1DSDhnaEdnSUhrU01kamxKVWptQy02Yl9vSVhZSFpTQl9hMHRqelMw?oc=5",
+        "published": "Tue, 15 Dec 2026 01:41:12 GMT",
         "tone": "neutral",
         "reliable": false
       },
       {
-        "title": "Current price of gold as of December 14, 2026 - Fortune",
-        "source": "Fortune",
-        "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE8zUjEzNC1iUy04YVloSHZvWE9qTHhkSl85bkxzN1dLTF9BQjRWOGw1ZVVVX3pBR2l2bi1PbGd5QVo0bHp4SFdWNUFIcWZXc29CSElvTXBaZVYwc2swWUM5Q2pZRXdSakxqWlBieDFB?oc=5",
-        "published": "Mon, 14 Dec 2026 14:13:00 GMT",
+        "title": "China gold market update: Strong wholesale demand in November | Post by Ray Jia,Hanyang Ye | Insights - World Gold Council",
+        "source": "World Gold Council",
+        "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNdmhDdnZaczcyQ0VsOHV2ZGdoOWlxTXdCelBmQ0h5UEFFaUlsMnhWWU9CdG14bFYybVMwd2J5RWxyRW85R1RuVHFvaUVxSmV1SU5lS1NOcDM2ZEc3czEzY0ZLLUhxQlpuTS1iUUttbWtvZEw1eEU2SDZGQ2pMZ1pWZUwzeUpKd3YtVGY3eWtBdVV0WjBRTjM0dkZyZVJxV0FUbUdJOTEzY1U?oc=5",
+        "published": "Mon, 14 Dec 2026 14:01:06 GMT",
         "tone": "neutral",
         "reliable": false
       }
