@@ -1,32 +1,32 @@
 {
   "today_price": 11710.0,
-  "yesterday_price": 11725.0,
-  "daily_change": -15.0,
-  "daily_change_percent": -0.13,
-  "daily_direction": "down",
-  "position_30d": 35.04,
+  "yesterday_price": 11710.0,
+  "daily_change": 0.0,
+  "daily_change_percent": 0.0,
+  "daily_direction": "flat",
+  "position_30d": 44.81,
   "classification": "NORMAL_RANGE",
   "classification_label": "NORMAL RANGE",
   "period_7d": {
     "low": 11660.0,
-    "high": 12009.0,
-    "average": 11811.86,
-    "change": -299.0,
-    "change_percent": -2.49,
+    "high": 11860.0,
+    "average": 11769.14,
+    "change": 50.0,
+    "change_percent": 0.43,
     "count": 7
   },
   "period_30d": {
     "low": 11300.0,
-    "high": 12470.0,
-    "average": 11791.23,
-    "change": -760.0,
-    "change_percent": -6.09,
+    "high": 12215.0,
+    "average": 11765.9,
+    "change": -505.0,
+    "change_percent": -4.13,
     "count": 30
   },
   "period_90d": {
     "low": 11300.0,
     "high": 14285.0,
-    "average": 12892.52,
+    "average": 12865.36,
     "change": null,
     "change_percent": null,
     "count": 90
@@ -34,14 +34,14 @@
   "period_365d": {
     "low": 11300.0,
     "high": 16061.1,
-    "average": 13481.61,
+    "average": 13480.31,
     "change": null,
     "change_percent": null,
     "count": 278
   },
-  "history_days": 327,
-  "as_of_date": "2026-12-16",
-  "last_updated": "2026-12-16T20:31:31.248848+05:30",
+  "history_days": 328,
+  "as_of_date": "2026-12-17",
+  "last_updated": "2026-12-17T02:49:54.278377+05:30",
   "city": "Hyderabad",
   "karat": "22K",
   "source": "goodreturns",
@@ -50,22 +50,64 @@
   "currency": "INR",
   "unit": "gram",
   "outlook": {
-    "bias": "SLIGHTLY_DOWN",
-    "bias_label": "Slightly downward bias",
+    "bias": "NEUTRAL",
+    "bias_label": "Neutral / sideways",
     "confidence": "MEDIUM",
-    "score": -36.2,
-    "band_low": 11615.0,
-    "band_high": 11805.0,
+    "score": -12.0,
+    "band_low": 11624.0,
+    "band_high": 11796.0,
     "usd_inr_rate": 92.1,
     "usd_inr_as_of": "2026-12-16",
     "usd_inr_daily_pct": 0.109,
     "usd_inr_7d_pct": -0.432,
     "factors": [
-      "7-day gold trend down (-2.49%)",
+      "7-day gold trend up (+0.43%)",
       "USD/INR 92.10 (+0.11% today)",
-      "Rupee stronger ₹ vs USD over 7D (-0.43%)"
+      "Rupee stronger ₹ vs USD over 7D (-0.43%)",
+      "Global headlines lean bearish (1/5) · 2 from recognised sources"
     ],
-    "news": [],
+    "news": [
+      {
+        "title": "Gold price sees solid selling pressure follow flat retail sales numbers - Kitco",
+        "source": "Kitco",
+        "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOd3lJcTR5c19ObGZXOEY5eTltSklXa0o5ZWh5OEYwMUhQbmx5dDhsN0RRMUNqNU5HZ0FIZTNZd090UnJTS2lPSVY1ckpFWllCZkdQR2lXdWFuT09DYVE4RXdMSnlQMXJwM3hrRmgwY1NzZ3VsTzJtUXZmUzROa25aYTBpbnRuYUViSFVLQXZmV0VPNVp2MWRkNm1LeThTbTdydUNaaHFFaF9RaHRhYmJtTTV5QXF6d0tw?oc=5",
+        "published": "Wed, 16 Dec 2026 13:33:37 GMT",
+        "tone": "neutral",
+        "reliable": true
+      },
+      {
+        "title": "The price of gold today, Dec. 16, 2026 — and the best places to buy - CNBC",
+        "source": "CNBC",
+        "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE9VQlhFU1lnQ0xzUkpId3pwM2lRcVV4NURtVV9TN2hvUzJUVjktWnVreU9COUlhNlZ1ZzNRQVUzUUlNcFhjUXpUNjhKZEpzeEc4Q0NQejN5Y3lETzdTMXVwSm85UkpMVDNtODJHckZzWVhVQdIBd0FVX3lxTE9Mc2ZXRm1Qd3o3V0RZTnJzOGZkWFE2LU9sZGFVZ1V5S0RVQ2ZQVXVkdDREQk5ZTTh6azlEQUZ2OWt4NHJUSFpWcVJGZW5nWEZPZGpnLXR0TTc2Tms0Tmh1OFJwV3ItNTM0bEpDZ3pUWFN0ak9Fb0ZZ?oc=5",
+        "published": "Wed, 16 Dec 2026 16:04:22 GMT",
+        "tone": "neutral",
+        "reliable": true
+      },
+      {
+        "title": "China gold market update: Strong wholesale demand in November | Post by Ray Jia,Hanyang Ye | Insights - World Gold Council",
+        "source": "World Gold Council",
+        "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNdmhDdnZaczcyQ0VsOHV2ZGdoOWlxTXdCelBmQ0h5UEFFaUlsMnhWWU9CdG14bFYybVMwd2J5RWxyRW85R1RuVHFvaUVxSmV1SU5lS1NOcDM2ZEc3czEzY0ZLLUhxQlpuTS1iUUttbWtvZEw1eEU2SDZGQ2pMZ1pWZUwzeUpKd3YtVGY3eWtBdVV0WjBRTjM0dkZyZVJxV0FUbUdJOTEzY1U?oc=5",
+        "published": "Mon, 14 Dec 2026 14:01:06 GMT",
+        "tone": "neutral",
+        "reliable": false
+      },
+      {
+        "title": "Gold Has Pulled Back From Its 2026 Highs. Is Now a Good Time to Add It to Your IRA? - Fortune",
+        "source": "Fortune",
+        "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1DUjJkNW5DWDdmcjZQeVFBUThkaXl5T1o1UWF3Z293RXZ2REU0WUltdzd6M0tXOXh2cTduc0tMUmc3dk4wbTRRQTN4aVM1WFpYQnRfVVVwelFranZrTkEtWDNXdGIwUk1xZ0hjdEIxMHdsREhwdHc?oc=5",
+        "published": "Tue, 15 Dec 2026 21:07:00 GMT",
+        "tone": "neutral",
+        "reliable": false
+      },
+      {
+        "title": "Gold Price Today: Gold Falls 1.94% on December 16, 2026 - USA Today",
+        "source": "USA Today",
+        "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxORzU2QTdqY1VfaVpGWjlhVk5ZSHFFRnNTZUhsTVF5LXZpaHNCbkk0QzhVc2dUa0kyc0xrTVdYWUFlZW93bWJIX0xSY3d2cmFvVnQwcVBBcVlNSmVobVNkRHRwd3ItS0hzRUJIaEFaRjhDX01kTkk3RVJoNVUtQjFldHExNmotbGNZUE5rOXFvUkpCZHNSZi05clJPdHNXdG9mdVY4?oc=5",
+        "published": "Wed, 16 Dec 2026 17:10:00 GMT",
+        "tone": "bearish",
+        "reliable": false
+      }
+    ],
     "disclaimer": "Indicative outlook only — not financial advice. Gold prices depend on many factors; this can be wrong."
   }
 }
