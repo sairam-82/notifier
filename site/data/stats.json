@@ -41,7 +41,7 @@
   },
   "history_days": 327,
   "as_of_date": "2026-12-16",
-  "last_updated": "2026-12-16T11:34:13.545159+05:30",
+  "last_updated": "2026-12-16T20:31:31.248848+05:30",
   "city": "Hyderabad",
   "karat": "22K",
   "source": "goodreturns",
@@ -53,61 +53,19 @@
     "bias": "SLIGHTLY_DOWN",
     "bias_label": "Slightly downward bias",
     "confidence": "MEDIUM",
-    "score": -54.9,
+    "score": -36.2,
     "band_low": 11615.0,
     "band_high": 11805.0,
-    "usd_inr_rate": 92.0,
-    "usd_inr_as_of": "2026-12-15",
-    "usd_inr_daily_pct": -0.206,
-    "usd_inr_7d_pct": -0.584,
+    "usd_inr_rate": 92.1,
+    "usd_inr_as_of": "2026-12-16",
+    "usd_inr_daily_pct": 0.109,
+    "usd_inr_7d_pct": -0.432,
     "factors": [
       "7-day gold trend down (-2.49%)",
-      "USD/INR 92.00 (-0.21% today)",
-      "Rupee stronger ₹ vs USD over 7D (-0.58%)",
-      "Global headlines lean bullish (1/5) · 4 from recognised sources"
+      "USD/INR 92.10 (+0.11% today)",
+      "Rupee stronger ₹ vs USD over 7D (-0.43%)"
     ],
-    "news": [
-      {
-        "title": "Australian central bank sells almost half its gold reserves as U.S. dollar strength weighs - CNBC",
-        "source": "CNBC",
-        "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTE94WkdIbVBhbkVEOWsxMmdOMmtTdEVmMEdSa1lzUGdwRWMxV0FhWTM1NDZtX2lMTWdXRnR2M0p6MHA0WGxrV1RhanVmNzJfQXJvRUdLbWlZS2Z0VXVfUmYxb25aS1BMM29yU192SnUyODBsTWhaRGRMTtIBfkFVX3lxTE9mTUdFUnljODNBTlR5VkhmS24xT3BzenBjdU9vRlZTZXlLclM3UkNZSzNXYzNZbzFfT0hmTXR2bUlkQ1NiWDNiajQtdUg2Z3JUS2dCbGJxTXF0YW1GNGp2bGNwbktsZkxnZnRreWdFODNyYzhPRjAwMktpbWF4Zw?oc=5",
-        "published": "Tue, 15 Dec 2026 12:45:08 GMT",
-        "tone": "neutral",
-        "reliable": true
-      },
-      {
-        "title": "Gold outlook 2027: Gold remains the ultimate diversifier, but investors need patience – Robert Gottlieb - Kitco",
-        "source": "Kitco",
-        "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNeXRxcm10N3hBUHNqT2wtNkt3M3JfQlU5UUs0eHhXcFptWkZiR0NOMzZ6U2sxdjVfRXdEYTE5Y2liQVdhR3B6c1N2cW5aRWRqdE1UV1lHbm9hbU9jd1prX2xhQ0ZYdGVJYVRVdU5xeDZIMDB2UFktOHZ5RUZHTzEwSkg1NjQ1Uk5saVNnZEV6cGdKeVlxOVNmYWsybWdmOEVIeUVSd1k2b2RfZUFma2RRLV9wSDNfdXV0WHpJaG13?oc=5",
-        "published": "Tue, 15 Dec 2026 18:21:48 GMT",
-        "tone": "neutral",
-        "reliable": true
-      },
-      {
-        "title": "Gold price today: How will Bullion end the year of 2026? Check experts views - The Economic Times",
-        "source": "The Economic Times",
-        "link": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxOVjJWMTAyMTlaOENyaUtfRi10dnNJNTl0VGIwMjRCU3o3M0JrNjFXTVVUVmxqcUQ5NEtMSkV6RW10bmRRaXB5MmVLSDBydUF4X0htU0poX3JHc3JmTlVUbngxR042LU9uUGRlLTJadkpkXzlVdTF0ZGlCcS1rUm9WSFNsbzNCeDNxWTlfTTVRN21XNk5jV1RURXZrOW5hbW9FTkloU0haLVpnRHhXbmpEV1dlVnprZEhfWDZKeThyLVcycXVXd1pCamJha1VuUVlQa1ZWdDNpcHRYN3fSAeABQVVfeXFMUFF0V2tGd21kZVVLRU10cDk1RDllbTNfTmxOM0U3SVpwUmxfTXN1S1VrOVBaSUQ3Sk1kdmZ1MUZPZ1JNeDhJRFQ3a3JDLThlQXBxYlZsOXE4MVU4Q2ExTTJMX1dtNnhsVGlJdzdralZtM3g5UHFBYlpCQ0ItMUh1bm9kTndIRjJ5aml2LVZGei1CTE5RT1Z0bVEtY0JDd25GWkZUNzFvNE5hdDkwME5aQ0NfZGVHdWVFc2ZScVY1QmVMTHY5VEtsOWlONkdkLWxUQlRqSjlzNndTTnlHQXBqbVo?oc=5",
-        "published": "Tue, 15 Dec 2026 14:20:13 GMT",
-        "tone": "neutral",
-        "reliable": true
-      },
-      {
-        "title": "Gold rises on bargain hunting; inflation fears keep Fed hike bets alive - Reuters",
-        "source": "Reuters",
-        "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQdjlDZGVwQXNYcTZPSVZkSldjRnhHclgtQ3FJOWJTTjdkUndZU1NDdUZ3SUxkUXNmUnREM0VlWjU5M1ctV3lRWDRtcldLMm5PSmVCVnhETTItZlFBTGx0b3ByYzU1WHRzZldCRlhva2tlMUZyRFh0QktjaWwtY0dSS1Jmdm9VclFnWE13Nm1uRDNaUnFh?oc=5",
-        "published": "Tue, 15 Dec 2026 19:19:22 GMT",
-        "tone": "bullish",
-        "reliable": true
-      },
-      {
-        "title": "Australia central bank sells almost half its gold - The Northern Miner",
-        "source": "The Northern Miner",
-        "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNYjFVbWd2RlduYTZxbVhpZmd4WTVBWF9QNXhpNlJVRTl5ZkxvM0s3OE5xczk0Sy1SVDBvTWMzWlV2RGg0Y3lYdmxBakRaZEs3Qi1PUzhHNTJvcEx4aHlRSEduT0M3T0JxMlU3eHJ2X1luZUc5OTNoX0RDNVlFV0gya3djbVVDb1Vha29TUEVIQkstOWJSUUhtendfLTE?oc=5",
-        "published": "Tue, 15 Dec 2026 15:43:23 GMT",
-        "tone": "neutral",
-        "reliable": false
-      }
-    ],
+    "news": [],
     "disclaimer": "Indicative outlook only — not financial advice. Gold prices depend on many factors; this can be wrong."
   }
 }
