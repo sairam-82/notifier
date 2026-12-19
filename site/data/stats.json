@@ -41,7 +41,7 @@
   },
   "history_days": 330,
   "as_of_date": "2026-12-19",
-  "last_updated": "2026-12-19T15:20:39.856658+05:30",
+  "last_updated": "2026-12-19T22:44:40.714999+05:30",
   "city": "Hyderabad",
   "karat": "22K",
   "source": "goodreturns",
@@ -64,17 +64,9 @@
       "7-day gold trend down (-1.48%)",
       "USD/INR 92.31 (+0.01% today)",
       "Rupee stronger ₹ vs USD over 7D (-0.12%)",
-      "Global headlines lean bearish (1/5) · 4 from recognised sources"
+      "Global headlines lean bearish (1/5) · 3 from recognised sources"
     ],
     "news": [
-      {
-        "title": "Gold Price Canada Today | Live Gold Price in CAD - Kitco",
-        "source": "Kitco",
-        "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTFBVMHM0YXN3UkRUdlVZXzdrUjJmSHh5eFZ6Q0pSOVhYV1pLU0VzSXNhWGRVREpJbm9uX3pvSkZsMDNVRmg4a3JPYXlTY2N3OEF5Wm00MA?oc=5",
-        "published": "Sat, 19 Dec 2026 03:09:48 GMT",
-        "tone": "neutral",
-        "reliable": true
-      },
       {
         "title": "Gold set for second weekly fall as hawkish Fed keeps investors wary - Reuters",
         "source": "Reuters",
@@ -104,6 +96,14 @@
         "source": "Fortune",
         "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE5ndDh5VlRlZjR5SEM4OVB3NnlJcXRNNC1OT3laZHZoTy1MWThDVjNncmVhTEliTWpZTnRMVFRZblNKenBpV3dYRzR4LTg1N05YNUtVVHl5RmZ0QUJTMFNnTG5xWjBvSmNTU1dRTjdB?oc=5",
         "published": "Fri, 18 Dec 2026 14:19:00 GMT",
+        "tone": "neutral",
+        "reliable": false
+      },
+      {
+        "title": "Gold Price Today $3,656: Second Weekly Loss on Fed Hike Bets - FinanceFeeds",
+        "source": "FinanceFeeds",
+        "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQZ0tpck5qUkktV1FhQnBjRFA5V1pRdEVnbUszSnlZZ19ZX0dDSExIdzNHZmpiRWpCQ0ROcTRfR0Q1LUdhallsV21oN000RGpfaHNLZ2JUaXRpckI1Q0pHaFhhaFdFLUVLVzlJb2VDNUZBdWdZV3I3TDJGUGE5MHd2ZEtFWGVDSWNTZFVYaHVqM2NtOERMV1JLeWV6Y0tqVlFza3RzQWJpaFBKTHc?oc=5",
+        "published": "Fri, 18 Dec 2026 12:59:00 GMT",
         "tone": "neutral",
         "reliable": false
       }
