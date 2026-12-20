@@ -1,32 +1,32 @@
 {
   "today_price": 11685.0,
-  "yesterday_price": 11675.0,
-  "daily_change": 10.0,
-  "daily_change_percent": 0.09,
-  "daily_direction": "up",
+  "yesterday_price": 11685.0,
+  "daily_change": 0.0,
+  "daily_change_percent": 0.0,
+  "daily_direction": "flat",
   "position_30d": 48.12,
   "classification": "NORMAL_RANGE",
   "classification_label": "NORMAL RANGE",
   "period_7d": {
     "low": 11675.0,
-    "high": 11860.0,
-    "average": 11744.86,
-    "change": -175.0,
-    "change_percent": -1.48,
+    "high": 11859.0,
+    "average": 11719.86,
+    "change": -174.0,
+    "change_percent": -1.47,
     "count": 7
   },
   "period_30d": {
     "low": 11300.0,
     "high": 12100.0,
-    "average": 11737.73,
-    "change": 175.0,
-    "change_percent": 1.52,
+    "average": 11743.57,
+    "change": 220.0,
+    "change_percent": 1.92,
     "count": 30
   },
   "period_90d": {
     "low": 11300.0,
-    "high": 14170.0,
-    "average": 12807.36,
+    "high": 14135.0,
+    "average": 12779.74,
     "change": null,
     "change_percent": null,
     "count": 90
@@ -34,14 +34,14 @@
   "period_365d": {
     "low": 11300.0,
     "high": 16061.1,
-    "average": 13477.06,
+    "average": 13470.64,
     "change": null,
     "change_percent": null,
-    "count": 278
+    "count": 279
   },
-  "history_days": 330,
-  "as_of_date": "2026-12-19",
-  "last_updated": "2026-12-19T22:44:40.714999+05:30",
+  "history_days": 331,
+  "as_of_date": "2026-12-20",
+  "last_updated": "2026-12-20T15:24:02.205249+05:30",
   "city": "Hyderabad",
   "karat": "22K",
   "source": "goodreturns",
@@ -53,25 +53,25 @@
     "bias": "SLIGHTLY_DOWN",
     "bias_label": "Slightly downward bias",
     "confidence": "MEDIUM",
-    "score": -26.1,
-    "band_low": 11618.0,
-    "band_high": 11752.0,
+    "score": -26.0,
+    "band_low": 11627.0,
+    "band_high": 11743.0,
     "usd_inr_rate": 92.31,
     "usd_inr_as_of": "2026-12-18",
     "usd_inr_daily_pct": 0.011,
     "usd_inr_7d_pct": -0.119,
     "factors": [
-      "7-day gold trend down (-1.48%)",
+      "7-day gold trend down (-1.47%)",
       "USD/INR 92.31 (+0.01% today)",
       "Rupee stronger ₹ vs USD over 7D (-0.12%)",
-      "Global headlines lean bearish (1/5) · 3 from recognised sources"
+      "Global headlines lean bearish (1/5) · 2 from recognised sources"
     ],
     "news": [
       {
-        "title": "Gold set for second weekly fall as hawkish Fed keeps investors wary - Reuters",
-        "source": "Reuters",
-        "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQeUh4SGdqRjJuanZJczF1eUVYcllTbmRRdk9qREZDeTJOSWoxNWM2QlV1aHFpMHY4S2FaYmtnR2l3MEFxNWFiSnFPWElDdFJob29YWFlyQmZOZnhiOG9BOVRjVGNnX2g2ZktybnVZZ0NqaFpEaE1OcUUtWVdZeWhHaDc4R1JPTmdGeXlRNzlPYi1odzh6UlQwZ3k0cEpUazUwTTRR?oc=5",
-        "published": "Fri, 18 Dec 2026 01:03:00 GMT",
+        "title": "Gold price forecast: Yellow metal rates log 2nd weekly fall | What investors can expect in New Year 2027? Experts views - Livemint",
+        "source": "Livemint",
+        "link": "https://news.google.com/rss/articles/CBMiiwJBVV95cUxOR3NJbnVBVGUtSk1YMXo3QWJISjdwRlJYOExLOGRIQUtSMnduWnc1RV92WmVHdWV1X056Mjl3TTFyeTVmYTZHZGNYdUE0UXNJRTBDZWIweXhSbWIwTE9hb09hWHJQYXlzQUVyLV9sbkx6NEFJbmdYN25EaGJGY0pzUkNIY21wUVNlQUdlbXRwUHNHLTRkXy1od3B2OGk4SC1IRWszUWFzeDJiWnpIVl92X0xZR2JyVkJHSXRBeE1Pc2JBaXp2SDBuQk81MzhmdFdWUURkSkFNRDhGWkdDSG8wU05wVlBqQ3FKWE5xR3BnLVIyY1RmS3VZclVqSUR5U0JDWHRCMFFnd1Z6ZUXSAZACQVVfeXFMUENtQ1I5Q1plaWpLU3dIcVcwaU00aExyT0Q2YVdBYWJnMGc3MVQ5Qzdtb2t0SXZYWlNMRnJNa3hqcVdPckp1OUtlM0ZFT1VrcHhXUFpLTDc1VGU0M18zcGNDZ2tDRDV2SWJBZE52MlE5ODB3X3cyTngxYkNJbElSZzNrS1F4NkJiZ1hKSVJYa19INmRiVzVMbHc5MFFVUXlYNFJiN1VJWnMxSnpTMGFWU3VrcFZPUkU0WnhiekQ4c1hTb0dmYUlqUXFHSWp5dlc1MzJBWUZuYW5SVFZnWks2dDl3cTFQMm9CLTMteDQ2VjJEeHZPaGVRa2o0cU8zaEw1LVc5MkwzSUtjS3dtUlpick8?oc=5",
+        "published": "Sun, 20 Dec 2026 08:25:47 GMT",
         "tone": "bearish",
         "reliable": true
       },
@@ -84,14 +84,6 @@
         "reliable": true
       },
       {
-        "title": "Silver market is 15 times smaller than gold: IIT Madras professor explains why retail investors should avoid silver - Livemint",
-        "source": "Livemint",
-        "link": "https://news.google.com/rss/articles/CBMijwJBVV95cUxPZGQ2aGNPLVhmbHdvQUVuY1BROGFxdzNwZGZIUHhiT0tid01RZ1FwY0pRc3lTN1JUcTFGSTduUURMUk9YYWpQT2dlNjhOZk5xYU1FU09mY0ZIeHhKNzk5b0NyMy1XcUZuWFJIbHpVdzN2TXhmQWtmRDNUQkczMUpXV1VZRmdSdzIyMzcya2ZBWDVIYzdTd0pkQVJjWXF5U1NZQVJpbXdoV0M0eUJnMU4yV1FiMUxUSF9vdzVnVWd0WUY5di1SbW5DaHYzdGVpemxXMG5pczUtQTR2MFJSaEtXTGd3Y3hvSDJYVHFieEdWUE95c2g2SDFGMGNUR2NvVkRyYWl0STUtQlNiR2M3eE9Z0gGUAkFVX3lxTE00U0psV0JKeHJ0U0JhbFVOUFRyb0QyN1NXRUNnU3BPOVBTQjR3NDgyRnFmek1kYnVOZXh4N3VkdG5PZFRqeVJFT0xYZlNObDRtWTBsY1RFd3ZSbF9lLUdpTTNvSEhLSFZlTXlRWHlsYVg2elJzR0VjODkwSmg1Z016dkJoVHYtMUhxWWxPNXpoY3VYVzJ0aWx6d2JqTFYzRlpYY1pWaTFVckhwMldJelNVUlp5RzJHT3NyVERFT3NSOXFlVDVra2N5dW9IU0F3YjlfWjNXUVJGTmM4Z0VzOHVaSE1Fc2pLRzdJdzVCbEdRUzV0MjRrSVZzZDlOY1lNRDE1ZmNhOUExR19zcndSamE4YVB5VA?oc=5",
-        "published": "Sat, 19 Dec 2026 08:14:03 GMT",
-        "tone": "neutral",
-        "reliable": true
-      },
-      {
         "title": "Current price of gold as of December 18, 2026 - Fortune",
         "source": "Fortune",
         "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE5ndDh5VlRlZjR5SEM4OVB3NnlJcXRNNC1OT3laZHZoTy1MWThDVjNncmVhTEliTWpZTnRMVFRZblNKenBpV3dYRzR4LTg1N05YNUtVVHl5RmZ0QUJTMFNnTG5xWjBvSmNTU1dRTjdB?oc=5",
@@ -100,10 +92,18 @@
         "reliable": false
       },
       {
-        "title": "Gold Price Today $3,656: Second Weekly Loss on Fed Hike Bets - FinanceFeeds",
-        "source": "FinanceFeeds",
-        "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQZ0tpck5qUkktV1FhQnBjRFA5V1pRdEVnbUszSnlZZ19ZX0dDSExIdzNHZmpiRWpCQ0ROcTRfR0Q1LUdhallsV21oN000RGpfaHNLZ2JUaXRpckI1Q0pHaFhhaFdFLUVLVzlJb2VDNUZBdWdZV3I3TDJGUGE5MHd2ZEtFWGVDSWNTZFVYaHVqM2NtOERMV1JLeWV6Y0tqVlFza3RzQWJpaFBKTHc?oc=5",
-        "published": "Fri, 18 Dec 2026 12:59:00 GMT",
+        "title": "Dollar's Big DXY Rebound Cuts Gold's 15% Annual Loss in Half for UK, Euro Investors - BullionVault",
+        "source": "BullionVault",
+        "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNZDJmZWwxY191ZUhKanJ0T204S3FHMmYzaXdWYW1RZ1AxS2J2UWxuZVlCdTJCbnJic0NoVV8tTVFUMDVJTlQxRTMzTXFiWGthWmFpeE5ZdkJPdDdfTWZOMVdMV1hOTlVnUDBTNDJOQ0pFMDZvZ25ERWtZQkFtVHJKYWpQelNZcGg3V084OEUyUV9ZWF9MZkQ5Sm5Ldw?oc=5",
+        "published": "Thu, 17 Dec 2026 16:26:41 GMT",
+        "tone": "neutral",
+        "reliable": false
+      },
+      {
+        "title": "Gold Futures - CME Group",
+        "source": "CME Group",
+        "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTFBQZE1xS1lpN29RNGg5aTVpZDg3aUNRY2JneWhWb092Ympzbk11X1hKX25XcmFzY0tKb3M5RlJPc05GbWpjSkMtMUM0TDBxWmdHMnJGOTNGOXVqc2M3b0pPZUVuOA?oc=5",
+        "published": "Thu, 17 Dec 2026 08:27:30 GMT",
         "tone": "neutral",
         "reliable": false
       }
