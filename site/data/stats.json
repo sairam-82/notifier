@@ -1,32 +1,32 @@
 {
-  "today_price": 11685.0,
+  "today_price": 11645.0,
   "yesterday_price": 11685.0,
-  "daily_change": 0.0,
-  "daily_change_percent": 0.0,
-  "daily_direction": "flat",
-  "position_30d": 48.12,
+  "daily_change": -40.0,
+  "daily_change_percent": -0.34,
+  "daily_direction": "down",
+  "position_30d": 43.12,
   "classification": "NORMAL_RANGE",
   "classification_label": "NORMAL RANGE",
   "period_7d": {
-    "low": 11675.0,
-    "high": 11859.0,
-    "average": 11719.86,
-    "change": -174.0,
-    "change_percent": -1.47,
+    "low": 11645.0,
+    "high": 11725.0,
+    "average": 11689.29,
+    "change": -80.0,
+    "change_percent": -0.68,
     "count": 7
   },
   "period_30d": {
     "low": 11300.0,
     "high": 12100.0,
-    "average": 11743.57,
-    "change": 220.0,
-    "change_percent": 1.92,
+    "average": 11749.57,
+    "change": 180.0,
+    "change_percent": 1.57,
     "count": 30
   },
   "period_90d": {
     "low": 11300.0,
     "high": 14135.0,
-    "average": 12779.74,
+    "average": 12752.97,
     "change": null,
     "change_percent": null,
     "count": 90
@@ -34,14 +34,14 @@
   "period_365d": {
     "low": 11300.0,
     "high": 16061.1,
-    "average": 13470.64,
+    "average": 13464.12,
     "change": null,
     "change_percent": null,
-    "count": 279
+    "count": 280
   },
-  "history_days": 331,
-  "as_of_date": "2026-12-20",
-  "last_updated": "2026-12-20T22:58:22.831036+05:30",
+  "history_days": 332,
+  "as_of_date": "2026-12-21",
+  "last_updated": "2026-12-21T16:59:13.300775+05:30",
   "city": "Hyderabad",
   "karat": "22K",
   "source": "goodreturns",
@@ -50,64 +50,22 @@
   "currency": "INR",
   "unit": "gram",
   "outlook": {
-    "bias": "SLIGHTLY_DOWN",
-    "bias_label": "Slightly downward bias",
+    "bias": "NEUTRAL",
+    "bias_label": "Neutral / sideways",
     "confidence": "MEDIUM",
-    "score": -21.0,
-    "band_low": 11627.0,
-    "band_high": 11743.0,
+    "score": -13.1,
+    "band_low": 11585.0,
+    "band_high": 11705.0,
     "usd_inr_rate": 92.31,
     "usd_inr_as_of": "2026-12-18",
     "usd_inr_daily_pct": 0.011,
     "usd_inr_7d_pct": -0.119,
     "factors": [
-      "7-day gold trend down (-1.47%)",
+      "7-day gold trend down (-0.68%)",
       "USD/INR 92.31 (+0.01% today)",
-      "Rupee stronger ₹ vs USD over 7D (-0.12%)",
-      "Global headlines mixed/neutral · 2 from recognised sources"
+      "Rupee stronger ₹ vs USD over 7D (-0.12%)"
     ],
-    "news": [
-      {
-        "title": "Gold price prediction: Will gold shine bright during Christmas? Bullion experts weigh-in - The Economic Times",
-        "source": "The Economic Times",
-        "link": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxPcGpNNGEzRnV6NnRtWWVGUDFFZ1RrdWdTVHhySDVKbEFXNTlPdDl6ckNxZVhJd2xWdjBubGlCR3BnM3l6RW43bE1heTJsS0tMbDlUX3FjdXFaRmhreG1ZallDZ09BWExMa1NKSkk1T1h2YzBUcnRzcVByWnNVNTltcFBNaDhqS0RvREh5Yjg0RFRqSWZTeHlVUjNQQW1pc0xUTC1xcXcyTTRDNTRvWjlUSlFpTjF6RUdLZTRHNG1nUGRUSERaMEdxaWM4UHNSYXRQNlAwLXl0dTltWlZLdkQyMnVTZkhRWVdqUDlV0gHwAUFVX3lxTFA5Sml6Qy1TSmE2dXQtVXFpVkxjUFIwaDVPdHg0a18yVWdIdVgxbG5MOUZLTXp2dmZYTVVqZDhVU2Y3Vl9ITGpVZHBISldNcDdYano3VzZBSFhzcGNFYkJPTXhVbi1ORm9IYTdmNW5KQ1hfcHJDbWFHdW9DU25kZUk5NnFSMHRiSXZHd2tTTmxhckVhSUZpc21RZzhFX1JrRV82bDBvZnVCRnMxYWExVU9kNl82Tm9rQnJhdDlySlpfVXRXODNRUFRlaGgzNlU4MWtEN2Z0Vzk5WjVkQ19iQ0Jrb3RFS2Y0SXhyUXNhWVBlcg?oc=5",
-        "published": "Sun, 20 Dec 2026 13:33:11 GMT",
-        "tone": "neutral",
-        "reliable": true
-      },
-      {
-        "title": "Investors shouldn’t want to wait too long to buy gold in 2027 - Britannia Bullion - Kitco",
-        "source": "Kitco",
-        "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQUzFrNlQzS0V6cFROSGlJR0stRU95bGJ6NlNoMW15elE5NjI1enZ6LUZTZTJpcXg1Z2JPNGlxbFVZQURHSGZMSTdhT0Y0TDdFOTBtVUMzVnlwVFV3T25aY2lhaUhsSmxpQ3BtVm1Yc09QMFowdEUyV2tSNkNxYXFQX3NjY3U1VE5PZmlTUTh6Yk9iWjdRSmREVVBsaVdqVzF0eDFPXzM0QTFhUTYwR3VEZnc3bzZGUQ?oc=5",
-        "published": "Thu, 17 Dec 2026 20:11:52 GMT",
-        "tone": "neutral",
-        "reliable": true
-      },
-      {
-        "title": "Central Banks Own Tons of Gold. Should Your Retirement Account Own Any? - 24/7 Wall St.",
-        "source": "24/7 Wall St.",
-        "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNVG9lYUxJNzhLRzY5czlVOEdDaklWa3c3WVlmX0hJMTNMMmpWR2IyNDA3c2d4ZWVPNkVTM0YtTDdUWWxUbklKamcxbmFUOVhfQXNOYldjTS05SzU3MTRmYXVPaXZCcjRJaFBPQkNFZlY5dFk5aDR1ME43M0Vzb09QSVdsZWNzVVJHcGZmSUVhRXNUT1MyTTdNRGhZTl93RnpjakpOT3Z2S2dSRVJqbUxoVnlfS096OS1sTWE3QQ?oc=5",
-        "published": "Sun, 20 Dec 2026 15:00:00 GMT",
-        "tone": "neutral",
-        "reliable": false
-      },
-      {
-        "title": "Current price of gold as of December 18, 2026 - Fortune",
-        "source": "Fortune",
-        "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE5ndDh5VlRlZjR5SEM4OVB3NnlJcXRNNC1OT3laZHZoTy1MWThDVjNncmVhTEliTWpZTnRMVFRZblNKenBpV3dYRzR4LTg1N05YNUtVVHl5RmZ0QUJTMFNnTG5xWjBvSmNTU1dRTjdB?oc=5",
-        "published": "Fri, 18 Dec 2026 14:19:00 GMT",
-        "tone": "neutral",
-        "reliable": false
-      },
-      {
-        "title": "Gold Futures - CME Group",
-        "source": "CME Group",
-        "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTFBQZE1xS1lpN29RNGg5aTVpZDg3aUNRY2JneWhWb092Ympzbk11X1hKX25XcmFzY0tKb3M5RlJPc05GbWpjSkMtMUM0TDBxWmdHMnJGOTNGOXVqc2M3b0pPZUVuOA?oc=5",
-        "published": "Fri, 18 Dec 2026 21:44:45 GMT",
-        "tone": "neutral",
-        "reliable": false
-      }
-    ],
+    "news": [],
     "disclaimer": "Indicative outlook only — not financial advice. Gold prices depend on many factors; this can be wrong."
   }
 }
