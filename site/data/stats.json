@@ -1,32 +1,32 @@
 {
-  "today_price": 11645.0,
+  "today_price": 11540.0,
   "yesterday_price": 11645.0,
-  "daily_change": 0.0,
-  "daily_change_percent": 0.0,
-  "daily_direction": "flat",
-  "position_30d": 43.12,
+  "daily_change": -105.0,
+  "daily_change_percent": -0.9,
+  "daily_direction": "down",
+  "position_30d": 30.0,
   "classification": "NORMAL_RANGE",
   "classification_label": "NORMAL RANGE",
   "period_7d": {
-    "low": 11645.0,
+    "low": 11540.0,
     "high": 11710.0,
-    "average": 11677.86,
-    "change": -65.0,
-    "change_percent": -0.56,
+    "average": 11662.86,
+    "change": -170.0,
+    "change_percent": -1.45,
     "count": 7
   },
   "period_30d": {
     "low": 11300.0,
     "high": 12100.0,
-    "average": 11755.57,
-    "change": 45.0,
-    "change_percent": 0.39,
+    "average": 11752.07,
+    "change": -60.0,
+    "change_percent": -0.52,
     "count": 30
   },
   "period_90d": {
     "low": 11300.0,
     "high": 14010.0,
-    "average": 12725.3,
+    "average": 12724.13,
     "change": null,
     "change_percent": null,
     "count": 90
@@ -34,14 +34,14 @@
   "period_365d": {
     "low": 11300.0,
     "high": 16061.1,
-    "average": 13462.59,
+    "average": 13462.22,
     "change": null,
     "change_percent": null,
     "count": 280
   },
   "history_days": 333,
   "as_of_date": "2026-12-22",
-  "last_updated": "2026-12-22T02:44:47.070974+05:30",
+  "last_updated": "2026-12-22T16:28:13.940690+05:30",
   "city": "Hyderabad",
   "karat": "22K",
   "source": "goodreturns",
@@ -53,27 +53,43 @@
     "bias": "NEUTRAL",
     "bias_label": "Neutral / sideways",
     "confidence": "MEDIUM",
-    "score": 12.8,
-    "band_low": 11585.0,
-    "band_high": 11705.0,
+    "score": 13.9,
+    "band_low": 11472.0,
+    "band_high": 11608.0,
     "usd_inr_rate": 92.38,
     "usd_inr_as_of": "2026-12-21",
     "usd_inr_daily_pct": 0.076,
     "usd_inr_7d_pct": 0.206,
     "factors": [
-      "7-day gold trend down (-0.56%)",
+      "7-day gold trend down (-1.45%)",
       "USD/INR 92.38 (+0.08% today)",
       "Rupee weaker ₹ vs USD over 7D (+0.21%)",
-      "Global headlines mixed/neutral · 1 from recognised sources"
+      "Global headlines lean bullish (2/5) · 2 from recognised sources"
     ],
     "news": [
       {
-        "title": "Gold slips to near three-week low as rate-hike bets lift yields - Reuters",
-        "source": "Reuters",
-        "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQVzMxdUZabDhHRUlxMG4wWTI1d1Q2UzRyZlRPSnozakFyRjZ0cHI2Zm5Bakc4dFdwU0JnNGFEYjlvVmVUM3c5THlWdUhiTDh3NjFkYWJuU0R5WVR4U0I4SFJlQTN4dFVFQTNRVEEzMDRWcE9USW1FdnEyT09kZ2tmQy1pMlBnZmJXNXo5QmxsWnFtX21td0V4NE4tMkFUTnpqMFE?oc=5",
-        "published": "Mon, 21 Dec 2026 16:59:51 GMT",
+        "title": "Gold Price Canada Today | Live Gold Price in CAD - Kitco",
+        "source": "Kitco",
+        "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTFBVMHM0YXN3UkRUdlVZXzdrUjJmSHh5eFZ6Q0pSOVhYV1pLU0VzSXNhWGRVREpJbm9uX3pvSkZsMDNVRmg4a3JPYXlTY2N3OEF5Wm00MA?oc=5",
+        "published": "Tue, 22 Dec 2026 07:52:02 GMT",
         "tone": "neutral",
         "reliable": true
+      },
+      {
+        "title": "Gold extends losses on rate-hike bets; key US inflation in focus - Reuters",
+        "source": "Reuters",
+        "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPaGZqSGY4T3pzcTlKdWZsbHE5S3hvY1ZHaWcxQzdBZUoyZVoyTC04aWVsUXk4cVNkeld1TklNWHdpenJpVTdfN0tmS3J2Unh0UEcwMXhBUTE1ZS04WnlBVTVkWkZSQndlSmc3eW4zOWFwZ3FVZy1mY2NYVkxXam9TRjRwTzJ1V01WZHR0Wk1mU1d1V3lWRXFDU2pGNFZjaXppMEZUX1dpUQ?oc=5",
+        "published": "Tue, 22 Dec 2026 09:08:17 GMT",
+        "tone": "bullish",
+        "reliable": true
+      },
+      {
+        "title": "Can gold regain its shine and revive the precious metals rally? - Euronews.com",
+        "source": "Euronews.com",
+        "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOTzJwZEltUkttWFZQakhGM0xyUnF4Zkp5U2ZwbDVIVFR3U2hBWWpoeFI4c3B6WjVfQ3Q1ZUdBTHlnOFpFUURGVHNFNFF6MG13R2N4RHpuaGE4OTA5S01JM1V6d19GcGJvX3FMcVh2OUxYNEtRMVlTNE9QbnJFYnVUaS1DNjJVeHF4VGo4b293ZUNoNUk2T1UtZVNLNDRZQU42bWF2R0l0bFI3VEk0QUY0UEJmRQ?oc=5",
+        "published": "Tue, 22 Dec 2026 05:19:21 GMT",
+        "tone": "bullish",
+        "reliable": false
       },
       {
         "title": "Current price of gold as of December 21, 2026 - Fortune",
@@ -84,26 +100,10 @@
         "reliable": false
       },
       {
-        "title": "EUR/USD, USD/CAD, Gold Weekly Technical Outlook - www.stonex.com",
-        "source": "www.stonex.com",
-        "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPaVRraG9FQkJOSENyZlFuX2kwZ2FVWGFRWFlIWW1KbGtyM1Y4TWdJYlJtOGx3bGJZcFlMQVJJVHc5dmZUcW9MT0FxNG00SUpBemxJVU1PYzhNMklUY256MEdFTjBveTBfQW9wOTB3QlJHQzNUcU0zcG1FSGxUa29FanRuMjBaQ2RzMlZ5SFNlVHVJcjRacGQzcg?oc=5",
-        "published": "Mon, 21 Dec 2026 18:28:46 GMT",
-        "tone": "neutral",
-        "reliable": false
-      },
-      {
         "title": "Gold Futures - CME Group",
         "source": "CME Group",
         "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTFBQZE1xS1lpN29RNGg5aTVpZDg3aUNRY2JneWhWb092Ympzbk11X1hKX25XcmFzY0tKb3M5RlJPc05GbWpjSkMtMUM0TDBxWmdHMnJGOTNGOXVqc2M3b0pPZUVuOA?oc=5",
-        "published": "Fri, 18 Dec 2026 21:44:45 GMT",
-        "tone": "neutral",
-        "reliable": false
-      },
-      {
-        "title": "Gold Price Forecast: Strong Dollar Raises Risk of Another Selloff - FXEmpire",
-        "source": "FXEmpire",
-        "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNR3dUY3l2NDh1M0ZUOEppaDkzdUVfZjJKN0k2TXhjaXdKY09JMlI1c0daMnpGdUIyWElfdjdmN1MyWFJac0dlYzVLbFVWX1dxWUMyUThFTTFIZWNoOW1vbktMaDNUVzAxWWtna2owT1dLSi16X1p1VDFTQVRFZ2lEekRZU1ZHOEQ4WW10bThqc2thRG1CSTJLdlJoUERDU3V3QmMwVV9tWjk4Ym5DaXF4a0dORlJydw?oc=5",
-        "published": "Mon, 21 Dec 2026 02:00:00 GMT",
+        "published": "Fri, 18 Dec 2026 22:40:27 GMT",
         "tone": "neutral",
         "reliable": false
       }
