@@ -1,32 +1,32 @@
 {
-  "today_price": 11540.0,
+  "today_price": 11560.0,
   "yesterday_price": 11540.0,
-  "daily_change": 0.0,
-  "daily_change_percent": 0.0,
-  "daily_direction": "flat",
-  "position_30d": 30.0,
+  "daily_change": 20.0,
+  "daily_change_percent": 0.17,
+  "daily_direction": "up",
+  "position_30d": 32.5,
   "classification": "NORMAL_RANGE",
   "classification_label": "NORMAL RANGE",
   "period_7d": {
     "low": 11540.0,
     "high": 11700.0,
-    "average": 11638.57,
-    "change": -160.0,
-    "change_percent": -1.37,
+    "average": 11641.43,
+    "change": -140.0,
+    "change_percent": -1.2,
     "count": 7
   },
   "period_30d": {
     "low": 11300.0,
     "high": 12100.0,
-    "average": 11750.07,
-    "change": -175.0,
-    "change_percent": -1.49,
+    "average": 11750.73,
+    "change": -155.0,
+    "change_percent": -1.32,
     "count": 30
   },
   "period_90d": {
     "low": 11300.0,
     "high": 14010.0,
-    "average": 12696.86,
+    "average": 12697.08,
     "change": null,
     "change_percent": null,
     "count": 90
@@ -34,14 +34,14 @@
   "period_365d": {
     "low": 11300.0,
     "high": 16061.1,
-    "average": 13459.61,
+    "average": 13459.68,
     "change": null,
     "change_percent": null,
     "count": 280
   },
   "history_days": 334,
   "as_of_date": "2026-12-23",
-  "last_updated": "2026-12-23T01:03:49.180670+05:30",
+  "last_updated": "2026-12-23T16:38:19.072233+05:30",
   "city": "Hyderabad",
   "karat": "22K",
   "source": "goodreturns",
@@ -53,57 +53,57 @@
     "bias": "SLIGHTLY_UP",
     "bias_label": "Slightly upward bias",
     "confidence": "MEDIUM",
-    "score": 31.3,
-    "band_low": 11472.0,
-    "band_high": 11608.0,
+    "score": 28.0,
+    "band_low": 11490.0,
+    "band_high": 11630.0,
     "usd_inr_rate": 92.8,
     "usd_inr_as_of": "2026-12-22",
     "usd_inr_daily_pct": 0.455,
     "usd_inr_7d_pct": 0.87,
     "factors": [
-      "7-day gold trend down (-1.37%)",
+      "7-day gold trend down (-1.20%)",
       "USD/INR 92.80 (+0.46% today)",
       "Rupee weaker ₹ vs USD over 7D (+0.87%)",
-      "Global headlines lean bullish (2/5) · 2 from recognised sources"
+      "Global headlines lean bullish (2/5) · 4 from recognised sources"
     ],
     "news": [
       {
-        "title": "Gold price crashes to 3-week low, heads for worst yearly loss since 2013. Check what to expect for bullion - The Economic Times",
-        "source": "The Economic Times",
-        "link": "https://news.google.com/rss/articles/CBMilAJBVV95cUxQNS1QZGFXVDFsZ05DUmpPZjZzTDllMVZKQ1dZdU5FYkVKWS1JcVpCX3Y1V1lqdUQzMUZsWHBCd01ReDhnU2pfVjhRMVh2b01CckU5WW50N0piaVUxRWlQRXgxV0NPVngyRFFvQUNZdmM1VGdwWHVWN3BCWnNPTlJ6MjZVRzhwRGp0WVUxUnVQRDdZenpzS2JzNmtNTUJtbmh6YU9pVHEyUjRMcFFLa05ReEdBaDczOTNvUE9qbjlmRHpVQWg2ZmVVZkpvT1hwc2lVUzJ4QmlwYmxEaEVFY0FEU2pjME83TGw3ZHhkLUFwN1J1X3Z0RVRNeWVvcUZHajhMZ3Q2TXdUUDl1MWZ2SFNHQ3ozVkTSAZoCQVVfeXFMTkxtNFY2bHN5dmZjQVlMV1EzRXdUWlNoaHhqVkp4Q3dPLTMwUGtTWE9ub3dEcjVDOVJfbHBETm5HaE9TeHhjM3U0MnhOQ01EbEtOSmxNNGVLV0FNVTI3R2R2ZEROUjlKUUpLeExUaVY2QzBudGVxQnEzNkRZRHJiZ1J6bFpObU1sSVhaWmJpaXd1WHdyU0lNMFpkd2Y4YUpPNEpkeXNmZ05vUXRxdDRTRjJJWXNqVG1VMlhtakN2RC1DSmU2a1lvUENJUWM4ZWtRUDRZTVR5d085U1dnM2p6dFpoUU5wb21JZE5wMm5PRFViY3lNZ2ZfOENBbzN6c3l2RXdTS0Z0cXVIWm8wOWJWbG91YVJ1cUp3YkVn?oc=5",
-        "published": "Tue, 22 Dec 2026 14:09:29 GMT",
-        "tone": "neutral",
+        "title": "Gold edges higher as oil prices ease; US inflation data eyed - Reuters",
+        "source": "Reuters",
+        "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxNRmJDVjB4WW5VUUtfX3ZFTE1mak9NTGg3YnRiTzNZMXBxRHNVM0diRURfQWJXZnYwVE9oU0MxSHNUZlptaHNFcmtKRFRKXzI5RURWMzNxRGtIQnhyemUxV0hkbFA3Ymk5ZlVDb09IRUpDSGFkM19GQS13dWdoSS1ZYmhnbGxiQ1NkODJfSzBBUmVoRmhSWXhiUWdKdUNpZw?oc=5",
+        "published": "Wed, 23 Dec 2026 09:44:12 GMT",
+        "tone": "bullish",
         "reliable": true
       },
       {
-        "title": "Gold price outlook 2027: Rangebound baseline or 20% surge? Here's what WGC predicts for investors next year - Livemint",
+        "title": "Gold holds ground as markets await U.S. inflation data - CNBC",
+        "source": "CNBC",
+        "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxNTjZOUnU3ZXc5dHNWTTJzMnZvcUJkVms2SXYxb3hPOWhDVG93dF9LT2FoQVBGdk1HeVVNaW1YU3dEUDJUZS1xeW1pT19mUzZnYmlnRndEZTRfRXZtWFhCVks0SkFKYlE1dktxbEdhZVpNb1lNcTUxSndZTDNuYzgwYUhB0gGHAUFVX3lxTE5ycTVWOGFZaHRxUXFoTlNjNjlnUkRuUzVuSW1hbXl2Y1JQQ3Q5YzZYT0R2aGZkWEJsZ09XMG9pU040UmJvVWJTZ1JSWlhodU9YM0xXNEJwRmR5M1hraGpNdDBwaWJiS19XMnhWOTVuU29rWGx6YXJmd3UxZUZncklET2lpSV9kOA?oc=5",
+        "published": "Wed, 23 Dec 2026 04:46:00 GMT",
+        "tone": "bullish",
+        "reliable": true
+      },
+      {
+        "title": "Gold price forecast 2027: Can bullion rebound to $5,000? What UBS, Morgan Stanley, Goldman, World Bank and others expect - Livemint",
         "source": "Livemint",
-        "link": "https://news.google.com/rss/articles/CBMi-wFBVV95cUxPQ2xUNFNSQ0lDaTJBaGt5dG5LS3AyRTZZVFpPLVk0d1l5Y05PN0J1UUZLWXpLOXIxSjdQUmNoOXc0YnlVZV94MXFIZmxmakFJNVNVbzVsSHo2VDFTU2hnRUVXeHZvemJJanF6dUZEY0FraWluUkQtRnVhUXFpazhaaEI2djFrM2pxa2dfckZwYXNNb3NISTBXV1FaWG9uVHQzdmltRGN5RFlSRnNNcEhRSG5XUjY1dzRqM1hsdDRBekp3emtqbHJwWmxwdE5BeVFlcm9MSWo2cnJwWnd0aGI4czJMQnhfUEpVcW9UWVM2NnNoNFdTcnpOLTY4Z9IBgAJBVV95cUxPWlJnNlVKZEd4ZC0zREVHS0puXy1XTDktV2l3ZUxyNUNiNTlZUWMybnhmNjFDLUNhUlF0anF1Z1NvS3FjY2hFOWFhWmNNVVRZWnREdmRQTkN4aEswVTVnd09UeGFVb2ZpM09Xckp2VVhQU1pDNUROUXdOV2VpY2diUXNwRU9LZi1RaThSUDBIakhLcl9hZzlBU1VVaklibW1XbHlzc3VwaXdLTVNESEh1UHNpbk1obFNnclZlNzMwQXV4N3c1NUJ2RWR0N1hpdlRhVnFfYVRXNXgwVERJcUd1eXNsSndlWldpRlZBc1c0VElxN2RUbHdxclJlT2xUdzdR?oc=5",
-        "published": "Tue, 22 Dec 2026 16:21:53 GMT",
-        "tone": "bullish",
+        "link": "https://news.google.com/rss/articles/CBMijwJBVV95cUxONTRwN0cxN05BTWZrN1JoMFdOeEY2Z1VTV0ZVeERpWnZTc0NzNHRJaUZWel9xcklOSGg4d0NVTXRScVB5V1M5ZUpKX1hwdHFnUFNVQk5ZMk5TX1BueGtBaHVqUmNXeHV2NV8tdDZRMWVqNmZleW1XYS1vSVVLZ3lRaWZocjI2NDl4aUlSanRUZTR6bC0yYjE1Z3ROOUFfTzJCUWtvb3JqVUpPTTZ5Zm5JZDhCUjdybERFX0FtWEVab250RXRYb24tY3BoSWl6cnBVQ0Y3SFk5WGlZNW9fa29hZGlIdnpjMkpKMU5fVVE5dGFuanlnWHN3Slg4SmZEX1ZvQWpLY09EblB1UWJGb05v0gGUAkFVX3lxTE5fS1pUNnlYN1hrTzQxX1BjV2c3R0lZcjlNS2p6RVdXalRHeV9iaEJGenJNdDdqSVYtZm1GSy03c2N4czVGZEFseHMwZVBQN2IxMk9YSXFxWVZ5UXhldEd1cThtSUxxOUtZUk1FWld4SklwOUg1WHhvVEd2VTNBX2xjcVU2c3ZxMUpPSTdWdGplTTBxX3FMTkFad3VONUNPUm1JRXlfWS1IOXUzRTdHQ2hrbGl4YWhZTGtSS20teHJLV2l6NVpKb3RlbWtaZDJBV3BDdy1nU1BSMVYxY3llYUdxdEhkeTdjS2JINjBSbGNzakI2U0V4aDUySGhwWk9ERUdBRFFtdERDMzQ5QThiekJwUEFzLQ?oc=5",
+        "published": "Wed, 23 Dec 2026 06:39:12 GMT",
+        "tone": "neutral",
         "reliable": true
       },
       {
-        "title": "Can gold regain its shine and revive the precious metals rally? - Euronews.com",
-        "source": "Euronews.com",
-        "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOTzJwZEltUkttWFZQakhGM0xyUnF4Zkp5U2ZwbDVIVFR3U2hBWWpoeFI4c3B6WjVfQ3Q1ZUdBTHlnOFpFUURGVHNFNFF6MG13R2N4RHpuaGE4OTA5S01JM1V6d19GcGJvX3FMcVh2OUxYNEtRMVlTNE9QbnJFYnVUaS1DNjJVeHF4VGo4b293ZUNoNUk2T1UtZVNLNDRZQU42bWF2R0l0bFI3VEk0QUY0UEJmRQ?oc=5",
-        "published": "Tue, 22 Dec 2026 05:19:21 GMT",
-        "tone": "bullish",
-        "reliable": false
+        "title": "Gold prices mixed as stronger dollar, Fed rate outlook weigh on bullion - Investing.com",
+        "source": "Investing.com",
+        "link": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxOOUJPZ0lUZ2NnMmVLT1VKWndtUllvM0EwbmEyR0d1VEpkZ1RDcUZEOE1XUGlwakltQVN4TzNxNmY0WW11ek5QeTF6OHhXVzZiYmlLTllhdzBvengtVmlxdURLX05WTDNNd2VSckdVNzlXWGdPeTBCSzExN2NDUWhuek5Kal9kZmVvUEFZbndLLXdZSkZiT1oxR2dLYTdBVkdVZ3NZdnVMUjl1ZEk3YkVrZXFHR3d2SGlGQVB5RWlTSEZYNE1LM0hGaTJSWHFaaGJXbVE?oc=5",
+        "published": "Wed, 23 Dec 2026 07:40:03 GMT",
+        "tone": "bearish",
+        "reliable": true
       },
       {
-        "title": "Current price of gold as of December 22, 2026 - Fortune",
+        "title": "Current price of gold as of December 21, 2026 - Fortune",
         "source": "Fortune",
-        "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE9DSTJWYndHaEtzbnlhYU8zT1NETXhhQjNTaVIxcmprSDhmckhjQmNPY0ttR2w4ZEp6NkMyT3RzNi1TYVY0dHFNQWlBbEFEZGNKYnVjT0JFSVIzbjZOTDdLaUgtTjNIMzlVNDdkay1R?oc=5",
-        "published": "Tue, 22 Dec 2026 16:39:00 GMT",
-        "tone": "neutral",
-        "reliable": false
-      },
-      {
-        "title": "Gold Futures - CME Group",
-        "source": "CME Group",
-        "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTFBQZE1xS1lpN29RNGg5aTVpZDg3aUNRY2JneWhWb092Ympzbk11X1hKX25XcmFzY0tKb3M5RlJPc05GbWpjSkMtMUM0TDBxWmdHMnJGOTNGOXVqc2M3b0pPZUVuOA?oc=5",
-        "published": "Fri, 18 Dec 2026 21:44:45 GMT",
+        "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE5lMEJoTm5Oa3cwLXNCWFRacTcyTkx4dTJWcEw2TGx0MmtjTHRuMUthaEZ4dkxJWVJKdEVFQnh2Q3NCb3JReDIzSEFpOThIR2RtbDk1UmJ3SWVqaFo1U1BZUnE2eWFrb0k4OUl0TEJR?oc=5",
+        "published": "Mon, 21 Dec 2026 16:53:00 GMT",
         "tone": "neutral",
         "reliable": false
       }
