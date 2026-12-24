@@ -1,32 +1,32 @@
 {
-  "today_price": 11560.0,
+  "today_price": 11640.0,
   "yesterday_price": 11560.0,
-  "daily_change": 0.0,
-  "daily_change_percent": 0.0,
-  "daily_direction": "flat",
-  "position_30d": 32.5,
+  "daily_change": 80.0,
+  "daily_change_percent": 0.69,
+  "daily_direction": "up",
+  "position_30d": 42.5,
   "classification": "NORMAL_RANGE",
   "classification_label": "NORMAL RANGE",
   "period_7d": {
     "low": 11540.0,
     "high": 11685.0,
-    "average": 11621.43,
-    "change": -115.0,
-    "change_percent": -0.99,
+    "average": 11632.86,
+    "change": -35.0,
+    "change_percent": -0.3,
     "count": 7
   },
   "period_30d": {
     "low": 11300.0,
     "high": 12100.0,
-    "average": 11745.57,
-    "change": 140.0,
-    "change_percent": 1.23,
+    "average": 11748.23,
+    "change": 220.0,
+    "change_percent": 1.93,
     "count": 30
   },
   "period_90d": {
     "low": 11300.0,
     "high": 13995.0,
-    "average": 12669.86,
+    "average": 12670.74,
     "change": null,
     "change_percent": null,
     "count": 90
@@ -34,14 +34,14 @@
   "period_365d": {
     "low": 11300.0,
     "high": 16061.1,
-    "average": 13456.38,
+    "average": 13456.67,
     "change": null,
     "change_percent": null,
     "count": 280
   },
   "history_days": 335,
   "as_of_date": "2026-12-24",
-  "last_updated": "2026-12-24T00:44:39.447240+05:30",
+  "last_updated": "2026-12-24T16:39:04.515690+05:30",
   "city": "Hyderabad",
   "karat": "22K",
   "source": "goodreturns",
@@ -50,29 +50,37 @@
   "currency": "INR",
   "unit": "gram",
   "outlook": {
-    "bias": "NEUTRAL",
-    "bias_label": "Neutral / sideways",
+    "bias": "SLIGHTLY_UP",
+    "bias_label": "Slightly upward bias",
     "confidence": "MEDIUM",
-    "score": 9.4,
-    "band_low": 11517.0,
-    "band_high": 11603.0,
+    "score": 26.3,
+    "band_low": 11591.0,
+    "band_high": 11689.0,
     "usd_inr_rate": 92.85,
     "usd_inr_as_of": "2026-12-23",
     "usd_inr_daily_pct": 0.054,
     "usd_inr_7d_pct": 0.814,
     "factors": [
-      "7-day gold trend down (-0.99%)",
+      "7-day gold trend flat (-0.30%)",
       "USD/INR 92.85 (+0.05% today)",
       "Rupee weaker ₹ vs USD over 7D (+0.81%)",
-      "Global headlines lean bearish (1/5) · 4 from recognised sources"
+      "Global headlines lean bullish (2/5) · 5 from recognised sources"
     ],
     "news": [
       {
-        "title": "Gold falls as US rate-hike bets persist despite soft inflation data - Reuters",
+        "title": "Gold lackluster as sticky inflation reinforces Fed rate-hike bets - CNBC",
+        "source": "CNBC",
+        "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxPT1Q5MHIycmMtdDdYcWY5RVNBNlhMWmlRWWdDMmZ4UW5YMVlNc3FoWnZCVjVUajFuWm0yQml0MWFxRWtZQWZSWXVDejh4S1B1QV9rTGtDa3VRdHVHVWV2WHFDdloxaFhkSzRuMDRXT1pralVCekVQREQwWUU3bGxlbl9n0gGHAUFVX3lxTFBUVWEtb01HaTVoOFhaeTZjSHlHUjRhcFNtbGVIWUgyeENqc3JnVjNEOGdzWDlZYzFldEEyckRweEViMXMxOUY5RGtFc090SG9uRzdXVWoxUXc5emZiaFlWTWpsT2N4ZW5tVXd3cDRuZ19zbzUzTXVVY05zWlF1MDZLTk9TZUVQSQ?oc=5",
+        "published": "Thu, 24 Dec 2026 04:29:00 GMT",
+        "tone": "bullish",
+        "reliable": true
+      },
+      {
+        "title": "Gold near one-month low as US rate-hike bets persist despite soft inflation data - Reuters",
         "source": "Reuters",
         "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxNRmJDVjB4WW5VUUtfX3ZFTE1mak9NTGg3YnRiTzNZMXBxRHNVM0diRURfQWJXZnYwVE9oU0MxSHNUZlptaHNFcmtKRFRKXzI5RURWMzNxRGtIQnhyemUxV0hkbFA3Ymk5ZlVDb09IRUpDSGFkM19GQS13dWdoSS1ZYmhnbGxiQ1NkODJfSzBBUmVoRmhSWXhiUWdKdUNpZw?oc=5",
-        "published": "Wed, 23 Dec 2026 16:42:18 GMT",
-        "tone": "neutral",
+        "published": "Wed, 23 Dec 2026 20:05:22 GMT",
+        "tone": "bullish",
         "reliable": true
       },
       {
@@ -84,10 +92,10 @@
         "reliable": true
       },
       {
-        "title": "Gold price forecast 2027: Can bullion rebound to $5,000? What UBS, Morgan Stanley, Goldman, World Bank and others expect - Livemint",
+        "title": "Gold price forecast: Bullion heads for weekly loss - Is the worst over or another crash coming before 2026 ends? Outlook - Livemint",
         "source": "Livemint",
-        "link": "https://news.google.com/rss/articles/CBMijwJBVV95cUxONTRwN0cxN05BTWZrN1JoMFdOeEY2Z1VTV0ZVeERpWnZTc0NzNHRJaUZWel9xcklOSGg4d0NVTXRScVB5V1M5ZUpKX1hwdHFnUFNVQk5ZMk5TX1BueGtBaHVqUmNXeHV2NV8tdDZRMWVqNmZleW1XYS1vSVVLZ3lRaWZocjI2NDl4aUlSanRUZTR6bC0yYjE1Z3ROOUFfTzJCUWtvb3JqVUpPTTZ5Zm5JZDhCUjdybERFX0FtWEVab250RXRYb24tY3BoSWl6cnBVQ0Y3SFk5WGlZNW9fa29hZGlIdnpjMkpKMU5fVVE5dGFuanlnWHN3Slg4SmZEX1ZvQWpLY09EblB1UWJGb05v0gGUAkFVX3lxTE5fS1pUNnlYN1hrTzQxX1BjV2c3R0lZcjlNS2p6RVdXalRHeV9iaEJGenJNdDdqSVYtZm1GSy03c2N4czVGZEFseHMwZVBQN2IxMk9YSXFxWVZ5UXhldEd1cThtSUxxOUtZUk1FWld4SklwOUg1WHhvVEd2VTNBX2xjcVU2c3ZxMUpPSTdWdGplTTBxX3FMTkFad3VONUNPUm1JRXlfWS1IOXUzRTdHQ2hrbGl4YWhZTGtSS20teHJLV2l6NVpKb3RlbWtaZDJBV3BDdy1nU1BSMVYxY3llYUdxdEhkeTdjS2JINjBSbGNzakI2U0V4aDUySGhwWk9ERUdBRFFtdERDMzQ5QThiekJwUEFzLQ?oc=5",
-        "published": "Wed, 23 Dec 2026 06:39:12 GMT",
+        "link": "https://news.google.com/rss/articles/CBMijAJBVV95cUxQTldzcjhxckU0dDFNeGpZdkRwMC1MdEtRMF9vamxhUGhOdlU5dl9zZnh3SURKOXZmS2ZqaVFkWXQxbTRqdFk5Q1cybF8zRlVKTTEzZnlnRHhPMDk2Um1seElMcm83eTRIeE1DaHlyY1RDZEotcTcyQkg1ZnhQNjliLV8xWTh2X2Q5SnY0SXhKN21kWVF5NGVKZFRsMXdkTFAzZ0VhSjNZY3JIQkhCVnVWbDJfUUtNd0I0WGhDNzRDbTVOLWNNRF9qTTdJUE1kSlVZRmk2Z0s0ZGZzdnJOUVNxZ1diVDNlWUtvcmNQeXloVGhYOW1pZGwyRFg0WndPZ21mWUlBUGtLNVBUVHc20gGSAkFVX3lxTE9YYnlxdUNjSkhTNE5Ya2NoakxMRE9nR0xGOF8wNG9Qb2FBNVhCRmxoM2xucC1yM3EyZ05Idk1iMXBCV25xRUZpY0xNUmZ6bXk1UTZMdmJLNDFJbjYyVXljWVh4T2paeGV3UWJER2ZvNmlHV08welVyN0lsdFZPVkhDWG9jcEZSbWIzRkZvLVFTZFJOM1gzQ2JqaG00ODhYVFhEMEhIM2pwNE9laGZYSTE5dzFtdlRkdFJVOGJxa01xbkloTzJPRkhPS3AxWHhoYmxUMEhWdUpXX3o4cS1yaklDVHpuT3VMallaR3hUVk1NbmFfRGJJOWlOVkxYc1RjMlIwTzNuS1VzbDdiUC1FYnZIdHc?oc=5",
+        "published": "Thu, 24 Dec 2026 06:07:13 GMT",
         "tone": "neutral",
         "reliable": true
       },
@@ -98,14 +106,6 @@
         "published": "Wed, 23 Dec 2026 14:17:16 GMT",
         "tone": "neutral",
         "reliable": true
-      },
-      {
-        "title": "Gold Price Hits 4-Week Low, Rebounds on US Tech Sell-Off - BullionVault",
-        "source": "BullionVault",
-        "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxOV0JuTjFsSmJveDFmc1FhYU9lcmtXblBRRGJ3Y0dyZkktWV8yc1hnalJ1WE5UeUJzcjFKT0F4NzlEYk1xU2habTNUM0RMWEpQSjdMNko4cklQTkM5U1Y5MFh6Mks4Z0wxZFI5Wk00NW8tV0F4RWZ6NzVNaHdpd0RxamtnREpDdVZySlJV?oc=5",
-        "published": "Tue, 22 Dec 2026 15:40:46 GMT",
-        "tone": "neutral",
-        "reliable": false
       }
     ],
     "disclaimer": "Indicative outlook only — not financial advice. Gold prices depend on many factors; this can be wrong."
