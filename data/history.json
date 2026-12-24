@@ -2008,5 +2008,11 @@
     "price": 11640.0,
     "source": "goodreturns",
     "fetched_at": "2026-12-24T16:39:04.515690+05:30"
+  },
+  {
+    "date": "2026-12-25",
+    "price": 11640.0,
+    "source": "goodreturns",
+    "fetched_at": "2026-12-25T00:38:06.816680+05:30"
   }
 ]

@@ -1,32 +1,32 @@
 {
   "today_price": 11640.0,
-  "yesterday_price": 11560.0,
-  "daily_change": 80.0,
-  "daily_change_percent": 0.69,
-  "daily_direction": "up",
+  "yesterday_price": 11640.0,
+  "daily_change": 0.0,
+  "daily_change_percent": 0.0,
+  "daily_direction": "flat",
   "position_30d": 42.5,
   "classification": "NORMAL_RANGE",
   "classification_label": "NORMAL RANGE",
   "period_7d": {
     "low": 11540.0,
     "high": 11685.0,
-    "average": 11632.86,
-    "change": -35.0,
-    "change_percent": -0.3,
+    "average": 11627.86,
+    "change": -45.0,
+    "change_percent": -0.39,
     "count": 7
   },
   "period_30d": {
     "low": 11300.0,
     "high": 12100.0,
-    "average": 11748.23,
-    "change": 220.0,
-    "change_percent": 1.93,
+    "average": 11755.57,
+    "change": 340.0,
+    "change_percent": 3.01,
     "count": 30
   },
   "period_90d": {
     "low": 11300.0,
     "high": 13995.0,
-    "average": 12670.74,
+    "average": 12644.58,
     "change": null,
     "change_percent": null,
     "count": 90
@@ -34,14 +34,14 @@
   "period_365d": {
     "low": 11300.0,
     "high": 16061.1,
-    "average": 13456.67,
+    "average": 13450.2,
     "change": null,
     "change_percent": null,
-    "count": 280
+    "count": 281
   },
-  "history_days": 335,
-  "as_of_date": "2026-12-24",
-  "last_updated": "2026-12-24T16:39:04.515690+05:30",
+  "history_days": 336,
+  "as_of_date": "2026-12-25",
+  "last_updated": "2026-12-25T00:38:06.816680+05:30",
   "city": "Hyderabad",
   "karat": "22K",
   "source": "goodreturns",
@@ -50,37 +50,37 @@
   "currency": "INR",
   "unit": "gram",
   "outlook": {
-    "bias": "SLIGHTLY_UP",
-    "bias_label": "Slightly upward bias",
+    "bias": "NEUTRAL",
+    "bias_label": "Neutral / sideways",
     "confidence": "MEDIUM",
-    "score": 26.3,
-    "band_low": 11591.0,
-    "band_high": 11689.0,
-    "usd_inr_rate": 92.85,
-    "usd_inr_as_of": "2026-12-23",
-    "usd_inr_daily_pct": 0.054,
-    "usd_inr_7d_pct": 0.814,
+    "score": 4.5,
+    "band_low": 11606.0,
+    "band_high": 11674.0,
+    "usd_inr_rate": 92.89,
+    "usd_inr_as_of": "2026-12-24",
+    "usd_inr_daily_pct": 0.043,
+    "usd_inr_7d_pct": 0.639,
     "factors": [
-      "7-day gold trend flat (-0.30%)",
-      "USD/INR 92.85 (+0.05% today)",
-      "Rupee weaker ₹ vs USD over 7D (+0.81%)",
-      "Global headlines lean bullish (2/5) · 5 from recognised sources"
+      "7-day gold trend down (-0.39%)",
+      "USD/INR 92.89 (+0.04% today)",
+      "Rupee weaker ₹ vs USD over 7D (+0.64%)",
+      "Global headlines lean bearish (3/5) · 5 from recognised sources"
     ],
     "news": [
       {
-        "title": "Gold lackluster as sticky inflation reinforces Fed rate-hike bets - CNBC",
+        "title": "Gold heads for third straight weekly loss on Fed rate hike concerns - CNBC",
         "source": "CNBC",
         "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxPT1Q5MHIycmMtdDdYcWY5RVNBNlhMWmlRWWdDMmZ4UW5YMVlNc3FoWnZCVjVUajFuWm0yQml0MWFxRWtZQWZSWXVDejh4S1B1QV9rTGtDa3VRdHVHVWV2WHFDdloxaFhkSzRuMDRXT1pralVCekVQREQwWUU3bGxlbl9n0gGHAUFVX3lxTFBUVWEtb01HaTVoOFhaeTZjSHlHUjRhcFNtbGVIWUgyeENqc3JnVjNEOGdzWDlZYzFldEEyckRweEViMXMxOUY5RGtFc090SG9uRzdXVWoxUXc5emZiaFlWTWpsT2N4ZW5tVXd3cDRuZ19zbzUzTXVVY05zWlF1MDZLTk9TZUVQSQ?oc=5",
         "published": "Thu, 24 Dec 2026 04:29:00 GMT",
-        "tone": "bullish",
+        "tone": "bearish",
         "reliable": true
       },
       {
-        "title": "Gold near one-month low as US rate-hike bets persist despite soft inflation data - Reuters",
+        "title": "Gold heads for third straight weekly loss on Fed rate hike concerns - Reuters",
         "source": "Reuters",
-        "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxNRmJDVjB4WW5VUUtfX3ZFTE1mak9NTGg3YnRiTzNZMXBxRHNVM0diRURfQWJXZnYwVE9oU0MxSHNUZlptaHNFcmtKRFRKXzI5RURWMzNxRGtIQnhyemUxV0hkbFA3Ymk5ZlVDb09IRUpDSGFkM19GQS13dWdoSS1ZYmhnbGxiQ1NkODJfSzBBUmVoRmhSWXhiUWdKdUNpZw?oc=5",
-        "published": "Wed, 23 Dec 2026 20:05:22 GMT",
-        "tone": "bullish",
+        "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNMm9VQ2lwUVVmdXVrd0h5V0F0aHh0LWVPVjN2S1ljN0pTMVNBdy04YTFiNXpZcDVOVERVbDhqME5qSjkzY2FQQjl2MzEtRFE1ZHJrVllWdGxHWXVFOG9jYmJadVlqM28yeUVFcEhycHZWQzhxaWRpdkxLcTRsSzQtOGdsakZaXzNpdVc3S0tsRGxFNEpqZ1pWODRkU1o2bTZKeFhFbk5oaV9IcW1qY25z?oc=5",
+        "published": "Thu, 24 Dec 2026 16:33:27 GMT",
+        "tone": "bearish",
         "reliable": true
       },
       {
@@ -100,10 +100,10 @@
         "reliable": true
       },
       {
-        "title": "Gold price prediction: Can bullion hit USD 5,000-mark? Read experts projections here - The Economic Times",
+        "title": "Gold price prediction for 2027: Bullion rate jumps ahead of Christmas, check latest precious metal outlook - The Economic Times",
         "source": "The Economic Times",
-        "link": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxQS2RpTU1DMnVVcGp6dERLeHNINnpHc3g0ZnlKUUxqSEMxZFdqazlKVU0teUlmZmpuNUpyMlR6bkUtTnc4aVRvNk1WOC1sR2R2V2cxMUNUbDFBc0lTYWhkMjZ0ZWt0UmRJZ2xJUVhPS1BBa0dESXpaNndub2JudEdvckFfbnNrYXNxbEx3Q0xCc0JkcDVEbkI2QzIycEVBNS1wMjl2OS00SWhEajI5aktNVXlPNDhpN19fUnJzNndwenZtOVVIMVVSTzhWOS1ReWRVa0NlX0xlSWgyeEkzdEdvcUJsMkfSAeoBQVVfeXFMT1N0VHZkQVlUMHpic25teENEOEh3cjNnVUdXbFRyMVRucE9zUzU4TEtRV01zajVndGJ1VnJ2NWc1T2I4djNWWG1wZFpJVUJuMl9oTmxtREhOcXpHbm4yaXF1MklPZWgwVmV1dkRYWGh6OTdKdmIxcEdKNVlheWhrS3Y0UHk5S3RKRXRmbzNmZnY1TWNhbjhNbW8tRG9BV1VDRGZkTXhwTXZmV3d4ODduVkFEdWNTWEpUOTJiVTlpMmVhbnUxS0dnRXB3LTJqZHJZLTJxd3ctTWlEWWVSTWktV0ZyYm92a2FqZTBB?oc=5",
-        "published": "Wed, 23 Dec 2026 14:17:16 GMT",
+        "link": "https://news.google.com/rss/articles/CBMilgJBVV95cUxOVVlZNVhmbTVIU3VWU2JQczNlYzZILXZHbDEwN2R0YVFZV2ZfbHpnYzkwQURjWVJFcjdYMFNuQW1CbHB3bU9QWThDdGJkNzJXRW9uV0QxNXNNYThkQ182OGc4bFBQU0NhWGVfN1lyQTltTnIzLUNpZnlVeHYweEdvcjNFZmswTGl0b3hFZFdOdWNQV1M5VXNTVW9XTDM2cGtQQXBjNFAyOXYxeTUycjhSSVpPVzFIZ05ibXpxbk5sSkxvOFlfc08yaVREcGktNkd5UlZydzVpcnhVWWs2cUhOaTZVYkFhNmJiNlo4ZDFOb2hLMWtJUGtHbk9aN3cwVGZiOWFSNDVOWmpPaFg5SWhqemx0VENOZ9IBmwJBVV95cUxNc0lXbDhlNElUSWdmYW5rcXdLOUJzZDZTRnRoWGNyUmtlUHFqVVZJN1htNEFGMkxOeDNUNTZoOTRrUnBCOV9JSDBYQ2dfN2t0SUg1aUhGdDNSRGdPV3pCUEw5N284Vl90eFNLOFJyWVZ1Q3BpVEt3ZlBGQmlLdHV1QVRzMGNqV2FkbDZtVklROC1BS1FWOHlUbVB4Tmh4c1E2Qm40d29OYThxcU9mbEtxZHQ3OVhKZkp2UDUwRkNJajNxd0JsOUduSlhpRlNuNXJybnFtQzh6WlpyZExISnBIcU9VTXpzVHBfM1hpLWJQcjdvUXE1M0d1WkhBVUtkUDZtSHJudjE5NnQtSWM3UTBqdjJsYjNSTGc1QXZv?oc=5",
+        "published": "Thu, 24 Dec 2026 14:29:13 GMT",
         "tone": "neutral",
         "reliable": true
       }
