@@ -1,32 +1,32 @@
 {
   "today_price": 11665.0,
-  "yesterday_price": 11640.0,
-  "daily_change": 25.0,
-  "daily_change_percent": 0.21,
-  "daily_direction": "up",
-  "position_30d": 45.62,
+  "yesterday_price": 11665.0,
+  "daily_change": 0.0,
+  "daily_change_percent": 0.0,
+  "daily_direction": "flat",
+  "position_30d": 28.69,
   "classification": "NORMAL_RANGE",
   "classification_label": "NORMAL RANGE",
   "period_7d": {
     "low": 11540.0,
     "high": 11685.0,
-    "average": 11631.43,
+    "average": 11628.57,
     "change": -20.0,
     "change_percent": -0.17,
     "count": 7
   },
   "period_30d": {
-    "low": 11300.0,
+    "low": 11490.0,
     "high": 12100.0,
-    "average": 11756.4,
-    "change": 365.0,
-    "change_percent": 3.23,
+    "average": 11768.57,
+    "change": -105.0,
+    "change_percent": -0.89,
     "count": 30
   },
   "period_90d": {
     "low": 11300.0,
-    "high": 13995.0,
-    "average": 12644.86,
+    "high": 13880.0,
+    "average": 12618.97,
     "change": null,
     "change_percent": null,
     "count": 90
@@ -34,14 +34,14 @@
   "period_365d": {
     "low": 11300.0,
     "high": 16061.1,
-    "average": 13450.29,
+    "average": 13447.26,
     "change": null,
     "change_percent": null,
     "count": 281
   },
-  "history_days": 336,
-  "as_of_date": "2026-12-25",
-  "last_updated": "2026-12-25T16:48:02.630009+05:30",
+  "history_days": 337,
+  "as_of_date": "2026-12-26",
+  "last_updated": "2026-12-26T00:25:51.280225+05:30",
   "city": "Hyderabad",
   "karat": "22K",
   "source": "goodreturns",
@@ -50,10 +50,10 @@
   "currency": "INR",
   "unit": "gram",
   "outlook": {
-    "bias": "NEUTRAL",
-    "bias_label": "Neutral / sideways",
+    "bias": "SLIGHTLY_UP",
+    "bias_label": "Slightly upward bias",
     "confidence": "MEDIUM",
-    "score": 16.7,
+    "score": 26.7,
     "band_low": 11629.0,
     "band_high": 11701.0,
     "usd_inr_rate": 92.89,
@@ -64,17 +64,9 @@
       "7-day gold trend flat (-0.17%)",
       "USD/INR 92.89 (+0.04% today)",
       "Rupee weaker ₹ vs USD over 7D (+0.64%)",
-      "Global headlines lean bearish (1/5) · 4 from recognised sources"
+      "Global headlines lean bullish (1/5) · 4 from recognised sources"
     ],
     "news": [
-      {
-        "title": "Gold price at $3,582/oz after U.S. durable goods surprise with -1.6% drop in November - Kitco",
-        "source": "Kitco",
-        "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQRHRzWUhqbkpKY3dKRUQwUjVyY3hxUmI2N1h1d0V3LXdhR09RdlZ3V0lTamZUTGtzVmRIMHUxZXYxTmIyVUpNSzNVeTY1S2J2d2tadWIwQlJSbnZBenE2M2k1LU5uY0kxSV93N0pqOUg1bFdPQzBYTHMyTWR3UFVRZ2hiTXZTRXd0OHlXR2RNRXZhQTJlWEtBNGg2YXN6Nm9fZWRDVE8wLTVrRFJGV3RxSTRB?oc=5",
-        "published": "Wed, 23 Dec 2026 13:31:58 GMT",
-        "tone": "bearish",
-        "reliable": true
-      },
       {
         "title": "Gold price forecast 2027: Can bullion rebound to $5,000? What UBS, Morgan Stanley, Goldman, World Bank and others expect - Livemint",
         "source": "Livemint",
@@ -95,16 +87,24 @@
         "title": "No precious metals market report on Friday, Dec 25 - Reuters",
         "source": "Reuters",
         "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNMm9VQ2lwUVVmdXVrd0h5V0F0aHh0LWVPVjN2S1ljN0pTMVNBdy04YTFiNXpZcDVOVERVbDhqME5qSjkzY2FQQjl2MzEtRFE1ZHJrVllWdGxHWXVFOG9jYmJadVlqM28yeUVFcEhycHZWQzhxaWRpdkxLcTRsSzQtOGdsakZaXzNpdVc3S0tsRGxFNEpqZ1pWODRkU1o2bTZKeFhFbk5oaV9IcW1qY25z?oc=5",
-        "published": "Thu, 24 Dec 2026 02:40:00 GMT",
+        "published": "Thu, 24 Dec 2026 20:36:58 GMT",
         "tone": "neutral",
         "reliable": true
       },
       {
-        "title": "Gold Price Hits 4-Week Low, Rebounds on US Tech Sell-Off - BullionVault",
-        "source": "BullionVault",
-        "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxOV0JuTjFsSmJveDFmc1FhYU9lcmtXblBRRGJ3Y0dyZkktWV8yc1hnalJ1WE5UeUJzcjFKT0F4NzlEYk1xU2habTNUM0RMWEpQSjdMNko4cklQTkM5U1Y5MFh6Mks4Z0wxZFI5Wk00NW8tV0F4RWZ6NzVNaHdpd0RxamtnREpDdVZySlJV?oc=5",
-        "published": "Tue, 22 Dec 2026 15:40:46 GMT",
+        "title": "Retail traders see gold as top metal in 2027, Wall Street experts see potential for silver, with platinum and copper under pressure - Kitco",
+        "source": "Kitco",
+        "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPMWF5T002emxFRnJ4dlNTT3haVXB5Z3BuQk5LLUVkbFBpYnhET1JsWExKeTdkN3M4LUhPd0xkb2JKX0ZhSEZQTlNQQm9uc1RmRFZ3Mnh1T01yM1U1NENkY1RyZ0FHUjBFRGNoeTZmSlVSeUFrd0ZNVzh5Z09WVWlaNklxbVBITGxhRU0wOTZxbEV1NkZWZlNiM0U1RVpYdDhINmpyU2dFbzBnMkZ1LXZVT2NoSFVJdXpnX3c?oc=5",
+        "published": "Thu, 24 Dec 2026 21:01:43 GMT",
         "tone": "neutral",
+        "reliable": true
+      },
+      {
+        "title": "Gold Price Forecast 2027: More Downside Risk Before the Next Rally - FXEmpire",
+        "source": "FXEmpire",
+        "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPcEdLejBDdl94dXhSX2VYenlTQnk4dVMtdUhrRFREV19ia2FIWFNvVnM3X0RnSWNuR3h6R2hMQ05Ha2RlRnQtYnZacHo1WkFlVlBSVUxZUmxLdVJqaWtnSWdoRTVyb1E3a2s0Vng3WEdfMnU2b1ZwQVV4cmxEeUhhRXY0cDJnVjNsa1VJMFc0Yml5LXpMM1hPakJUa0d4Tm82OHNEM0V5U0R0eWFvUkk2c2hLR0ViT0k?oc=5",
+        "published": "Fri, 25 Dec 2026 16:23:30 GMT",
+        "tone": "bullish",
         "reliable": false
       }
     ],
