@@ -1,32 +1,32 @@
 {
-  "today_price": 11640.0,
+  "today_price": 11665.0,
   "yesterday_price": 11640.0,
-  "daily_change": 0.0,
-  "daily_change_percent": 0.0,
-  "daily_direction": "flat",
-  "position_30d": 42.5,
+  "daily_change": 25.0,
+  "daily_change_percent": 0.21,
+  "daily_direction": "up",
+  "position_30d": 45.62,
   "classification": "NORMAL_RANGE",
   "classification_label": "NORMAL RANGE",
   "period_7d": {
     "low": 11540.0,
     "high": 11685.0,
-    "average": 11627.86,
-    "change": -45.0,
-    "change_percent": -0.39,
+    "average": 11631.43,
+    "change": -20.0,
+    "change_percent": -0.17,
     "count": 7
   },
   "period_30d": {
     "low": 11300.0,
     "high": 12100.0,
-    "average": 11755.57,
-    "change": 340.0,
-    "change_percent": 3.01,
+    "average": 11756.4,
+    "change": 365.0,
+    "change_percent": 3.23,
     "count": 30
   },
   "period_90d": {
     "low": 11300.0,
     "high": 13995.0,
-    "average": 12644.58,
+    "average": 12644.86,
     "change": null,
     "change_percent": null,
     "count": 90
@@ -34,14 +34,14 @@
   "period_365d": {
     "low": 11300.0,
     "high": 16061.1,
-    "average": 13450.2,
+    "average": 13450.29,
     "change": null,
     "change_percent": null,
     "count": 281
   },
   "history_days": 336,
   "as_of_date": "2026-12-25",
-  "last_updated": "2026-12-25T00:38:06.816680+05:30",
+  "last_updated": "2026-12-25T16:48:02.630009+05:30",
   "city": "Hyderabad",
   "karat": "22K",
   "source": "goodreturns",
@@ -53,36 +53,20 @@
     "bias": "NEUTRAL",
     "bias_label": "Neutral / sideways",
     "confidence": "MEDIUM",
-    "score": 4.5,
-    "band_low": 11606.0,
-    "band_high": 11674.0,
+    "score": 16.7,
+    "band_low": 11629.0,
+    "band_high": 11701.0,
     "usd_inr_rate": 92.89,
     "usd_inr_as_of": "2026-12-24",
     "usd_inr_daily_pct": 0.043,
     "usd_inr_7d_pct": 0.639,
     "factors": [
-      "7-day gold trend down (-0.39%)",
+      "7-day gold trend flat (-0.17%)",
       "USD/INR 92.89 (+0.04% today)",
       "Rupee weaker ₹ vs USD over 7D (+0.64%)",
-      "Global headlines lean bearish (3/5) · 5 from recognised sources"
+      "Global headlines lean bearish (1/5) · 4 from recognised sources"
     ],
     "news": [
-      {
-        "title": "Gold heads for third straight weekly loss on Fed rate hike concerns - CNBC",
-        "source": "CNBC",
-        "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxPT1Q5MHIycmMtdDdYcWY5RVNBNlhMWmlRWWdDMmZ4UW5YMVlNc3FoWnZCVjVUajFuWm0yQml0MWFxRWtZQWZSWXVDejh4S1B1QV9rTGtDa3VRdHVHVWV2WHFDdloxaFhkSzRuMDRXT1pralVCekVQREQwWUU3bGxlbl9n0gGHAUFVX3lxTFBUVWEtb01HaTVoOFhaeTZjSHlHUjRhcFNtbGVIWUgyeENqc3JnVjNEOGdzWDlZYzFldEEyckRweEViMXMxOUY5RGtFc090SG9uRzdXVWoxUXc5emZiaFlWTWpsT2N4ZW5tVXd3cDRuZ19zbzUzTXVVY05zWlF1MDZLTk9TZUVQSQ?oc=5",
-        "published": "Thu, 24 Dec 2026 04:29:00 GMT",
-        "tone": "bearish",
-        "reliable": true
-      },
-      {
-        "title": "Gold heads for third straight weekly loss on Fed rate hike concerns - Reuters",
-        "source": "Reuters",
-        "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNMm9VQ2lwUVVmdXVrd0h5V0F0aHh0LWVPVjN2S1ljN0pTMVNBdy04YTFiNXpZcDVOVERVbDhqME5qSjkzY2FQQjl2MzEtRFE1ZHJrVllWdGxHWXVFOG9jYmJadVlqM28yeUVFcEhycHZWQzhxaWRpdkxLcTRsSzQtOGdsakZaXzNpdVc3S0tsRGxFNEpqZ1pWODRkU1o2bTZKeFhFbk5oaV9IcW1qY25z?oc=5",
-        "published": "Thu, 24 Dec 2026 16:33:27 GMT",
-        "tone": "bearish",
-        "reliable": true
-      },
       {
         "title": "Gold price at $3,582/oz after U.S. durable goods surprise with -1.6% drop in November - Kitco",
         "source": "Kitco",
@@ -92,20 +76,36 @@
         "reliable": true
       },
       {
-        "title": "Gold price forecast: Bullion heads for weekly loss - Is the worst over or another crash coming before 2026 ends? Outlook - Livemint",
+        "title": "Gold price forecast 2027: Can bullion rebound to $5,000? What UBS, Morgan Stanley, Goldman, World Bank and others expect - Livemint",
         "source": "Livemint",
-        "link": "https://news.google.com/rss/articles/CBMijAJBVV95cUxQTldzcjhxckU0dDFNeGpZdkRwMC1MdEtRMF9vamxhUGhOdlU5dl9zZnh3SURKOXZmS2ZqaVFkWXQxbTRqdFk5Q1cybF8zRlVKTTEzZnlnRHhPMDk2Um1seElMcm83eTRIeE1DaHlyY1RDZEotcTcyQkg1ZnhQNjliLV8xWTh2X2Q5SnY0SXhKN21kWVF5NGVKZFRsMXdkTFAzZ0VhSjNZY3JIQkhCVnVWbDJfUUtNd0I0WGhDNzRDbTVOLWNNRF9qTTdJUE1kSlVZRmk2Z0s0ZGZzdnJOUVNxZ1diVDNlWUtvcmNQeXloVGhYOW1pZGwyRFg0WndPZ21mWUlBUGtLNVBUVHc20gGSAkFVX3lxTE9YYnlxdUNjSkhTNE5Ya2NoakxMRE9nR0xGOF8wNG9Qb2FBNVhCRmxoM2xucC1yM3EyZ05Idk1iMXBCV25xRUZpY0xNUmZ6bXk1UTZMdmJLNDFJbjYyVXljWVh4T2paeGV3UWJER2ZvNmlHV08welVyN0lsdFZPVkhDWG9jcEZSbWIzRkZvLVFTZFJOM1gzQ2JqaG00ODhYVFhEMEhIM2pwNE9laGZYSTE5dzFtdlRkdFJVOGJxa01xbkloTzJPRkhPS3AxWHhoYmxUMEhWdUpXX3o4cS1yaklDVHpuT3VMallaR3hUVk1NbmFfRGJJOWlOVkxYc1RjMlIwTzNuS1VzbDdiUC1FYnZIdHc?oc=5",
-        "published": "Thu, 24 Dec 2026 06:07:13 GMT",
+        "link": "https://news.google.com/rss/articles/CBMijwJBVV95cUxONTRwN0cxN05BTWZrN1JoMFdOeEY2Z1VTV0ZVeERpWnZTc0NzNHRJaUZWel9xcklOSGg4d0NVTXRScVB5V1M5ZUpKX1hwdHFnUFNVQk5ZMk5TX1BueGtBaHVqUmNXeHV2NV8tdDZRMWVqNmZleW1XYS1vSVVLZ3lRaWZocjI2NDl4aUlSanRUZTR6bC0yYjE1Z3ROOUFfTzJCUWtvb3JqVUpPTTZ5Zm5JZDhCUjdybERFX0FtWEVab250RXRYb24tY3BoSWl6cnBVQ0Y3SFk5WGlZNW9fa29hZGlIdnpjMkpKMU5fVVE5dGFuanlnWHN3Slg4SmZEX1ZvQWpLY09EblB1UWJGb05v0gGUAkFVX3lxTE5fS1pUNnlYN1hrTzQxX1BjV2c3R0lZcjlNS2p6RVdXalRHeV9iaEJGenJNdDdqSVYtZm1GSy03c2N4czVGZEFseHMwZVBQN2IxMk9YSXFxWVZ5UXhldEd1cThtSUxxOUtZUk1FWld4SklwOUg1WHhvVEd2VTNBX2xjcVU2c3ZxMUpPSTdWdGplTTBxX3FMTkFad3VONUNPUm1JRXlfWS1IOXUzRTdHQ2hrbGl4YWhZTGtSS20teHJLV2l6NVpKb3RlbWtaZDJBV3BDdy1nU1BSMVYxY3llYUdxdEhkeTdjS2JINjBSbGNzakI2U0V4aDUySGhwWk9ERUdBRFFtdERDMzQ5QThiekJwUEFzLQ?oc=5",
+        "published": "Wed, 23 Dec 2026 06:39:12 GMT",
         "tone": "neutral",
         "reliable": true
       },
       {
-        "title": "Gold price prediction for 2027: Bullion rate jumps ahead of Christmas, check latest precious metal outlook - The Economic Times",
+        "title": "Gold price prediction: Can bullion hit USD 5,000-mark? Read experts projections here - The Economic Times",
         "source": "The Economic Times",
-        "link": "https://news.google.com/rss/articles/CBMilgJBVV95cUxOVVlZNVhmbTVIU3VWU2JQczNlYzZILXZHbDEwN2R0YVFZV2ZfbHpnYzkwQURjWVJFcjdYMFNuQW1CbHB3bU9QWThDdGJkNzJXRW9uV0QxNXNNYThkQ182OGc4bFBQU0NhWGVfN1lyQTltTnIzLUNpZnlVeHYweEdvcjNFZmswTGl0b3hFZFdOdWNQV1M5VXNTVW9XTDM2cGtQQXBjNFAyOXYxeTUycjhSSVpPVzFIZ05ibXpxbk5sSkxvOFlfc08yaVREcGktNkd5UlZydzVpcnhVWWs2cUhOaTZVYkFhNmJiNlo4ZDFOb2hLMWtJUGtHbk9aN3cwVGZiOWFSNDVOWmpPaFg5SWhqemx0VENOZ9IBmwJBVV95cUxNc0lXbDhlNElUSWdmYW5rcXdLOUJzZDZTRnRoWGNyUmtlUHFqVVZJN1htNEFGMkxOeDNUNTZoOTRrUnBCOV9JSDBYQ2dfN2t0SUg1aUhGdDNSRGdPV3pCUEw5N284Vl90eFNLOFJyWVZ1Q3BpVEt3ZlBGQmlLdHV1QVRzMGNqV2FkbDZtVklROC1BS1FWOHlUbVB4Tmh4c1E2Qm40d29OYThxcU9mbEtxZHQ3OVhKZkp2UDUwRkNJajNxd0JsOUduSlhpRlNuNXJybnFtQzh6WlpyZExISnBIcU9VTXpzVHBfM1hpLWJQcjdvUXE1M0d1WkhBVUtkUDZtSHJudjE5NnQtSWM3UTBqdjJsYjNSTGc1QXZv?oc=5",
-        "published": "Thu, 24 Dec 2026 14:29:13 GMT",
+        "link": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxQS2RpTU1DMnVVcGp6dERLeHNINnpHc3g0ZnlKUUxqSEMxZFdqazlKVU0teUlmZmpuNUpyMlR6bkUtTnc4aVRvNk1WOC1sR2R2V2cxMUNUbDFBc0lTYWhkMjZ0ZWt0UmRJZ2xJUVhPS1BBa0dESXpaNndub2JudEdvckFfbnNrYXNxbEx3Q0xCc0JkcDVEbkI2QzIycEVBNS1wMjl2OS00SWhEajI5aktNVXlPNDhpN19fUnJzNndwenZtOVVIMVVSTzhWOS1ReWRVa0NlX0xlSWgyeEkzdEdvcUJsMkfSAeoBQVVfeXFMT1N0VHZkQVlUMHpic25teENEOEh3cjNnVUdXbFRyMVRucE9zUzU4TEtRV01zajVndGJ1VnJ2NWc1T2I4djNWWG1wZFpJVUJuMl9oTmxtREhOcXpHbm4yaXF1MklPZWgwVmV1dkRYWGh6OTdKdmIxcEdKNVlheWhrS3Y0UHk5S3RKRXRmbzNmZnY1TWNhbjhNbW8tRG9BV1VDRGZkTXhwTXZmV3d4ODduVkFEdWNTWEpUOTJiVTlpMmVhbnUxS0dnRXB3LTJqZHJZLTJxd3ctTWlEWWVSTWktV0ZyYm92a2FqZTBB?oc=5",
+        "published": "Wed, 23 Dec 2026 14:17:16 GMT",
         "tone": "neutral",
         "reliable": true
+      },
+      {
+        "title": "No precious metals market report on Friday, Dec 25 - Reuters",
+        "source": "Reuters",
+        "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNMm9VQ2lwUVVmdXVrd0h5V0F0aHh0LWVPVjN2S1ljN0pTMVNBdy04YTFiNXpZcDVOVERVbDhqME5qSjkzY2FQQjl2MzEtRFE1ZHJrVllWdGxHWXVFOG9jYmJadVlqM28yeUVFcEhycHZWQzhxaWRpdkxLcTRsSzQtOGdsakZaXzNpdVc3S0tsRGxFNEpqZ1pWODRkU1o2bTZKeFhFbk5oaV9IcW1qY25z?oc=5",
+        "published": "Thu, 24 Dec 2026 02:40:00 GMT",
+        "tone": "neutral",
+        "reliable": true
+      },
+      {
+        "title": "Gold Price Hits 4-Week Low, Rebounds on US Tech Sell-Off - BullionVault",
+        "source": "BullionVault",
+        "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxOV0JuTjFsSmJveDFmc1FhYU9lcmtXblBRRGJ3Y0dyZkktWV8yc1hnalJ1WE5UeUJzcjFKT0F4NzlEYk1xU2habTNUM0RMWEpQSjdMNko4cklQTkM5U1Y5MFh6Mks4Z0wxZFI5Wk00NW8tV0F4RWZ6NzVNaHdpd0RxamtnREpDdVZySlJV?oc=5",
+        "published": "Tue, 22 Dec 2026 15:40:46 GMT",
+        "tone": "neutral",
+        "reliable": false
       }
     ],
     "disclaimer": "Indicative outlook only — not financial advice. Gold prices depend on many factors; this can be wrong."
