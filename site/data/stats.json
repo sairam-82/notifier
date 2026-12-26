@@ -41,7 +41,7 @@
   },
   "history_days": 337,
   "as_of_date": "2026-12-26",
-  "last_updated": "2026-12-26T00:25:51.280225+05:30",
+  "last_updated": "2026-12-26T16:17:37.620480+05:30",
   "city": "Hyderabad",
   "karat": "22K",
   "source": "goodreturns",
@@ -53,7 +53,7 @@
     "bias": "SLIGHTLY_UP",
     "bias_label": "Slightly upward bias",
     "confidence": "MEDIUM",
-    "score": 26.7,
+    "score": 21.7,
     "band_low": 11629.0,
     "band_high": 11701.0,
     "usd_inr_rate": 92.89,
@@ -64,7 +64,7 @@
       "7-day gold trend flat (-0.17%)",
       "USD/INR 92.89 (+0.04% today)",
       "Rupee weaker ₹ vs USD over 7D (+0.64%)",
-      "Global headlines lean bullish (1/5) · 4 from recognised sources"
+      "Global headlines mixed/neutral · 2 from recognised sources"
     ],
     "news": [
       {
@@ -76,35 +76,35 @@
         "reliable": true
       },
       {
-        "title": "Gold price prediction: Can bullion hit USD 5,000-mark? Read experts projections here - The Economic Times",
-        "source": "The Economic Times",
-        "link": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxQS2RpTU1DMnVVcGp6dERLeHNINnpHc3g0ZnlKUUxqSEMxZFdqazlKVU0teUlmZmpuNUpyMlR6bkUtTnc4aVRvNk1WOC1sR2R2V2cxMUNUbDFBc0lTYWhkMjZ0ZWt0UmRJZ2xJUVhPS1BBa0dESXpaNndub2JudEdvckFfbnNrYXNxbEx3Q0xCc0JkcDVEbkI2QzIycEVBNS1wMjl2OS00SWhEajI5aktNVXlPNDhpN19fUnJzNndwenZtOVVIMVVSTzhWOS1ReWRVa0NlX0xlSWgyeEkzdEdvcUJsMkfSAeoBQVVfeXFMT1N0VHZkQVlUMHpic25teENEOEh3cjNnVUdXbFRyMVRucE9zUzU4TEtRV01zajVndGJ1VnJ2NWc1T2I4djNWWG1wZFpJVUJuMl9oTmxtREhOcXpHbm4yaXF1MklPZWgwVmV1dkRYWGh6OTdKdmIxcEdKNVlheWhrS3Y0UHk5S3RKRXRmbzNmZnY1TWNhbjhNbW8tRG9BV1VDRGZkTXhwTXZmV3d4ODduVkFEdWNTWEpUOTJiVTlpMmVhbnUxS0dnRXB3LTJqZHJZLTJxd3ctTWlEWWVSTWktV0ZyYm92a2FqZTBB?oc=5",
-        "published": "Wed, 23 Dec 2026 14:17:16 GMT",
+        "title": "The Price of Gold Today, Dec. 24, 2026 — and the Best Places to Buy - CNBC",
+        "source": "CNBC",
+        "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE1fWW1ZLXpqdnk5czI3MV9DTUxtVUgyNVdZUjBLNnV1blV5bUthWHpkMUtOb1J1OXg5ZDlfeU14V2dvUWVNMV82VWh6OTZOa1pPdktzbGpacWhXM1lleXBKZmd1NF9MeFlXVmdvZ3AyQkU4QQ?oc=5",
+        "published": "Thu, 24 Dec 2026 14:56:38 GMT",
         "tone": "neutral",
         "reliable": true
       },
       {
-        "title": "No precious metals market report on Friday, Dec 25 - Reuters",
-        "source": "Reuters",
-        "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNMm9VQ2lwUVVmdXVrd0h5V0F0aHh0LWVPVjN2S1ljN0pTMVNBdy04YTFiNXpZcDVOVERVbDhqME5qSjkzY2FQQjl2MzEtRFE1ZHJrVllWdGxHWXVFOG9jYmJadVlqM28yeUVFcEhycHZWQzhxaWRpdkxLcTRsSzQtOGdsakZaXzNpdVc3S0tsRGxFNEpqZ1pWODRkU1o2bTZKeFhFbk5oaV9IcW1qY25z?oc=5",
-        "published": "Thu, 24 Dec 2026 20:36:58 GMT",
+        "title": "1-Ounce Gold - CME Group",
+        "source": "CME Group",
+        "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE1VZ2V2bVVKNG8xSmU4Vks5TV9lLXc0SDB1cXZybzh3OHYyXzc2OGJTMzF4clhxWW1PVnVPX1VJLWV2OURLbUZGaTFOZ09HV0FwWmhpM1dlbTBuT3NUSkxCaTI1am5STUZzaktRN0JR?oc=5",
+        "published": "Wed, 23 Dec 2026 11:05:50 GMT",
         "tone": "neutral",
-        "reliable": true
+        "reliable": false
       },
       {
-        "title": "Retail traders see gold as top metal in 2027, Wall Street experts see potential for silver, with platinum and copper under pressure - Kitco",
-        "source": "Kitco",
-        "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPMWF5T002emxFRnJ4dlNTT3haVXB5Z3BuQk5LLUVkbFBpYnhET1JsWExKeTdkN3M4LUhPd0xkb2JKX0ZhSEZQTlNQQm9uc1RmRFZ3Mnh1T01yM1U1NENkY1RyZ0FHUjBFRGNoeTZmSlVSeUFrd0ZNVzh5Z09WVWlaNklxbVBITGxhRU0wOTZxbEV1NkZWZlNiM0U1RVpYdDhINmpyU2dFbzBnMkZ1LXZVT2NoSFVJdXpnX3c?oc=5",
-        "published": "Thu, 24 Dec 2026 21:01:43 GMT",
+        "title": "A 30-Year-Old Put $10,000 Into the New American Gold Eagle Coins in October 1986, When Gold Was $425 an Ounce. Now 70, That Gold Is Worth About $86,000 - 24/7 Wall St.",
+        "source": "24/7 Wall St.",
+        "link": "https://news.google.com/rss/articles/CBMinwJBVV95cUxQd0RsdDR6b3FiOXpLdTE1ZDRSZ1ZpYlFyam9YRUU0TmxXcUMzSVhJbXB5NGdGeWZIT3hYOW1rT1ZUUVladEJKVVJIQU5vRkhha2U4S3FGVHl3b0hadk1veHRLQTBSRndtS2NaVlJ3b3lZXzQxY2ZJWHFYeU1aSzJCRFE0NHV2b2pYNmotSWZfTU9yRVpZTDN3aXZiM1hhZnhKNUg4aG9OTllSaVJBTjl3Vmp0bEt5cGh4N0V6cU5MbnBhTXR2UHlXM0RLWFBHUFhCbDFYLTJ6Ny0zel9iRUk2dXc1TzZ6REhxVWNaUEdQanF4ZVdJMm01dXl4MUE2N18wdFVvRFRBaVVGUm1XUkJPbzBlX0JNQmlTTkY3VTFKbw?oc=5",
+        "published": "Fri, 25 Dec 2026 23:38:00 GMT",
         "tone": "neutral",
-        "reliable": true
+        "reliable": false
       },
       {
-        "title": "Gold Price Forecast 2027: More Downside Risk Before the Next Rally - FXEmpire",
-        "source": "FXEmpire",
-        "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPcEdLejBDdl94dXhSX2VYenlTQnk4dVMtdUhrRFREV19ia2FIWFNvVnM3X0RnSWNuR3h6R2hMQ05Ha2RlRnQtYnZacHo1WkFlVlBSVUxZUmxLdVJqaWtnSWdoRTVyb1E3a2s0Vng3WEdfMnU2b1ZwQVV4cmxEeUhhRXY0cDJnVjNsa1VJMFc0Yml5LXpMM1hPakJUa0d4Tm82OHNEM0V5U0R0eWFvUkk2c2hLR0ViT0k?oc=5",
-        "published": "Fri, 25 Dec 2026 16:23:30 GMT",
-        "tone": "bullish",
+        "title": "AHMAD FX Announces Its Gold-Market Analysis - Yahoo Finance",
+        "source": "Yahoo Finance",
+        "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPaHRyUkxHRXZ0bXk2LXItYkR6OFRTeXY4QkpqY2M0WlZpXzRidTNSdEJuN1RVUlVzQWt3TzJLQzJUa2kyN0lJTUtaWkhGN0lRVzM3emctcGdqdHlvSEMzeHllVHBaS2E1b2FPNDBFeVp0YzI3c1hIRnpoTEZ5YXEycnUtRmI3dUZOc0NfRjY5ZmlQempPYVphZHpKQm1wUnB5aHc?oc=5",
+        "published": "Wed, 23 Dec 2026 18:53:00 GMT",
+        "tone": "neutral",
         "reliable": false
       }
     ],
