@@ -41,7 +41,7 @@
   },
   "history_days": 338,
   "as_of_date": "2026-12-27",
-  "last_updated": "2026-12-27T16:26:22.443579+05:30",
+  "last_updated": "2026-12-27T23:41:46.534128+05:30",
   "city": "Hyderabad",
   "karat": "22K",
   "source": "goodreturns",
@@ -53,7 +53,7 @@
     "bias": "SLIGHTLY_UP",
     "bias_label": "Slightly upward bias",
     "confidence": "MEDIUM",
-    "score": 30.1,
+    "score": 25.1,
     "band_low": 11629.0,
     "band_high": 11701.0,
     "usd_inr_rate": 92.89,
@@ -64,9 +64,25 @@
       "7-day gold trend flat (+0.17%)",
       "USD/INR 92.89 (+0.04% today)",
       "Rupee weaker ₹ vs USD over 7D (+0.64%)",
-      "Global headlines lean bullish (1/5) · 1 from recognised sources"
+      "Global headlines mixed/neutral · 3 from recognised sources"
     ],
     "news": [
+      {
+        "title": "Gold Price Canada Today | Live Gold Price in CAD - Kitco",
+        "source": "Kitco",
+        "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTFBVMHM0YXN3UkRUdlVZXzdrUjJmSHh5eFZ6Q0pSOVhYV1pLU0VzSXNhWGRVREpJbm9uX3pvSkZsMDNVRmg4a3JPYXlTY2N3OEF5Wm00MA?oc=5",
+        "published": "Fri, 25 Dec 2026 08:00:00 GMT",
+        "tone": "neutral",
+        "reliable": true
+      },
+      {
+        "title": "Gold price prediction: Bullion experts project rates for New Year, 2027 - The Economic Times",
+        "source": "The Economic Times",
+        "link": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxOR3B3b2d4TzJrOEowYnNHdUxhZTF0NHNpQnVENG5fRWtVV1pLM3hwN1o0U2J3Nm81UjZlNk9idkFpRG5Ja0xaU3NyMFgtTXZVWGk3cnhOUHc0cVJMYjBqNnVOeUtXczB1ZUZGcGtJTVBINFdvUG96Zm5OUndUWDZtY0M5X3pUSTNwZDdSX1JaUWxrZTdIUmpmbUl2aDhYd2txNExxcjRCRDViMGpybkZpcHFXbWxBYm92M0FxWVd4OElaQk1NN1hDaDhZSXBTcWhCVzZLcQ?oc=5",
+        "published": "Sun, 27 Dec 2026 14:30:37 GMT",
+        "tone": "neutral",
+        "reliable": true
+      },
       {
         "title": "Gold, silver price prediction forecast 2027: Experts forecast rates for New Year as bullion rises before 2026 ends - Livemint",
         "source": "Livemint",
@@ -74,14 +90,6 @@
         "published": "Sun, 27 Dec 2026 05:01:47 GMT",
         "tone": "neutral",
         "reliable": true
-      },
-      {
-        "title": "1-Ounce Gold - CME Group",
-        "source": "CME Group",
-        "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE1VZ2V2bVVKNG8xSmU4Vks5TV9lLXc0SDB1cXZybzh3OHYyXzc2OGJTMzF4clhxWW1PVnVPX1VJLWV2OURLbUZGaTFOZ09HV0FwWmhpM1dlbTBuT3NUSkxCaTI1am5STUZzaktRN0JR?oc=5",
-        "published": "Thu, 24 Dec 2026 12:05:46 GMT",
-        "tone": "neutral",
-        "reliable": false
       },
       {
         "title": "Boom in 2025, bust in 2026: What will happen to gold and silver prices in 2027? - The Indian Express",
@@ -92,18 +100,10 @@
         "reliable": false
       },
       {
-        "title": "Gold Price Forecast 2027: More Downside Risk Before the Next Rally - FXEmpire",
-        "source": "FXEmpire",
-        "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPcEdLejBDdl94dXhSX2VYenlTQnk4dVMtdUhrRFREV19ia2FIWFNvVnM3X0RnSWNuR3h6R2hMQ05Ha2RlRnQtYnZacHo1WkFlVlBSVUxZUmxLdVJqaWtnSWdoRTVyb1E3a2s0Vng3WEdfMnU2b1ZwQVV4cmxEeUhhRXY0cDJnVjNsa1VJMFc0Yml5LXpMM1hPakJUa0d4Tm82OHNEM0V5U0R0eWFvUkk2c2hLR0ViT0k?oc=5",
-        "published": "Sat, 26 Dec 2026 00:26:00 GMT",
-        "tone": "bullish",
-        "reliable": false
-      },
-      {
-        "title": "Gold Price Prediction: Investors Pour $3.5B Into Gold ETFs Despite 2026 Selloff - CryptoRank",
-        "source": "CryptoRank",
-        "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPU0hKVlNFSmZPV2Z1SlVfU2VVU3Zmb0xHeWh1eEdVR3lUeXVydDRyR25YZkNXUHd0OG5Ebi1kbmVRNktyTmFmX1kzQTNkbV9MNEl1Q0dDR0ZrZm1CeWFGbFFNOUxJTHRCekJHeVdRb2VpaVd1VGxKMnByTGlPSm1LVEtjX1pPdG85QkFWdEdwajNCQm1sTGxzT0JZckdic0QtTTRKTlBXRjRoX1RXTDFsc3lJSmFmbnV2?oc=5",
-        "published": "Sat, 26 Dec 2026 17:21:28 GMT",
+        "title": "Gold Futures - CME Group",
+        "source": "CME Group",
+        "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTFBQZE1xS1lpN29RNGg5aTVpZDg3aUNRY2JneWhWb092Ympzbk11X1hKX25XcmFzY0tKb3M5RlJPc05GbWpjSkMtMUM0TDBxWmdHMnJGOTNGOXVqc2M3b0pPZUVuOA?oc=5",
+        "published": "Thu, 24 Dec 2026 21:44:45 GMT",
         "tone": "neutral",
         "reliable": false
       }
