@@ -1,32 +1,32 @@
 {
-  "today_price": 11665.0,
+  "today_price": 11545.0,
   "yesterday_price": 11665.0,
-  "daily_change": 0.0,
-  "daily_change_percent": 0.0,
-  "daily_direction": "flat",
-  "position_30d": 28.69,
-  "classification": "NORMAL_RANGE",
-  "classification_label": "NORMAL RANGE",
+  "daily_change": -120.0,
+  "daily_change_percent": -1.03,
+  "daily_direction": "down",
+  "position_30d": 9.02,
+  "classification": "NEAR_30D_LOW",
+  "classification_label": "NEAR 30D LOW",
   "period_7d": {
     "low": 11540.0,
     "high": 11665.0,
-    "average": 11625.71,
-    "change": 20.0,
-    "change_percent": 0.17,
+    "average": 11611.43,
+    "change": 5.0,
+    "change_percent": 0.04,
     "count": 7
   },
   "period_30d": {
     "low": 11490.0,
     "high": 12100.0,
-    "average": 11765.07,
-    "change": -55.0,
-    "change_percent": -0.47,
+    "average": 11759.23,
+    "change": -175.0,
+    "change_percent": -1.49,
     "count": 30
   },
   "period_90d": {
     "low": 11300.0,
     "high": 13880.0,
-    "average": 12595.63,
+    "average": 12572.36,
     "change": null,
     "change_percent": null,
     "count": 90
@@ -34,14 +34,14 @@
   "period_365d": {
     "low": 11300.0,
     "high": 16061.1,
-    "average": 13440.94,
+    "average": 13434.24,
     "change": null,
     "change_percent": null,
-    "count": 282
+    "count": 283
   },
-  "history_days": 338,
-  "as_of_date": "2026-12-27",
-  "last_updated": "2026-12-27T23:41:46.534128+05:30",
+  "history_days": 339,
+  "as_of_date": "2026-12-28",
+  "last_updated": "2026-12-28T18:16:31.339062+05:30",
   "city": "Hyderabad",
   "karat": "22K",
   "source": "goodreturns",
@@ -53,59 +53,60 @@
     "bias": "SLIGHTLY_UP",
     "bias_label": "Slightly upward bias",
     "confidence": "MEDIUM",
-    "score": 25.1,
-    "band_low": 11629.0,
-    "band_high": 11701.0,
+    "score": 30.8,
+    "band_low": 11510.0,
+    "band_high": 11580.0,
     "usd_inr_rate": 92.89,
     "usd_inr_as_of": "2026-12-24",
     "usd_inr_daily_pct": 0.043,
     "usd_inr_7d_pct": 0.639,
     "factors": [
-      "7-day gold trend flat (+0.17%)",
+      "7-day gold trend flat (+0.04%)",
+      "Near 30D low (9%) — possible stabilisation/bounce",
       "USD/INR 92.89 (+0.04% today)",
       "Rupee weaker ₹ vs USD over 7D (+0.64%)",
-      "Global headlines mixed/neutral · 3 from recognised sources"
+      "Global headlines lean bearish (1/5) · 5 from recognised sources"
     ],
     "news": [
       {
-        "title": "Gold Price Canada Today | Live Gold Price in CAD - Kitco",
+        "title": "Firm dollar and Fed rate hike bets pressure gold - Reuters",
+        "source": "Reuters",
+        "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOYkdWMmhTeWFpN0YyUVVyTVBZd1BZbUhSVGxRNUVaN0pHemVLQ1JjY1FpamZCTVVLd2FDZkxMYWpVeU43QVFGSlJJQXhZc0NVdHZiZGFUNi1Vck4yd3ZCVWFyQlVQRGJXa0pFQmt2YUI2X3ktQXFodnpydDZtcWhIMnZUV20wRzE0MF8zTHprMFFQMkJuY2hGQ2dodw?oc=5",
+        "published": "Mon, 28 Dec 2026 12:22:09 GMT",
+        "tone": "bearish",
+        "reliable": true
+      },
+      {
+        "title": "Gold Price Today | Price of Gold Per Ounce | 24 Hour Spot Chart - Kitco",
         "source": "Kitco",
-        "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTFBVMHM0YXN3UkRUdlVZXzdrUjJmSHh5eFZ6Q0pSOVhYV1pLU0VzSXNhWGRVREpJbm9uX3pvSkZsMDNVRmg4a3JPYXlTY2N3OEF5Wm00MA?oc=5",
+        "link": "https://news.google.com/rss/articles/CBMiSEFVX3lxTFBnU2dTNUduLWh4WmxVQy1ndS1jN01abVlCeTNTMnFMbFdmS1d6TnFCekxTZVlXNGtKdnNRN3plT00yZm5LQmh6Rg?oc=5",
         "published": "Fri, 25 Dec 2026 08:00:00 GMT",
+        "tone": "neutral",
+        "reliable": true
+      },
+      {
+        "title": "Gold price prediction 2027: MCX rate 8% down in 2026! ₹1 lakh or ₹1.50 lakh? Where will it go next year? Explained - Livemint",
+        "source": "Livemint",
+        "link": "https://news.google.com/rss/articles/CBMiiAJBVV95cUxOaE43OUhzOHBEdTFaa3RJYW44aFpWRThEd2oyMVBpTG9Lb3B2RGIzd3VSa0ZvblRUUGJONDVyaHBRMWlBUjMyRVkzODVxdDVlck51WjdkX2p6Q3hySzI5WHNjbTh1QVRHaS1PMFBzNk9nRmFQQXZqalRNVTJ2T1lDcFU1WHJ5MkFIbElQcm81YVB1Q1JjUWZQY0c3QXQ4OUctV3JMUk5vMjFkTnctRjRScm1ucjRnUTdTWmc2VGdIa2h1Wkl6aENLWEVCUGJZRDBUVk1kMjJEX3dlWC1FZFE3YU0tTEQycHhRTnFPSm1yWW40NExEVXpNVmFkN0R4Vi04NEpJVVBTLXnSAY4CQVVfeXFMT0FhM2JjSi1EWXdMaUxUYlItRTU2eWRJMzVGM3R0eEF0b19NQno5SzVDb3RMR1ZMUkdDNWswRFliY3dQU2dNRHN5RVRGVlpOQkpORC1wOWZSeDNPaHByRF9NLUZ3U3h2TjhtMFo4REJ1b0hiLTh3TmdUVkdtZDN0R202N0hOT3I0bmNtcEtmSzZhLUNZWUszYy03NGxtbDFTLTdVYkI5UUZFSzR1RWVGeExNb3o5OXJzelg2TkRKU3ZyenQzblV0RGd3VF92WF9zS0tsc0pDaFJlM2NTU3NZYlZsSzg3REp2YlFuWHVPNkdlb29nTDJGOFdUYU9WWHJIQ09ndTBKWEpYMjhkbGV3?oc=5",
+        "published": "Mon, 28 Dec 2026 07:25:05 GMT",
         "tone": "neutral",
         "reliable": true
       },
       {
         "title": "Gold price prediction: Bullion experts project rates for New Year, 2027 - The Economic Times",
         "source": "The Economic Times",
-        "link": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxOR3B3b2d4TzJrOEowYnNHdUxhZTF0NHNpQnVENG5fRWtVV1pLM3hwN1o0U2J3Nm81UjZlNk9idkFpRG5Ja0xaU3NyMFgtTXZVWGk3cnhOUHc0cVJMYjBqNnVOeUtXczB1ZUZGcGtJTVBINFdvUG96Zm5OUndUWDZtY0M5X3pUSTNwZDdSX1JaUWxrZTdIUmpmbUl2aDhYd2txNExxcjRCRDViMGpybkZpcHFXbWxBYm92M0FxWVd4OElaQk1NN1hDaDhZSXBTcWhCVzZLcQ?oc=5",
+        "link": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxOR3B3b2d4TzJrOEowYnNHdUxhZTF0NHNpQnVENG5fRWtVV1pLM3hwN1o0U2J3Nm81UjZlNk9idkFpRG5Ja0xaU3NyMFgtTXZVWGk3cnhOUHc0cVJMYjBqNnVOeUtXczB1ZUZGcGtJTVBINFdvUG96Zm5OUndUWDZtY0M5X3pUSTNwZDdSX1JaUWxrZTdIUmpmbUl2aDhYd2txNExxcjRCRDViMGpybkZpcHFXbWxBYm92M0FxWVd4OElaQk1NN1hDaDhZSXBTcWhCVzZLcdIB2gFBVV95cUxPOENidWVLX3RyWk9tLUFXZnNQdGl3LW93X3llOWd5aURUZThGOVRVWEl4WkhlQlJJOVl3VFVveXF3UTBaNnhueXpVNk55SzJ6UldDS09jZWhBbFp2VTN1WWljWm1temlQSlBPbG5KWXl0LXdpOXl4WmhveEJuM3lCc2I1bGlXbW9lMnd1ZU5rNlZ4WlVQaVYtbDJFSlpWQk14bGhleHl2MDVTVnRndUlRNkU1MkFxU0thUGpCNVdEXzVLQ016T3o2SkFnWFloMmVpMi16REN1U2JKQQ?oc=5",
         "published": "Sun, 27 Dec 2026 14:30:37 GMT",
         "tone": "neutral",
         "reliable": true
       },
       {
-        "title": "Gold, silver price prediction forecast 2027: Experts forecast rates for New Year as bullion rises before 2026 ends - Livemint",
-        "source": "Livemint",
-        "link": "https://news.google.com/rss/articles/CBMiiwJBVV95cUxNdXloN3UzWGs3UnJscVRpV2FEWkFpNFc3bHpFYTNJaEZJQzN4TkRhQXRPYU4wWUhKWXhPMHRzcThZQUVTUFhVNGVNVzBxbWdESXJuOUlUa2NmdldzNjFYaG9xSDlYdmY5Q3lFQkRBenJQbGNocWtZdjJkTWliS29OMEZscmNocEpEQk9FOXo2MnAweW9PMWFLeU15QlVqWTFVZHVHdzI1YVV4NUZhanJOay1QaG9pc3pTUXZkckRHekFJWm1XTW52UFMyNjVuV252SmM4VVlRVVk4MEZtc2s1MFZ0MW5KcTZKZURwRWh5a0RqLTZMWjRad0pEVjVyVjRRVk5PTUhkb0dyczjSAZACQVVfeXFMT3VjWU5LLXZHbmh3a0Vqc1AyQTBRbDVJOWI5R3l1bDhVVXo4MHJfUy1WZFdkMW11VmV4RHpHLWVTZ0tYSC1JU3lfV0E5UzdoSy1xVXE2VHcySlRReUJnX3NtWWQxR3VPTGZuS2YyZkhjLTk4YU1zOExpeC1PeU14X2Y4cUN1cENyRWlYN25sZmdwcFZFSDNvZ0dyVFFEckU1X3hSM29uVkt6SzVzeEhKMEJ1eFVRYTRGNHRWY1BhMGJ2NjlCV2RyMkE4OGRrVXBSYkU5NmxBaGFRSW9XcnJOdHdyd25Dc0xvcmI2cU5KX1EzeGpnbTJrWjJrdmRySXhUVXdyTHdIUFJGa1ZzU19MS2s?oc=5",
-        "published": "Sun, 27 Dec 2026 05:01:47 GMT",
+        "title": "Gold slips as firm dollar, Fed rate-hike bets weigh - CNBC",
+        "source": "CNBC",
+        "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxQY2g1cFRtVXdPblNudTZQMWVfQVc4RjNneF91MVBHRVYwajZZeXJfYzlJRHA1NlZkZ3ZDOGJ1elFnX2xJVllvVGhEaFFPc3puWld2S3FCdHg5eWhhR2NrRW12WVdTNEo3OGticHdNZDlka01QRkNzVlVBS3RtM2dIcy130gGHAUFVX3lxTE9jczhSd3QwX2dQN2JqN3ZsTjBSOEtDaFRKT2VoWk9PdUkyM1hseWFTVjc5VjhxM0IyNnNyVEh2Qm9HTlphSGpudjN5RjhMdV9ZVUNlZS1hQnpNV0M3RXNWMVRFemc1M1daYkppVWVRalQtV2kwSjh5MXdNcWxielpNZG1SeEZ6RQ?oc=5",
+        "published": "Mon, 28 Dec 2026 05:55:35 GMT",
         "tone": "neutral",
         "reliable": true
-      },
-      {
-        "title": "Boom in 2025, bust in 2026: What will happen to gold and silver prices in 2027? - The Indian Express",
-        "source": "The Indian Express",
-        "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxNNWtxdkthM0lGVk5maFV3emswYXdDTmlKYnROczYzNlZ3WU81eXNqTnhBSmhKMDJBb1VLZFNZUVh6bm5GRFpZbk1ObW5CQ281NGRydDBmSmJKYnplRjdLM1JFeE9LV3NOQl82RXh1VzBkdjNBbHBERTJodHpkWG1EYzFxZUlBVk5PSnJvYTlkQWRlb3kwQzBXOTBJNDMzS29HWklqcWl6WWVLQ3ZQWkhRdExDaGdCZ1JrT0RDbWRwUGRJaEtpVGhkY9IBzwFBVV95cUxNQnFXNnE0U2REN0laSTVJUjRFTElVdkVZdDMwUTByYXBoQllRQ1h2b0VTbm51YVI4T2k0ZE1mWXNHWkphRkZfdDFuRHh6WExfaUd6bWZFMVdYSklOVnJHY1BHV2N5VmpENm9pODRPemtCYklRVzN4LWtYTngwZlVBZ1pUUWJ2b3NUNEFkc3o3c3BUbVpldzRIVEkyTi1OX2h6QXU4b0w0VXZEX1ptTWV6ZFNUZkJpZGNTTXFoVjU3NE94WTJRNG52enNaakdnYkk?oc=5",
-        "published": "Sun, 27 Dec 2026 00:35:58 GMT",
-        "tone": "neutral",
-        "reliable": false
-      },
-      {
-        "title": "Gold Futures - CME Group",
-        "source": "CME Group",
-        "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTFBQZE1xS1lpN29RNGg5aTVpZDg3aUNRY2JneWhWb092Ympzbk11X1hKX25XcmFzY0tKb3M5RlJPc05GbWpjSkMtMUM0TDBxWmdHMnJGOTNGOXVqc2M3b0pPZUVuOA?oc=5",
-        "published": "Thu, 24 Dec 2026 21:44:45 GMT",
-        "tone": "neutral",
-        "reliable": false
       }
     ],
     "disclaimer": "Indicative outlook only — not financial advice. Gold prices depend on many factors; this can be wrong."
