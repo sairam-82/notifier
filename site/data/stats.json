@@ -1,32 +1,32 @@
 {
-  "today_price": 11485.0,
+  "today_price": 11550.0,
   "yesterday_price": 11485.0,
-  "daily_change": 0.0,
-  "daily_change_percent": 0.0,
-  "daily_direction": "flat",
-  "position_30d": 0.0,
-  "classification": "D30_LOW",
-  "classification_label": "30D LOW",
+  "daily_change": 65.0,
+  "daily_change_percent": 0.57,
+  "daily_direction": "up",
+  "position_30d": 10.57,
+  "classification": "LOW_RANGE",
+  "classification_label": "LOW RANGE",
   "period_7d": {
     "low": 11485.0,
     "high": 11665.0,
-    "average": 11595.0,
-    "change": -180.0,
-    "change_percent": -1.54,
+    "average": 11604.29,
+    "change": -115.0,
+    "change_percent": -0.99,
     "count": 7
   },
   "period_30d": {
     "low": 11485.0,
     "high": 12100.0,
-    "average": 11746.43,
-    "change": -5.0,
-    "change_percent": -0.04,
+    "average": 11748.6,
+    "change": 60.0,
+    "change_percent": 0.52,
     "count": 30
   },
   "period_90d": {
     "low": 11300.0,
     "high": 13880.0,
-    "average": 12499.69,
+    "average": 12500.41,
     "change": null,
     "change_percent": null,
     "count": 90
@@ -34,14 +34,14 @@
   "period_365d": {
     "low": 11300.0,
     "high": 16061.1,
-    "average": 13424.1,
+    "average": 13424.33,
     "change": null,
     "change_percent": null,
     "count": 283
   },
   "history_days": 342,
   "as_of_date": "2026-12-31",
-  "last_updated": "2026-12-31T01:20:36.137515+05:30",
+  "last_updated": "2026-12-31T17:24:14.845135+05:30",
   "city": "Hyderabad",
   "karat": "22K",
   "source": "goodreturns",
@@ -50,34 +50,34 @@
   "currency": "INR",
   "unit": "gram",
   "outlook": {
-    "bias": "NEUTRAL",
-    "bias_label": "Neutral / sideways",
+    "bias": "SLIGHTLY_UP",
+    "bias_label": "Slightly upward bias",
     "confidence": "MEDIUM",
-    "score": 15.2,
-    "band_low": 11433.0,
-    "band_high": 11537.0,
+    "score": 25.7,
+    "band_low": 11493.0,
+    "band_high": 11607.0,
     "usd_inr_rate": 93.68,
     "usd_inr_as_of": "2026-12-30",
     "usd_inr_daily_pct": 0.107,
     "usd_inr_7d_pct": 0.894,
     "factors": [
-      "7-day gold trend down (-1.54%)",
-      "Near 30D low (0%) — possible stabilisation/bounce",
+      "7-day gold trend down (-0.99%)",
+      "Near 30D low (11%) — possible stabilisation/bounce",
       "USD/INR 93.68 (+0.11% today)",
       "Rupee weaker ₹ vs USD over 7D (+0.89%)",
-      "Global headlines lean bearish (2/5) · 2 from recognised sources"
+      "Global headlines lean bearish (1/5) · 3 from recognised sources"
     ],
     "news": [
       {
-        "title": "Gold falls as dollar firms, traders eye Fed minutes - Reuters",
+        "title": "Fed tightening sets gold for worst year since 2013 - Reuters",
         "source": "Reuters",
-        "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOMzlOR0lBbU9PZ1ppODd2R3BRalNsU0VkRUtUNDNPYzNFSWhRREVuVlA4YklzZ3l5UEtDQzRCREcta0dmTUhoR21WMlBPSUpKSFo1UHJsTGlQNlJkRW5TRENJT2pKbWljSjltSzBTVnRZcXc5Q3B6Z0tabXdjQlJ6SnY0cVpncjNlQ1d5LVVuVkpleV8xOVhjaDFNTWZXVjBxT3A2cW8wSVU?oc=5",
-        "published": "Tue, 29 Dec 2026 00:42:00 GMT",
-        "tone": "bearish",
+        "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNaEI0Tk9iTHJVeGZyYlF6UUVmMkMyTWV0cWxDM1BGOHNiajQ2ZDVCbkdCenBya3dJME54Wkx1T2VkQzQzSk43UEJGbEY5XzFaLXlNWEwxNHloOC0tNDFrTDRrY1pZMkF0T1FEb19tSk13S201TTh1T1VlcmdUYzloYnNqUGxwMGZvOWtzVmdzLVFmUy1SWlBuT3FWOWJxLUFhaEJDcFpFSHJFTzNsVnc?oc=5",
+        "published": "Thu, 31 Dec 2026 11:08:16 GMT",
+        "tone": "neutral",
         "reliable": true
       },
       {
-        "title": "Gold price prediction: Bullion rate falls ahead of key US Fed interest rate document, what to expect on Ch - The Economic Times",
+        "title": "Gold price prediction: Bullion rate falls ahead of key US Fed interest rate document, what to expect on Ne - The Economic Times",
         "source": "The Economic Times",
         "link": "https://news.google.com/rss/articles/CBMikgJBVV95cUxOUTV0b3NSNUJYdUNQZjRGaDNMMWtaYU5ESlhWaENmSUh2bnV6MFV0ZFlmaXM0czlhUTh2QjBMd0pEMWR5VzhRX0tIcWdLWmJWYkNyaTBhbFpvSXV3Rjc5VnhCemF5dnRfTGYxc0gxeXFpaG9qS2gwQkx1MDNvZTRTSDh5bFNmVWdMRlRFVVJoQlJZajdmRTl3VkdtSDVoRmQ2YXhfLUo0TXh0RnJVTVAxbFRIMU9hUHVienhubjFJMVVydzBSQmxzQkUteVBNaF9yb244UHhFVzlPRERnOVl6a21NVjZVMkg3YVBVdjV6R2hLLTRFV2pJMERHZGtENTFlT2pybXN1QzhLbkp6bFlkRnZB0gGXAkFVX3lxTE53SGhCdE1XeFJUZktTWFp1NWMxWER0VnJrZEtYRkoyTnZvVnhXenFTTkx5QWRKenVwSWV2WXNydXpfQlB2QWdvb3VMMGJFazM4bV9LdktfR1hsZmdac0FMbWxKUkZwNlA0NV9YYm9ZbFJoR1ZWT1FWaW00TGtNczlpamtPMGJLR01ZdTRkVS03bGkyQURZVVo5am1fQ3Y5bTBTR1d6eVRrYzZVZng4OERYZEZoU29EUW15bVIyWHJKMWZheUFiUTZWTjFyUWVsVHpMNHI3aWhMUzQ4dTFpaFF1eGtZRHJqTFE5RGR0MGk5amlSdzI3WVlsNDVFOFFKemx2N2JzYjRpWGxkYnpOQ1prMF9jQkhSSQ?oc=5",
         "published": "Wed, 30 Dec 2026 13:57:41 GMT",
@@ -85,26 +85,26 @@
         "reliable": true
       },
       {
-        "title": "2026 Was a Year of Gold-Fueled Chaos - The New York Times",
-        "source": "The New York Times",
-        "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNS1hJRmlEbWN0cFVXYlRMN3ZjV1YxQ0hzY3NxeXY4ZGoycm9jdkQ1eFVMME5jVldINU82XzJzTXdCWUZHS0hLX0hvVF83cVJiaHlyaGRINHNubkFiNzd6TmZteURObnpNRUsxUWRYcGc1VkwyYkVVaWQ2TDdtbXYzYnZhZ2F1OEhleE85aFptWll4YUtLZ0s3aDNNdnR5UGtHWUxwemVSR2c?oc=5",
-        "published": "Wed, 30 Dec 2026 12:28:00 GMT",
+        "title": "Gold price will reach $4,500/oz, copper will hit $14,500/t as structural demand for bullion and electricity increases in 2027 – Deutsche Bank - Kitco",
+        "source": "Kitco",
+        "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOZEtyeVZiMUFPdmE2Y0tveHhZNzdETDkxXzRya3pJejhTWDJibUtTX3ExVXI5S1lydUUwZnFIdDVtLTdGMk1ydU1TWEpWUTdKWFBGYjlVUG5MSmV0N0dtSkxUaXVtY0JyaWZ2ZFFwaWpPNDRHVlN3TjZwNXNHdDBDcVZvQWVvNWNydFNQSnM1Sjh6Y095Wmx6Nlo5aFoyOHZMM1JjQ1FCYlprYmFpUkJqdWJHc2s4dw?oc=5",
+        "published": "Wed, 30 Dec 2026 19:22:19 GMT",
+        "tone": "neutral",
+        "reliable": true
+      },
+      {
+        "title": "Gold Futures - CME Group",
+        "source": "CME Group",
+        "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTFBQZE1xS1lpN29RNGg5aTVpZDg3aUNRY2JneWhWb092Ympzbk11X1hKX25XcmFzY0tKb3M5RlJPc05GbWpjSkMtMUM0TDBxWmdHMnJGOTNGOXVqc2M3b0pPZUVuOA?oc=5",
+        "published": "Mon, 28 Dec 2026 12:05:54 GMT",
         "tone": "neutral",
         "reliable": false
       },
       {
-        "title": "Gold and Silver Near 15-Month Lows as World Condemns Trump's Cuba Attack - BullionVault",
-        "source": "BullionVault",
-        "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPNVdQQ1ZRTVF1aTRZWEdLdnNmVnBQLXE3RGRVYzFVSzlTYTJzYXIzOUp0MWdJTVd0LUFBbHZwbmdBY2FMRFA5c0cyVDRJZjZlWmVlYy1VeDQ2MzJtRFJ6UjFBQWo0OWJxdnZBbTcwd2k4VEpqZDFGQVUwRjFkYzRUQ1BVS1piUzJaLUhoS0lsMVQ?oc=5",
-        "published": "Wed, 30 Dec 2026 14:06:45 GMT",
-        "tone": "neutral",
-        "reliable": false
-      },
-      {
-        "title": "Gold price today, Tuesday, December 29, 2026: Gold reaches largest yearly deficit following Cuba airstrikes - Yahoo Finance",
-        "source": "Yahoo Finance",
-        "link": "https://news.google.com/rss/articles/CBMiiwJBVV95cUxQLUdKdjNpWDVVMTNPSVFHeElMMVdCRFZkZktnQ3Q1bE83UDZUT3dSWmw5dnJNbFROem4xclZHUW52X3Z5cDItS05JOEM3OVVybUlTa1pMUGxGbUhacy1mWkcxSEM2NTVid3d4WU5wSlhvQnhPbm1XbDNWcTE1bFVsUGozTVRCcnVHSkVkSm8tbk4zcWRKVmNBNTNZYVh4THJ0ZGN5SUxaWEdxZmlvN21fT3FuaHBnaEkyYVM4X19EOXNFYzdNT1FkVnk4dkxXUFloNmdRLXlhYm9tTElPNTZLQlQzcXpKWVl6dlhGT3FycWZpZXV4dzNiWms0T1FMSi1SbUJsREVpbEgwSVU?oc=5",
-        "published": "Tue, 29 Dec 2026 16:21:13 GMT",
+        "title": "Gold News: Gold Price Struggles with Firm Yields and Dollar as Traders Await Fed Minutes - FXEmpire",
+        "source": "FXEmpire",
+        "link": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxNcFlrS0FXaDJFUkw0ay1MQ3VvMWN3cVQtVzRzRmZvWVppc3hIdHhPSDNYaXZhMTRJWmNMOE5VQVFVRVI1RWZVdGQ5cFE5RkViZXFCNTV4dHFaa0wybFItd3BrYXJ3NktzSDZ0a3FEWHJpQmxJeXFaNWUtN2U2aV9TZ0VkM0lrR183TnNLU1RZcE1SWmE4Y2UxVERzcjhuMDRGYTlvMnZLeHFWNUd3ODZHdnZ0RTgyYjJEenNVYkhCSVYzUHBrTHdpY1BycjA0eDVsR3VEaQ?oc=5",
+        "published": "Thu, 31 Dec 2026 00:44:00 GMT",
         "tone": "neutral",
         "reliable": false
       }
