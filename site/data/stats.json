@@ -1,32 +1,32 @@
 {
-  "today_price": 11550.0,
+  "today_price": 11535.0,
   "yesterday_price": 11550.0,
-  "daily_change": 0.0,
-  "daily_change_percent": 0.0,
-  "daily_direction": "flat",
-  "position_30d": 10.57,
-  "classification": "LOW_RANGE",
-  "classification_label": "LOW RANGE",
+  "daily_change": -15.0,
+  "daily_change_percent": -0.13,
+  "daily_direction": "down",
+  "position_30d": 8.13,
+  "classification": "NEAR_30D_LOW",
+  "classification_label": "NEAR 30D LOW",
   "period_7d": {
     "low": 11485.0,
     "high": 11665.0,
-    "average": 11587.86,
-    "change": -115.0,
-    "change_percent": -0.99,
+    "average": 11585.71,
+    "change": -130.0,
+    "change_percent": -1.11,
     "count": 7
   },
   "period_30d": {
     "low": 11485.0,
     "high": 12100.0,
-    "average": 11750.6,
-    "change": -360.0,
-    "change_percent": -3.02,
+    "average": 11750.1,
+    "change": -375.0,
+    "change_percent": -3.15,
     "count": 30
   },
   "period_90d": {
     "low": 11300.0,
     "high": 13880.0,
-    "average": 12476.8,
+    "average": 12476.63,
     "change": null,
     "change_percent": null,
     "count": 90
@@ -34,14 +34,14 @@
   "period_365d": {
     "low": 11300.0,
     "high": 16061.1,
-    "average": 13422.03,
+    "average": 13421.98,
     "change": null,
     "change_percent": null,
     "count": 283
   },
   "history_days": 343,
   "as_of_date": "2027-01-01",
-  "last_updated": "2027-01-01T01:35:37.640209+05:30",
+  "last_updated": "2027-01-01T17:37:56.688238+05:30",
   "city": "Hyderabad",
   "karat": "22K",
   "source": "goodreturns",
@@ -53,19 +53,19 @@
     "bias": "NEUTRAL",
     "bias_label": "Neutral / sideways",
     "confidence": "MEDIUM",
-    "score": -0.7,
-    "band_low": 11493.0,
-    "band_high": 11607.0,
+    "score": -1.9,
+    "band_low": 11477.0,
+    "band_high": 11593.0,
     "usd_inr_rate": 93.53,
     "usd_inr_as_of": "2026-12-31",
     "usd_inr_daily_pct": -0.16,
     "usd_inr_7d_pct": 0.689,
     "factors": [
-      "7-day gold trend down (-0.99%)",
-      "Near 30D low (11%) — possible stabilisation/bounce",
+      "7-day gold trend down (-1.11%)",
+      "Near 30D low (8%) — possible stabilisation/bounce",
       "USD/INR 93.53 (-0.16% today)",
       "Rupee weaker ₹ vs USD over 7D (+0.69%)",
-      "Global headlines lean bearish (2/5) · 4 from recognised sources"
+      "Global headlines lean bearish (2/5) · 2 from recognised sources"
     ],
     "news": [
       {
@@ -73,14 +73,6 @@
         "source": "Kitco",
         "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPeGtEcVVBQkpwanJwQlo2bWU3SlozWHJHYk5xMUVZajZGcGRkNGhBY3JZUU9ESk1HZ0ZZVG9NSVljemxGQ1BOQUJuSE4ycHl0N29WQXJJeDBEcUdkUmFEdGg5YlVhUE9uUW5weUdXYWF5X19fdzN6WUpGd0c0b2ZobzZqamdWSldOWmxSR1RHUEtGMy1DZkU2Tm5vSWd6QXhYTzBCRmxWVlhuX1BmSEtCcA?oc=5",
         "published": "Thu, 31 Dec 2026 13:38:29 GMT",
-        "tone": "neutral",
-        "reliable": true
-      },
-      {
-        "title": "Gold price outlook 2027: Is a recovery possible amid hawkish US Fed signals, or should investors brace for more losses? - Livemint",
-        "source": "Livemint",
-        "link": "https://news.google.com/rss/articles/CBMijAJBVV95cUxPSTl5eEJjaHRoWWlBLVItYlJFRk5QQW5DVWVRTnBKd0ZaNDdvZ3p5b20yNGhmZFRQbzBUNElVWE9vU09oQldzY3pyUXl6MlFoMDVGOGM5RXFqV2VWNTQwSEw4S0p5XzV0OFoxMVdVVk5qblEwcWZQaC1Xd0x5MEQ5Wk1LREg1MXBOaThHN0pTVnlBUnZlZ0plbXExcnNGQmdrT3BoNk0tNXkyOXVlRmVXRG9mMW9abmdjVjhQaFZfV3RmTG5OVUUzN0E0OHFIR2lYcmZhQlVwMk5lT2hCZERsTTQ1TE9HU2JrYmNwb01qU1dOZTNOZXo1NVA1aEs2b18yYlE0M0lHc1JPZXM30gGSAkFVX3lxTFAxZUJkeV9HLWxUaEdCc1NCamNFT1JReXVyTWVZeUVzRG0wdGpSRWM1M0l2dGlNdDFJVjVCWEpXXzk0SWVRLVRxemVSX0xGZ0dKZjdPTVpMUU1MNzdzV1p4dEE5ellPNVh6T05vVFZmOEhST1d6NWpYMlg0SXB0bGlVRWlKcnNyMEZIVzNEeEVFd2sxWVNQRHNTcHJRQTJON0hFZmF5YmU5ekFITk9PdVFGLUJUQ2JGb3hDdTZ0S29rMWxDVTY5SHQxWFdGUW1RMFBHLXVtZVh2eEJEdXh3bGxsc0pwb3cxdjAwVzI1U0FCOEJkQVpyWE9vQWNSRWVJRFVTOFExTElaeUZ6VEZnTWpJb2c?oc=5",
-        "published": "Thu, 31 Dec 2026 12:55:28 GMT",
         "tone": "neutral",
         "reliable": true
       },
@@ -93,19 +85,27 @@
         "reliable": true
       },
       {
-        "title": "Precious metals market report will not be published on Friday, Jan 1 - Reuters",
-        "source": "Reuters",
-        "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNaEI0Tk9iTHJVeGZyYlF6UUVmMkMyTWV0cWxDM1BGOHNiajQ2ZDVCbkdCenBya3dJME54Wkx1T2VkQzQzSk43UEJGbEY5XzFaLXlNWEwxNHloOC0tNDFrTDRrY1pZMkF0T1FEb19tSk13S201TTh1T1VlcmdUYzloYnNqUGxwMGZvOWtzVmdzLVFmUy1SWlBuT3FWOWJxLUFhaEJDcFpFSHJFTzNsVnc?oc=5",
-        "published": "Thu, 31 Dec 2026 19:03:45 GMT",
+        "title": "'Mysterious' Crypto Whale Scoops Up $4 Million in Tokenized Gold—Betting on a 2027 Bullion Comeback? - Yahoo Finance",
+        "source": "Yahoo Finance",
+        "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxQeXV0YlBKYVhDLV9hMDBHczVscVR2LWI0OWpPbmd0Q3VMdnJRQUtZRVBkeW1TenZEZ3dCNVZodkFSdDh6Q19zX0wtZEQ5bEtzenlhR2lhOWZHaW9zUlVuT3V5VVFxTGdMcm5RTHV5a0lEVHVxclVYd3I3ellsQUl4Uk1ZLW1ZRTctVlRQaExlRHhIZkhYcGNhWTM1aVJHUQ?oc=5",
+        "published": "Fri, 01 Jan 2027 10:45:04 GMT",
         "tone": "neutral",
-        "reliable": true
+        "reliable": false
       },
       {
-        "title": "Fed rate hike fears drag gold price towards worst annual loss since 2013 - Mining.com",
-        "source": "Mining.com",
-        "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxONl9xRHR4SkJ6VGU2T3dkaUFKdmk3SHpoZU1PVzdELUZJU3Z5WkNYSE1VUmx0M01NQlhkem5CN3RUbjNhWEJTc2NHSHN6TkJpeDAxOU51dmNRT09rQzkwTHluYnNHMUxkcXV6R25taDc3YmlLbks0cXcyU0gxUXQyQXVqVWRwaVkxRXVvS3cwRGYybmh2eG1oWkNING5ITTM3LWc?oc=5",
-        "published": "Thu, 31 Dec 2026 16:50:19 GMT",
+        "title": "Gold Ends 2026 Down 17%, Silver Makes Worst Price Drop Since 1981 - BullionVault",
+        "source": "BullionVault",
+        "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxOWnI2bmI3Q0tDN0U5eFBBSktfUEtteWc5N19qN2lrOG40RTBUR3FJTVlvcEtrYzNaUTdWdUpYTlVEeDZqODFELVoxNk9xOEF1ZFp6UGQ5UlZzREMyTUNhcU0wRW9WOG5hUnB6bVVEYmZHWVlZZVF2YW5tUU10UzZYOTdsQkUzcWU5Ym0xa2RIeDQ?oc=5",
+        "published": "Thu, 31 Dec 2026 12:42:19 GMT",
         "tone": "bearish",
+        "reliable": false
+      },
+      {
+        "title": "Gold Price Hits 3-Month High Amid Bond Market Stress: Is $5,000 Next? - BeInCrypto",
+        "source": "BeInCrypto",
+        "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTE9SLXF1cGxGb1hJZXk3WEk1Z0loZUJUelhCZWhxLTZEMFhfRlMyWWxPVE4zb1lueGdKLUtuZVFDOVo5NW9lTng2MzJ1MzN5R1doZ3BRREZaNTd4ZGVGbjczYjhtSUZHS3JRMW5ieTR4Ylk1aHdDV1A2SQ?oc=5",
+        "published": "Mon, 28 Dec 2026 08:02:57 GMT",
+        "tone": "neutral",
         "reliable": false
       }
     ],
